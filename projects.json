@@ -1,8 +1,665 @@
 {
-  "generated_at": "2026-12-01T15:40:22.741446+00:00",
-  "total": 299,
-  "occurrences": 562,
+  "generated_at": "2026-12-02T21:29:48.072614+00:00",
+  "total": 303,
+  "occurrences": 577,
   "projects": [
+    {
+      "full_name": "can1357/oh-my-pi",
+      "url": "https://github.com/can1357/oh-my-pi",
+      "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+      "summary": "解决什么：为开发者提供在终端中运行的 AI 编码代理，通过 IDE 集成增强开发效率\n适合谁：适合需要在终端环境中使用 AI 助手进行代码辅助的开发者\n亮点：一个将 IDE 与终端 AI 代理连接的 TUI 应用程序，支持多提供商和 MCP 协议",
+      "stars": 40381,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "ai-coding-agent",
+        "anthropic",
+        "bun",
+        "claude",
+        "cli",
+        "coding-assistant",
+        "llm",
+        "mcp",
+        "multi-provider",
+        "openai",
+        "rust",
+        "terminal",
+        "tui",
+        "typescript"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2025-12-31",
+      "first_date": "2026-12-02",
+      "last_date": "2026-12-02",
+      "dates": [
+        "2026-12-02"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "google/googletest",
+      "url": "https://github.com/google/googletest",
+      "description": "GoogleTest - Google Testing and Mocking Framework",
+      "summary": "学什么：学习 C++ 测试框架的设计与实现，掌握宏定义、断言机制及 Mock 框架的底层原理\n适合谁：适合 C++ 开发者及测试工程师，特别是希望深入了解测试框架底层实现与工程架构的读者\n怎么读：建议先阅读核心断言机制与测试用例结构，再深入 Mock 框架的实现细节",
+      "stars": 39816,
+      "language": "C++",
+      "topics": [],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2015-07-28",
+      "first_date": "2026-10-29",
+      "last_date": "2026-12-02",
+      "dates": [
+        "2026-12-02",
+        "2026-11-13",
+        "2026-10-29"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "KnifeLemon/Filee",
+      "url": "https://github.com/KnifeLemon/Filee",
+      "description": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
+      "summary": "解决文件格式转换问题，支持263种格式（图片、文档、音视频等）的离线批量转换\n适合需要处理多种格式文件且注重隐私、无需安装Office软件的用户\n支持拖拽操作，完全离线运行且无需Office软件",
+      "stars": 33335,
+      "language": "C#",
+      "topics": [
+        "audio-converter",
+        "avalonia",
+        "batch-conversion",
+        "converter",
+        "csharp",
+        "document-converter",
+        "docx-to-pdf",
+        "dotnet",
+        "drag-and-drop",
+        "file-conversion",
+        "file-converter",
+        "heic-converter",
+        "hwp",
+        "hwpx",
+        "image-converter",
+        "linux",
+        "macos",
+        "pdf-converter",
+        "video-converter",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-09-29",
+      "first_date": "2026-10-21",
+      "last_date": "2026-12-02",
+      "dates": [
+        "2026-12-02",
+        "2026-11-11",
+        "2026-11-06",
+        "2026-11-04",
+        "2026-10-30",
+        "2026-10-26",
+        "2026-10-21"
+      ],
+      "times": 7
+    },
+    {
+      "full_name": "DuarteSantos8/openGym",
+      "url": "https://github.com/DuarteSantos8/openGym",
+      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+      "summary": "提供开源的健身房与自重训练追踪功能，支持计划制定、数据记录及跨应用数据导入\n适合健身爱好者，特别是需要管理训练计划、记录数据以及希望自托管或使用移动端追踪器的用户\n支持自托管，拥有 iPhone 和 Android 客户端，且近期涨星速度极快",
+      "stars": 25269,
+      "language": "JavaScript",
+      "topics": [
+        "apple-watch",
+        "bodyweight",
+        "docker",
+        "fitness",
+        "fitness-tracker",
+        "gym",
+        "health",
+        "ios",
+        "mcp",
+        "nodejs",
+        "passkeys",
+        "progressive-web-applications",
+        "pwa",
+        "react",
+        "self-hosted",
+        "self-hosting",
+        "vite",
+        "webauthn",
+        "weightlifting",
+        "workout-tracker"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-07-18",
+      "first_date": "2026-10-24",
+      "last_date": "2026-12-02",
+      "dates": [
+        "2026-12-02",
+        "2026-11-28",
+        "2026-11-24",
+        "2026-11-20",
+        "2026-11-14",
+        "2026-11-10",
+        "2026-11-01",
+        "2026-10-28",
+        "2026-10-24"
+      ],
+      "times": 9
+    },
+    {
+      "full_name": "Kludex/starlette",
+      "url": "https://github.com/Kludex/starlette",
+      "description": "The little ASGI framework that shines. 🌟",
+      "summary": "学什么：学习 ASGI 协议的底层实现，掌握异步路由分发、依赖注入及中间件管道的设计模式\n适合谁：适合想深入理解 ASGI 协议及异步 Web 框架架构的 Python 开发者，或正在学习 FastAPI 的读者\n怎么读：建议从 `app.py` 入手理解 ASGI 应用启动流程，再深入 `routing.py` 和 `middleware.py`",
+      "stars": 12820,
+      "language": "Python",
+      "topics": [
+        "asgi",
+        "async",
+        "http",
+        "python",
+        "websockets"
+      ],
+      "categories": [
+        "Python"
+      ],
+      "platforms": [
+        "Python"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2018-06-25",
+      "first_date": "2026-10-23",
+      "last_date": "2026-12-02",
+      "dates": [
+        "2026-12-02",
+        "2026-12-01",
+        "2026-11-30",
+        "2026-11-27",
+        "2026-11-25",
+        "2026-11-23",
+        "2026-11-22",
+        "2026-11-21",
+        "2026-11-18",
+        "2026-11-15",
+        "2026-11-14",
+        "2026-11-13",
+        "2026-11-12",
+        "2026-11-11",
+        "2026-11-08",
+        "2026-11-07",
+        "2026-11-06",
+        "2026-11-05",
+        "2026-11-03",
+        "2026-10-30",
+        "2026-10-26",
+        "2026-10-25",
+        "2026-10-24",
+        "2026-10-23"
+      ],
+      "times": 24
+    },
+    {
+      "full_name": "l0ng-ai/openidea",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+      "summary": "解决什么：将 IntelliJ IDEA 风格的 IDE 功能移植到 Rust 构建的高性能原生应用中。\n适合谁：需要 IntelliJ 风格界面和丰富功能的 Windows 开发者。\n亮点：采用 Rust 和 Tauri 技术栈，完美复刻 IntelliJ IDEA 界面与功能，提供极速体验。",
+      "stars": 11801,
+      "language": "TypeScript",
+      "topics": [
+        "code-editor",
+        "cross-platform",
+        "dap",
+        "database-client",
+        "debugger",
+        "desktop-app",
+        "developer-tools",
+        "git",
+        "http-client",
+        "ide",
+        "intellij",
+        "lsp",
+        "rust",
+        "tauri",
+        "terminal"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-10-21",
+      "first_date": "2026-10-30",
+      "last_date": "2026-12-02",
+      "dates": [
+        "2026-12-02",
+        "2026-11-03",
+        "2026-10-30"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "niedev/RTranslator",
+      "url": "https://github.com/niedev/RTranslator",
+      "description": "Open source real-time translation app for Android that runs locally",
+      "summary": "提供安卓端本地离线实时翻译功能\n适合需要在无网络环境下进行实时翻译的安卓用户\n集成ONNX和Whisper/NLLB模型，支持本地离线运行",
+      "stars": 10753,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "bluetooth-le",
+        "mobile-app",
+        "nllb",
+        "offline",
+        "onnx",
+        "onnxruntime",
+        "realtime-translator",
+        "sentencepiece",
+        "transformers",
+        "translation",
+        "translator",
+        "whisper"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2020-03-30",
+      "first_date": "2026-12-02",
+      "last_date": "2026-12-02",
+      "dates": [
+        "2026-12-02"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "summary": "解决什么：利用 AI 生成和开发游戏，帮助开发者快速创建并发布 3D 和迷你游戏\n适合谁：游戏开发者、独立游戏开发者、寻求 AI 辅助游戏创作的个人或团队\n亮点：集成多种 AI 编码代理，支持游戏原型快速生成和多种平台发布",
+      "stars": 4902,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "game-development",
+        "game-engine",
+        "indie-game",
+        "local-first",
+        "mcp",
+        "mini-games",
+        "playable-ads",
+        "threejs",
+        "unity",
+        "unreal-engine",
+        "vibe-coding",
+        "wechat-minigame"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-25",
+      "first_date": "2026-11-28",
+      "last_date": "2026-12-02",
+      "dates": [
+        "2026-12-02",
+        "2026-11-28"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "summary": "解决什么：自动向数据经纪人发送退订和个人数据删除请求\n适合谁：需要保护个人隐私的用户，特别是关注 GDPR、CCPA 等隐私法规的用户\n亮点：免费开源的命令行工具，帮助用户对抗数据经纪人",
+      "stars": 4036,
+      "language": "Python",
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ],
+      "categories": [
+        "Linux",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-26",
+      "first_date": "2026-11-28",
+      "last_date": "2026-12-02",
+      "dates": [
+        "2026-12-02",
+        "2026-11-28"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "pierridotite/mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+      "summary": "利用 Claude Code 在 iOS 和 Android 模拟器上并行测试移动应用，自动发现流程、翻译、布局及无障碍性缺陷\n适合移动开发人员、QA 工程师及自动化测试团队，用于在 CI/CD 流程中测试 React Native、Flutter 和 Expo 应用\n在 GitHub 免费运行器上同时调度 20 个 AI 测试人员，实现大规模并行移动端自动化测试",
+      "stars": 3199,
+      "language": "Python",
+      "topics": [
+        "accessibility-testing",
+        "ai-agents",
+        "ai-testing",
+        "android",
+        "android-emulator",
+        "claude",
+        "claude-code",
+        "e2e-testing",
+        "exploratory-testing",
+        "expo",
+        "flutter",
+        "github-actions",
+        "ios",
+        "ios-simulator",
+        "llm",
+        "mobile-testing",
+        "qa",
+        "react-native",
+        "test-automation",
+        "ui-testing"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-16",
+      "first_date": "2026-11-24",
+      "last_date": "2026-12-02",
+      "dates": [
+        "2026-12-02",
+        "2026-11-24"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "opensetlabs/openset-llm",
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+      "summary": "解决在无 GPU 环境下通过普通 CPU 实现本地大语言模型快速推理的问题\n适合需要在无显卡硬件环境下本地部署大模型或构建 OpenAI 兼容 API 的开发者\n支持推测解码和三进制量化，提供 OpenAI 兼容的服务器接口",
+      "stars": 3184,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "avx512",
+        "cpu-inference",
+        "edge-ai",
+        "gguf",
+        "inference-engine",
+        "llama-cpp",
+        "llm",
+        "llm-inference",
+        "local-ai",
+        "local-llm",
+        "no-gpu",
+        "on-device-ai",
+        "openai-api",
+        "openai-compatible",
+        "quantization",
+        "qwen",
+        "self-hosted",
+        "speculative-decoding",
+        "ternary"
+      ],
+      "categories": [
+        "AI"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-11-13",
+      "first_date": "2026-11-28",
+      "last_date": "2026-12-02",
+      "dates": [
+        "2026-12-02",
+        "2026-11-28"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "metasequoiaime/msime",
+      "url": "https://github.com/metasequoiaime/msime",
+      "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
+      "summary": "解决多平台中文输入法开发与使用问题，提供统一的共享输入引擎\n需要在 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 等多系统使用中文输入法的用户\n使用 Rust 开发，共享引擎架构，近期涨星最快",
+      "stars": 1552,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "chinese",
+        "cpp",
+        "harmonyos",
+        "ime",
+        "input-method",
+        "inputmethodkit",
+        "ios",
+        "linux",
+        "macos",
+        "pinyin",
+        "rust",
+        "windows"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-09-02",
+      "first_date": "2026-10-25",
+      "last_date": "2026-12-02",
+      "dates": [
+        "2026-12-02",
+        "2026-11-20",
+        "2026-11-16",
+        "2026-11-11",
+        "2026-11-03",
+        "2026-10-30",
+        "2026-10-25"
+      ],
+      "times": 7
+    },
+    {
+      "full_name": "notinferred/keypaste",
+      "url": "https://github.com/notinferred/keypaste",
+      "description": "Open-source local secrets manager on a KeePass (KDBX) file: run apps without .env files, and AI agents get a secret only when you approve it or a rule you set allows it.",
+      "summary": "基于本地 KeePass 文件管理敏感信息，解决 AI 代理无权限访问密钥的问题\n需要安全密钥管理的开发者，以及使用 Claude Code 或 MCP 的 AI 代理用户\n开源本地密钥管理器，支持 AI 代理通过规则或批准获取密钥",
+      "stars": 1052,
+      "language": "C#",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "developer-tools",
+        "dotenv",
+        "environment-variables",
+        "human-in-the-loop",
+        "kdbx",
+        "keepass",
+        "keepassxc",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "password-manager",
+        "secrets-management"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-09-05",
+      "first_date": "2026-12-02",
+      "last_date": "2026-12-02",
+      "dates": [
+        "2026-12-02"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "sherwinvishesh/clara",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "summary": "解决什么：为使用编码代理的软件开发团队提供项目管理工具，通过 Markdown 在仓库中创建看板，用户使用 CLI 和网页版进行交互，代理使用 MCP 协议\n适合谁：需要与 AI 编码代理协同工作的软件开发团队，特别是采用敏捷开发流程和 Git 工作树的项目\n亮点：将项目管理与 AI 代理无缝集成，通过 Markdown 和 MCP 协议实现高效协作",
+      "stars": 741,
+      "language": "TypeScript",
+      "topics": [
+        "agile",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "git-worktree",
+        "kanban",
+        "markdown",
+        "mcp",
+        "model-context-protocol",
+        "project-management",
+        "typescript"
+      ],
+      "categories": [
+        "Linux",
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux",
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-26",
+      "first_date": "2026-12-02",
+      "last_date": "2026-12-02",
+      "dates": [
+        "2026-12-02"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "corespaceteam/MMSpace",
+      "url": "https://github.com/corespaceteam/MMSpace",
+      "description": "Run OpenHarmony on Android as a normal app — no root required. A lightweight, isolated environment for OpenHarmony and Harmony apps. | 在 Android 上以普通应用运行 OpenHarmony/开源鸿蒙，提供轻量、隔离的鸿蒙应用运行环境。",
+      "summary": "解决在 Android 上运行 OpenHarmony 系统的需求，无需 root 权限，提供轻量隔离环境\n适合想在 Android 设备上体验鸿蒙生态或运行鸿蒙应用的开发者与用户\n轻量级隔离环境，无需 root 即可在 Android 上运行 OpenHarmony",
+      "stars": 156,
+      "language": "",
+      "topics": [],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-10-25",
+      "first_date": "2026-11-15",
+      "last_date": "2026-12-02",
+      "dates": [
+        "2026-12-02",
+        "2026-11-15"
+      ],
+      "times": 2
+    },
     {
       "full_name": "ajeetdsouza/zoxide",
       "url": "https://github.com/ajeetdsouza/zoxide",
@@ -175,59 +832,6 @@
         "2026-11-06"
       ],
       "times": 6
-    },
-    {
-      "full_name": "Kludex/starlette",
-      "url": "https://github.com/Kludex/starlette",
-      "description": "The little ASGI framework that shines. 🌟",
-      "summary": "掌握 ASGI 协议与异步编程精髓，深入理解中间件模式及 HTTP 请求处理流程\n适合希望深入理解 Python 异步 Web 框架底层架构，或正在构建高性能异步服务的开发者\n建议从 `app.py` 入口文件开始，逐步阅读 `routing.py` 和 `middleware.py` 模块",
-      "stars": 12807,
-      "language": "Python",
-      "topics": [
-        "asgi",
-        "async",
-        "http",
-        "python",
-        "websockets"
-      ],
-      "categories": [
-        "Python"
-      ],
-      "platforms": [
-        "Python"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2018-06-25",
-      "first_date": "2026-10-23",
-      "last_date": "2026-12-01",
-      "dates": [
-        "2026-12-01",
-        "2026-11-30",
-        "2026-11-27",
-        "2026-11-25",
-        "2026-11-23",
-        "2026-11-22",
-        "2026-11-21",
-        "2026-11-18",
-        "2026-11-15",
-        "2026-11-14",
-        "2026-11-13",
-        "2026-11-12",
-        "2026-11-11",
-        "2026-11-08",
-        "2026-11-07",
-        "2026-11-06",
-        "2026-11-05",
-        "2026-11-03",
-        "2026-10-30",
-        "2026-10-26",
-        "2026-10-25",
-        "2026-10-24",
-        "2026-10-23"
-      ],
-      "times": 23
     },
     {
       "full_name": "erkamyaman/rust-anything",
@@ -1873,59 +2477,6 @@
       "times": 1
     },
     {
-      "full_name": "DuarteSantos8/openGym",
-      "url": "https://github.com/DuarteSantos8/openGym",
-      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
-      "summary": "提供开源的健身房与自重训练追踪方案，支持计划制定、训练记录及数据导入\n适合需要自托管健身应用、使用 Apple Watch 或 Android 设备记录训练的用户\n支持从主流健身 App 导入数据，支持 PWA 和 WebAuthn，近期涨星最快",
-      "stars": 24478,
-      "language": "JavaScript",
-      "topics": [
-        "apple-watch",
-        "bodyweight",
-        "docker",
-        "fitness",
-        "fitness-tracker",
-        "gym",
-        "health",
-        "ios",
-        "mcp",
-        "nodejs",
-        "passkeys",
-        "progressive-web-applications",
-        "pwa",
-        "react",
-        "self-hosted",
-        "self-hosting",
-        "vite",
-        "webauthn",
-        "weightlifting",
-        "workout-tracker"
-      ],
-      "categories": [
-        "安卓"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-07-18",
-      "first_date": "2026-10-24",
-      "last_date": "2026-11-28",
-      "dates": [
-        "2026-11-28",
-        "2026-11-24",
-        "2026-11-20",
-        "2026-11-14",
-        "2026-11-10",
-        "2026-11-01",
-        "2026-10-28",
-        "2026-10-24"
-      ],
-      "times": 8
-    },
-    {
       "full_name": "Sjj1024/PakePlus-Android",
       "url": "https://github.com/Sjj1024/PakePlus-Android",
       "description": "Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/Vue/React等项目构建为轻量级(小于5M)多端桌面应用和手机应用仅需几分钟. https://ppofficial.netlify.app",
@@ -2158,100 +2709,6 @@
       "times": 6
     },
     {
-      "full_name": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-      "summary": "将多个 AI 编程代理整合为全栈 AI 游戏工作室，支持快速构建和发布 3D 及小游戏\n适合希望利用 AI 快速生成游戏并发布到微信、抖音、TikTok 等平台的开发者\n它是 AI 游戏开发的“Unity & Unreal”，支持混音 100+ 病毒式游戏并集成多种 AI 代理",
-      "stars": 2478,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-game-generator",
-        "claude-code",
-        "codex",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "game-development",
-        "game-engine",
-        "indie-game",
-        "local-first",
-        "mcp",
-        "mini-games",
-        "threejs",
-        "unity",
-        "unreal-engine",
-        "vibe-coding",
-        "wechat-minigame"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-25",
-      "first_date": "2026-11-28",
-      "last_date": "2026-11-28",
-      "dates": [
-        "2026-11-28"
-      ],
-      "times": 1
-    },
-    {
-      "full_name": "opensetlabs/openset-llm",
-      "url": "https://github.com/opensetlabs/openset-llm",
-      "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
-      "summary": "解决什么：在普通 CPU 上实现快速本地 LLM 推理，无需 GPU，兼容 OpenAI 接口\n适合谁：需要在没有 GPU 环境下运行本地 LLM 推理的用户\n亮点：支持无 GPU、低内存的本地 OpenAI 兼容 LLM 推理引擎",
-      "stars": 2246,
-      "language": "Python",
-      "topics": [
-        "ai",
-        "avx512",
-        "cpu-inference",
-        "edge-ai",
-        "gguf",
-        "inference-engine",
-        "llama-cpp",
-        "llm",
-        "llm-inference",
-        "local-ai",
-        "local-llm",
-        "no-gpu",
-        "on-device-ai",
-        "openai-api",
-        "openai-compatible",
-        "quantization",
-        "qwen",
-        "self-hosted",
-        "speculative-decoding",
-        "ternary"
-      ],
-      "categories": [
-        "AI"
-      ],
-      "platforms": [
-        "AI"
-      ],
-      "pick": "ai",
-      "slot": "AI",
-      "kind": "search",
-      "created_at": "2026-11-13",
-      "first_date": "2026-11-28",
-      "last_date": "2026-11-28",
-      "dates": [
-        "2026-11-28"
-      ],
-      "times": 1
-    },
-    {
       "full_name": "riveran0226/windows-explorer-blur-mica",
       "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
       "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
@@ -2334,48 +2791,6 @@
       "slot": "Linux",
       "kind": "search",
       "created_at": "2026-11-27",
-      "first_date": "2026-11-28",
-      "last_date": "2026-11-28",
-      "dates": [
-        "2026-11-28"
-      ],
-      "times": 1
-    },
-    {
-      "full_name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "description": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "summary": "自动化向数据经纪人发送退出和删除请求，保护个人隐私\n关注个人隐私、希望从数据经纪人处移除个人信息的用户\n免费开源的 Python 工具，支持 MCP 协议，自动化处理隐私请求",
-      "stars": 884,
-      "language": "Python",
-      "topics": [
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr",
-        "lgpd",
-        "mcp",
-        "mcp-server",
-        "opt-out",
-        "personal-data",
-        "pipeda",
-        "privacy",
-        "privacy-tools",
-        "python"
-      ],
-      "categories": [
-        "Linux",
-        "AI神器"
-      ],
-      "platforms": [
-        "Linux",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-26",
       "first_date": "2026-11-28",
       "last_date": "2026-11-28",
       "dates": [
@@ -3949,54 +4364,6 @@
       "times": 1
     },
     {
-      "full_name": "pierridotite/mobile-agent-testers",
-      "url": "https://github.com/pierridotite/mobile-agent-testers",
-      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-      "summary": "利用 Claude Code 智能体在 iOS 和 Android 模拟器上并行测试，自动发现应用中的流程错误、翻译问题、布局缺陷及无障碍访问问题\n适合移动应用开发者、QA 测试人员及需要自动化测试覆盖 iOS 和 Android 的团队\n亮点在于利用 GitHub Actions 免费运行器，在 20 台不同设备上并行运行 20 个 AI 测试智能体",
-      "stars": 1612,
-      "language": "Python",
-      "topics": [
-        "accessibility-testing",
-        "ai-agents",
-        "ai-testing",
-        "android",
-        "android-emulator",
-        "claude",
-        "claude-code",
-        "e2e-testing",
-        "exploratory-testing",
-        "expo",
-        "flutter",
-        "github-actions",
-        "ios",
-        "ios-simulator",
-        "llm",
-        "mobile-testing",
-        "qa",
-        "react-native",
-        "test-automation",
-        "ui-testing"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-16",
-      "first_date": "2026-11-24",
-      "last_date": "2026-11-24",
-      "dates": [
-        "2026-11-24"
-      ],
-      "times": 1
-    },
-    {
       "full_name": "kuangyufei/kernel_liteos_a_note",
       "url": "https://github.com/kuangyufei/kernel_liteos_a_note",
       "description": "精读鸿蒙内核源码,百万汉字注解分析;百篇博客深入解剖,挖透内核地基工程.注解同步官方,工具文档齐全,多站点发布 . weharmonyos.com",
@@ -5435,52 +5802,6 @@
         "2026-11-02"
       ],
       "times": 2
-    },
-    {
-      "full_name": "metasequoiaime/msime",
-      "url": "https://github.com/metasequoiaime/msime",
-      "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
-      "summary": "解决什么：解决多平台中文输入法统一开发与使用问题，支持 Android、iOS、macOS、Linux、Windows 与 HarmonyOS\n适合谁：适合需要在 Android、iOS、macOS、Linux、Windows 及 HarmonyOS 等多平台使用中文输入法的用户\n亮点：使用 Rust 开发，采用共享输入引擎架构，近期涨星最快",
-      "stars": 1402,
-      "language": "Rust",
-      "topics": [
-        "android",
-        "chinese",
-        "cpp",
-        "harmonyos",
-        "ime",
-        "input-method",
-        "inputmethodkit",
-        "ios",
-        "linux",
-        "macos",
-        "pinyin",
-        "rust",
-        "windows"
-      ],
-      "categories": [
-        "鸿蒙",
-        "Linux",
-        "Windows"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-09-02",
-      "first_date": "2026-10-25",
-      "last_date": "2026-11-20",
-      "dates": [
-        "2026-11-20",
-        "2026-11-16",
-        "2026-11-11",
-        "2026-11-03",
-        "2026-10-30",
-        "2026-10-25"
-      ],
-      "times": 6
     },
     {
       "full_name": "imxieyi/Kernarium",
@@ -7361,31 +7682,6 @@
       "times": 1
     },
     {
-      "full_name": "corespaceteam/MMSpace",
-      "url": "https://github.com/corespaceteam/MMSpace",
-      "description": "Run OpenHarmony on Android as a normal app — no root required. A lightweight, isolated environment for OpenHarmony and Harmony apps. | 在 Android 上以普通应用运行 OpenHarmony/开源鸿蒙，提供轻量、隔离的鸿蒙应用运行环境。",
-      "summary": "在 Android 手机上运行 OpenHarmony 系统及鸿蒙应用，提供无需 Root 的轻量级运行环境\n适合希望在 Android 设备上体验或测试鸿蒙生态的开发者及普通用户\n轻量级且完全隔离的运行环境，无需 Root 权限",
-      "stars": 88,
-      "language": "",
-      "topics": [],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-10-25",
-      "first_date": "2026-11-15",
-      "last_date": "2026-11-15",
-      "dates": [
-        "2026-11-15"
-      ],
-      "times": 1
-    },
-    {
       "full_name": "warpdotdev/warp",
       "url": "https://github.com/warpdotdev/warp",
       "description": "Warp is an agentic development environment, born out of the terminal.",
@@ -7564,32 +7860,6 @@
       "dates": [
         "2026-11-13",
         "2026-11-02"
-      ],
-      "times": 2
-    },
-    {
-      "full_name": "google/googletest",
-      "url": "https://github.com/google/googletest",
-      "description": "GoogleTest - Google Testing and Mocking Framework",
-      "summary": "学什么：能学到单元测试框架的设计与实现，理解测试用例的组织和执行机制\n适合谁：适合有一定 C++ 基础和测试需求的开发者，尤其是需要构建复杂测试系统的工程师\n怎么读：先从框架的核心接口和宏定义入手，再逐步深入测试结果处理和插件机制",
-      "stars": 39738,
-      "language": "C++",
-      "topics": [],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2015-07-28",
-      "first_date": "2026-10-29",
-      "last_date": "2026-11-13",
-      "dates": [
-        "2026-11-13",
-        "2026-10-29"
       ],
       "times": 2
     },
@@ -8115,58 +8385,6 @@
         "2026-10-31"
       ],
       "times": 2
-    },
-    {
-      "full_name": "KnifeLemon/Filee",
-      "url": "https://github.com/KnifeLemon/Filee",
-      "description": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
-      "summary": "解决什么：提供免费的离线文件转换服务，支持263种格式，无需上传或安装Office\n适合谁：适合需要批量转换图片、文档、视频等263种格式的用户\n亮点：支持拖拽操作及HWP/HWPX格式转换",
-      "stars": 25591,
-      "language": "C#",
-      "topics": [
-        "audio-converter",
-        "avalonia",
-        "batch-conversion",
-        "converter",
-        "csharp",
-        "document-converter",
-        "docx-to-pdf",
-        "dotnet",
-        "drag-and-drop",
-        "file-conversion",
-        "file-converter",
-        "heic-converter",
-        "hwp",
-        "hwpx",
-        "image-converter",
-        "linux",
-        "macos",
-        "pdf-converter",
-        "video-converter",
-        "windows"
-      ],
-      "categories": [
-        "Linux",
-        "Windows"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-09-29",
-      "first_date": "2026-10-21",
-      "last_date": "2026-11-11",
-      "dates": [
-        "2026-11-11",
-        "2026-11-06",
-        "2026-11-04",
-        "2026-10-30",
-        "2026-10-26",
-        "2026-10-21"
-      ],
-      "times": 6
     },
     {
       "full_name": "simplex-chat/simplex-chat",
@@ -9932,48 +10150,6 @@
         "2026-11-04"
       ],
       "times": 1
-    },
-    {
-      "full_name": "l0ng-ai/openidea",
-      "url": "https://github.com/l0ng-ai/openidea",
-      "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
-      "summary": "解决什么：用 Rust 重构 IntelliJ IDEA 风格的 IDE，提供快速的原生编辑器、调试器、数据库及 HTTP 客户端，支持 60+ 语言。\n适合谁：适合追求高性能原生开发体验的开发者，特别是熟悉 IntelliJ IDEA 快捷键的用户。\n亮点：基于 Rust 和 Tauri 构建，在保持 IDE 体验的同时提供原生级性能。",
-      "stars": 5207,
-      "language": "TypeScript",
-      "topics": [
-        "code-editor",
-        "cross-platform",
-        "dap",
-        "database-client",
-        "debugger",
-        "desktop-app",
-        "developer-tools",
-        "git",
-        "http-client",
-        "ide",
-        "intellij",
-        "lsp",
-        "rust",
-        "tauri",
-        "terminal"
-      ],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-10-21",
-      "first_date": "2026-10-30",
-      "last_date": "2026-11-03",
-      "dates": [
-        "2026-11-03",
-        "2026-10-30"
-      ],
-      "times": 2
     },
     {
       "full_name": "Verlintas/NOIR",
