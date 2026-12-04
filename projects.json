@@ -1,8 +1,608 @@
 {
-  "generated_at": "2026-12-02T21:29:48.072614+00:00",
-  "total": 303,
-  "occurrences": 577,
+  "generated_at": "2026-12-04T00:53:57.046870+00:00",
+  "total": 308,
+  "occurrences": 592,
   "projects": [
+    {
+      "full_name": "vadimdemedes/ink",
+      "url": "https://github.com/vadimdemedes/ink",
+      "description": "🌈 React for interactive command-line apps",
+      "summary": "它为开发者提供了一个基于 React 的框架，用于构建具有交互式 UI 的命令行应用程序，无需复杂的原生代码。\n适合熟悉 React 和 JavaScript/TypeScript 的开发者，希望利用组件化思维快速构建交互式命令行工具。\n将 React 引入终端，支持 Flexbox 布局，让构建交互式 CLI 应用变得像开发 Web 应用一样简单。",
+      "stars": 40354,
+      "language": "TypeScript",
+      "topics": [
+        "cli",
+        "command-line",
+        "flexbox",
+        "interactive",
+        "javascript",
+        "react"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2017-06-12",
+      "first_date": "2026-12-04",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-12-04"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "允许用户在手机上本地运行 DeepSeek 模型，同时远程控制电脑进行 AI 编码任务\n适合希望在移动端进行 AI 编码并远程控制电脑的 Android 用户\nDeepSeek Harness 的 Flutter 移动端实现，近期涨星最快",
+      "stars": 37588,
+      "language": "Dart",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "categories": [
+        "安卓",
+        "AI神器"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-10-25",
+      "first_date": "2026-10-30",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-12-04",
+        "2026-11-30",
+        "2026-11-26",
+        "2026-11-22",
+        "2026-11-18",
+        "2026-11-14",
+        "2026-11-10",
+        "2026-11-05",
+        "2026-11-01",
+        "2026-10-30"
+      ],
+      "times": 10
+    },
+    {
+      "full_name": "Zackriya-Solutions/meetily",
+      "url": "https://github.com/Zackriya-Solutions/meetily",
+      "description": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai",
+      "summary": "解决会议记录隐私泄露问题，通过本地 Whisper/Parakeet 模型实现离线转录和说话人分离\n需要本地化处理敏感数据、寻求 Granola/Otter 等工具开源替代品的用户\n纯本地离线运行，无需云端服务器，开源 MIT 协议",
+      "stars": 33260,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "ai-meeting-assistant",
+        "llm",
+        "local-ai",
+        "mac",
+        "meeting-minutes",
+        "meeting-notes",
+        "offline-first",
+        "ollama",
+        "parakeet",
+        "privacy-focused",
+        "privacy-tools",
+        "rust",
+        "self-hosted",
+        "sortformer",
+        "speech-to-text",
+        "transcription",
+        "whisper",
+        "whisper-cpp",
+        "windows"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2024-12-26",
+      "first_date": "2026-12-04",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-12-04"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "summary": "这是一个AI自主渗透测试系统，用于自动化漏洞挖掘和红队安全测试\n适合漏洞赏金猎人、安全研究员及红队人员进行自动化安全测试\n支持自托管与模型无关，提供基于证据的漏洞发现，是Autumn-27项目的社区延续",
+      "stars": 31264,
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "categories": [
+        "Linux",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-10-08",
+      "first_date": "2026-11-21",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-12-04",
+        "2026-11-29",
+        "2026-11-25",
+        "2026-11-21"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "summary": "解决 AI 生成界面缺乏设计感的问题，将其转化为精美界面\n适合需要快速生成高质量 UI 界面的开发者或设计师\n利用 Claude 技能自动美化 AI 代码，提升界面视觉质感",
+      "stars": 25784,
+      "language": "JavaScript",
+      "topics": [],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-10-29",
+      "first_date": "2026-11-10",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-12-04",
+        "2026-11-30",
+        "2026-11-26",
+        "2026-11-22",
+        "2026-11-18",
+        "2026-11-14",
+        "2026-11-10"
+      ],
+      "times": 7
+    },
+    {
+      "full_name": "cesanta/mongoose",
+      "url": "https://github.com/cesanta/mongoose",
+      "description": "Embedded web server, with TCP/IP network stack, MQTT and Websocket",
+      "summary": "掌握嵌入式 C 语言中的 socket 编程、HTTP 协议状态机实现及单文件架构设计\n适合具备 C 语言基础，希望深入理解网络协议栈及嵌入式服务器实现的开发者\n先阅读 mongoose.c 的主循环与 socket 初始化，再深入 HTTP 请求解析与响应生成逻辑",
+      "stars": 13164,
+      "language": "C",
+      "topics": [
+        "embedded",
+        "http",
+        "iot",
+        "mqtt",
+        "tcp",
+        "tcpip",
+        "tls13",
+        "udp",
+        "web-server",
+        "webserver",
+        "websocket"
+      ],
+      "categories": [
+        "C"
+      ],
+      "platforms": [
+        "C"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2012-08-14",
+      "first_date": "2026-10-29",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-12-04",
+        "2026-11-16",
+        "2026-10-29"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "Kludex/starlette",
+      "url": "https://github.com/Kludex/starlette",
+      "description": "The little ASGI framework that shines. 🌟",
+      "summary": "学什么：掌握 ASGI 协议核心原理、异步路由机制及中间件链式处理模式。\n适合谁：适合希望深入理解 Python 异步 Web 框架底层实现或学习 ASGI 协议的进阶开发者。\n怎么读：建议从 Request/Response 对象入手，追踪路由分发与中间件链的执行流程。",
+      "stars": 12833,
+      "language": "Python",
+      "topics": [
+        "asgi",
+        "async",
+        "http",
+        "python",
+        "websockets"
+      ],
+      "categories": [
+        "Python"
+      ],
+      "platforms": [
+        "Python"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2018-06-25",
+      "first_date": "2026-10-23",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-12-04",
+        "2026-12-02",
+        "2026-12-01",
+        "2026-11-30",
+        "2026-11-27",
+        "2026-11-25",
+        "2026-11-23",
+        "2026-11-22",
+        "2026-11-21",
+        "2026-11-18",
+        "2026-11-15",
+        "2026-11-14",
+        "2026-11-13",
+        "2026-11-12",
+        "2026-11-11",
+        "2026-11-08",
+        "2026-11-07",
+        "2026-11-06",
+        "2026-11-05",
+        "2026-11-03",
+        "2026-10-30",
+        "2026-10-26",
+        "2026-10-25",
+        "2026-10-24",
+        "2026-10-23"
+      ],
+      "times": 25
+    },
+    {
+      "full_name": "wangzan101/Mika",
+      "url": "https://github.com/wangzan101/Mika",
+      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "summary": "提供运行在安卓设备端的 AI 代理，自动操作应用和网页以完成用户任务\n适合希望利用 AI 自动化操作安卓应用和网页以提升效率的用户\n基于 Jetpack Compose 和 LLM 的本地运行 AI 代理，实现应用自动化",
+      "stars": 10721,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "android",
+        "automation",
+        "jetpack-compose",
+        "kotlin",
+        "llm",
+        "mobile-agent"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-10-29",
+      "first_date": "2026-11-01",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-12-04",
+        "2026-11-24",
+        "2026-11-19",
+        "2026-11-05",
+        "2026-11-01"
+      ],
+      "times": 5
+    },
+    {
+      "full_name": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "summary": "解决什么：针对应用程序中的性能瓶颈，通过将热点函数移植到 Rust 来优化速度，无需重写整个代码库。\n适合谁：适合希望优化应用性能但不想重写整个代码库的开发者。\n亮点：结合性能分析与 AI 代理，将热点函数移植到 Rust，支持多种编程语言。",
+      "stars": 5820,
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "developer-tools",
+        "ffi",
+        "mcp",
+        "mcp-server",
+        "napi-rs",
+        "nodejs",
+        "optimization",
+        "performance",
+        "profiler",
+        "pyo3",
+        "python",
+        "rewrite-it-in-rust",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-21",
+      "first_date": "2026-11-24",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-12-04",
+        "2026-11-30",
+        "2026-11-24"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "Folkbench/folkbench",
+      "url": "https://github.com/Folkbench/folkbench",
+      "description": "AI API 中转站推荐与评测：中转站排行榜、中转站检测、Claude / GPT / Gemini 中转站对比 · AI API relay rankings · Folkbench Switch for Claude Code, Codex & Gemini CLI",
+      "summary": "解决什么：提供 AI API 中转站的评测和排行榜，帮助用户选择和对比不同中转站的性能\n适合谁：需要使用 AI API 并寻找最佳中转站的开发者或研究人员\n亮点：集成多种 AI 模型中转站的评测工具，方便用户进行性能比较和选择",
+      "stars": 5597,
+      "language": "TypeScript",
+      "topics": [
+        "ai-coding",
+        "aider",
+        "api-gateway",
+        "api-relay",
+        "benchmark",
+        "claude",
+        "claude-code",
+        "codex",
+        "data-security",
+        "deepseek",
+        "developer-tools",
+        "gemini",
+        "gemini-cli",
+        "llm",
+        "llm-benchmark",
+        "model-evaluation",
+        "openai-api",
+        "opencode",
+        "rust",
+        "tauri"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-10-02",
+      "first_date": "2026-11-21",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-12-04",
+        "2026-11-29",
+        "2026-11-21"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "Chevey339/kelivo",
+      "url": "https://github.com/Chevey339/kelivo",
+      "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
+      "summary": "解决什么：这是一个基于 Flutter 的 LLM 聊天客户端，支持移动端和桌面端，适配鸿蒙系统\n适合谁：适合鸿蒙开发者或需要跨平台 AI 聊天应用的用户\n亮点：近期涨星最快，支持多平台 LLM 聊天",
+      "stars": 4881,
+      "language": "Dart",
+      "topics": [
+        "ai",
+        "android",
+        "chatbot",
+        "chatbox",
+        "flutter",
+        "flutter-apps",
+        "harmony",
+        "harmonyos",
+        "ios",
+        "llm",
+        "openharmony"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2025-08-29",
+      "first_date": "2026-10-28",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-12-04",
+        "2026-11-30",
+        "2026-11-26",
+        "2026-11-22",
+        "2026-11-18",
+        "2026-11-14",
+        "2026-11-10",
+        "2026-10-28"
+      ],
+      "times": 8
+    },
+    {
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "summary": "将提示词转化为经过形式化验证的生产就绪代码\n适合使用 Claude Code 或 Cursor 的开发者\n前Cursor工程师打造，实现代码形式化验证",
+      "stars": 3995,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "formal-verification"
+      ],
+      "categories": [
+        "AI"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-11-23",
+      "first_date": "2026-11-29",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-12-04",
+        "2026-11-29"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "summary": "解决什么：在 Windows 桌面运行 macOS 应用程序，提供后台运行和集成应用窗口\n适合谁：需要在 Windows 系统上使用 macOS 应用的开发者或用户\n亮点：在 Windows 上实现 macOS 应用无缝运行和集成显示",
+      "stars": 2199,
+      "language": "C++",
+      "topics": [],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-12-02",
+      "first_date": "2026-12-04",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-12-04"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "microsoft/FreeHand",
+      "url": "https://github.com/microsoft/FreeHand",
+      "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+      "summary": "解决复杂编码任务中模型决策权不足的问题，通过极简配置实现高效自动化\n适合希望在终端中高效使用前沿大模型进行代码生成的开发者\n极简配置即可击败主流竞品，在所有测试中以最低成本获得最高分",
+      "stars": 1118,
+      "language": "Python",
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ],
+      "categories": [
+        "Linux",
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux",
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-17",
+      "first_date": "2026-12-04",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-12-04"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "cheinlu/HarmonyOS-groundhog-charging-system",
+      "url": "https://github.com/cheinlu/HarmonyOS-groundhog-charging-system",
+      "description": "土拨鼠开源充电系统是一套包含鸿蒙、微信小程序、云平台充电设备管理系统。 鸿蒙App使用HarmonyOS 4.0开发，小程序使用uniapp开发；功能涉及：登录、注册、查找充电站和充电站、在线充电、订单查询、个人中心等 云平台使用Vue3+vite+ts+Element Plus开发，多租户、权限、审计、充电站/充电桩管理、订单管理、价格规则、充值等 后台使用 Go 语言 goframe 框架",
+      "summary": "解决什么：为充电设备提供一套完整的鸿蒙App、微信小程序和云平台管理系统，实现用户和设备管理\n适合谁：适合开发鸿蒙充电系统或需要跨平台充电管理解决方案的开发者或企业\n亮点：一站式鸿蒙充电解决方案，包含App、小程序和云平台，功能全面",
+      "stars": 148,
+      "language": "Vue",
+      "topics": [],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2024-01-20",
+      "first_date": "2026-12-04",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-12-04"
+      ],
+      "times": 1
+    },
     {
       "full_name": "can1357/oh-my-pi",
       "url": "https://github.com/can1357/oh-my-pi",
@@ -177,60 +777,6 @@
         "2026-10-24"
       ],
       "times": 9
-    },
-    {
-      "full_name": "Kludex/starlette",
-      "url": "https://github.com/Kludex/starlette",
-      "description": "The little ASGI framework that shines. 🌟",
-      "summary": "学什么：学习 ASGI 协议的底层实现，掌握异步路由分发、依赖注入及中间件管道的设计模式\n适合谁：适合想深入理解 ASGI 协议及异步 Web 框架架构的 Python 开发者，或正在学习 FastAPI 的读者\n怎么读：建议从 `app.py` 入手理解 ASGI 应用启动流程，再深入 `routing.py` 和 `middleware.py`",
-      "stars": 12820,
-      "language": "Python",
-      "topics": [
-        "asgi",
-        "async",
-        "http",
-        "python",
-        "websockets"
-      ],
-      "categories": [
-        "Python"
-      ],
-      "platforms": [
-        "Python"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2018-06-25",
-      "first_date": "2026-10-23",
-      "last_date": "2026-12-02",
-      "dates": [
-        "2026-12-02",
-        "2026-12-01",
-        "2026-11-30",
-        "2026-11-27",
-        "2026-11-25",
-        "2026-11-23",
-        "2026-11-22",
-        "2026-11-21",
-        "2026-11-18",
-        "2026-11-15",
-        "2026-11-14",
-        "2026-11-13",
-        "2026-11-12",
-        "2026-11-11",
-        "2026-11-08",
-        "2026-11-07",
-        "2026-11-06",
-        "2026-11-05",
-        "2026-11-03",
-        "2026-10-30",
-        "2026-10-26",
-        "2026-10-25",
-        "2026-10-24",
-        "2026-10-23"
-      ],
-      "times": 24
     },
     {
       "full_name": "l0ng-ai/openidea",
@@ -1342,52 +1888,6 @@
       "times": 1
     },
     {
-      "full_name": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "summary": "将 DeepSeek Harness 装入口袋，实现手机本地运行及远程控制电脑\n适合安卓用户，特别是需要 AI 编码助手或远程控制电脑的开发者\n基于 Flutter 开发，近期涨星最快，支持本地及远程 AI 编码",
-      "stars": 34791,
-      "language": "Dart",
-      "topics": [
-        "ai-agent",
-        "android",
-        "android-app",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-tui",
-        "flutter",
-        "llm"
-      ],
-      "categories": [
-        "安卓",
-        "AI神器"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-10-25",
-      "first_date": "2026-10-30",
-      "last_date": "2026-11-30",
-      "dates": [
-        "2026-11-30",
-        "2026-11-26",
-        "2026-11-22",
-        "2026-11-18",
-        "2026-11-14",
-        "2026-11-10",
-        "2026-11-05",
-        "2026-11-01",
-        "2026-10-30"
-      ],
-      "times": 9
-    },
-    {
       "full_name": "pear-devs/pear-desktop",
       "url": "https://github.com/pear-devs/pear-desktop",
       "description": "Pear 🍐 is extension for music player",
@@ -1424,36 +1924,6 @@
         "2026-11-30"
       ],
       "times": 1
-    },
-    {
-      "full_name": "heydamir/unslop",
-      "url": "https://github.com/heydamir/unslop",
-      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "summary": "将 Claude 生成的粗糙原始 UI 代码转化为专业设计界面\n适合使用 Claude 进行 UI 开发或设计的开发者与设计师\n一键将 AI 生成的粗糙 UI 升级为专业设计界面",
-      "stars": 23704,
-      "language": "JavaScript",
-      "topics": [],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-10-29",
-      "first_date": "2026-11-10",
-      "last_date": "2026-11-30",
-      "dates": [
-        "2026-11-30",
-        "2026-11-26",
-        "2026-11-22",
-        "2026-11-18",
-        "2026-11-14",
-        "2026-11-10"
-      ],
-      "times": 6
     },
     {
       "full_name": "Cyan4973/xxHash",
@@ -1569,98 +2039,6 @@
         "2026-11-17"
       ],
       "times": 4
-    },
-    {
-      "full_name": "EL4CTEO/fast-anything",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-      "summary": "针对应用性能瓶颈，通过将缓慢的热点代码重写为 Rust 来提升运行速度\n希望在不重写整个应用的情况下优化性能的 Python、JS/TS 等语言开发者\n利用 AI 代理精准定位并重写应用中的性能瓶颈代码",
-      "stars": 4988,
-      "language": "Rust",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "claude-code-plugin",
-        "codex",
-        "developer-tools",
-        "ffi",
-        "mcp",
-        "mcp-server",
-        "napi-rs",
-        "nodejs",
-        "optimization",
-        "performance",
-        "profiler",
-        "pyo3",
-        "python",
-        "rewrite-it-in-rust",
-        "ruby",
-        "rust",
-        "typescript"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-21",
-      "first_date": "2026-11-24",
-      "last_date": "2026-11-30",
-      "dates": [
-        "2026-11-30",
-        "2026-11-24"
-      ],
-      "times": 2
-    },
-    {
-      "full_name": "Chevey339/kelivo",
-      "url": "https://github.com/Chevey339/kelivo",
-      "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
-      "summary": "提供跨平台的 LLM 聊天客户端，支持移动端和桌面端\n适合需要在移动端和桌面端使用大语言模型进行聊天的用户\n基于 Flutter 开发，支持 HarmonyOS，近期涨星最快",
-      "stars": 4840,
-      "language": "Dart",
-      "topics": [
-        "ai",
-        "android",
-        "chatbot",
-        "chatbox",
-        "flutter",
-        "flutter-apps",
-        "harmony",
-        "harmonyos",
-        "ios",
-        "llm",
-        "openharmony"
-      ],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2025-08-29",
-      "first_date": "2026-10-28",
-      "last_date": "2026-11-30",
-      "dates": [
-        "2026-11-30",
-        "2026-11-26",
-        "2026-11-22",
-        "2026-11-18",
-        "2026-11-14",
-        "2026-11-10",
-        "2026-10-28"
-      ],
-      "times": 7
     },
     {
       "full_name": "EL4CTEO/blender-skills",
@@ -1941,55 +2319,6 @@
       "times": 1
     },
     {
-      "full_name": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "summary": "解决什么：一个自托管、模型无关的 AI 自动化渗透测试系统，提供有证据支持的发现\n适合谁：网络安全专家、渗透测试人员、需要自动化安全测试的 Linux 用户\n亮点：快速涨星的 AGPL-3.0 许可 AI 渗透测试工具",
-      "stars": 24896,
-      "language": "Go",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "artex",
-        "autonomous-agents",
-        "bug-bounty",
-        "docker",
-        "golang",
-        "linux",
-        "llm",
-        "mcp",
-        "nextjs",
-        "penetration-testing",
-        "pentest",
-        "postgresql",
-        "rea",
-        "red-team",
-        "security",
-        "security-automation",
-        "sqlite",
-        "typescript"
-      ],
-      "categories": [
-        "Linux",
-        "AI神器"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-10-08",
-      "first_date": "2026-11-21",
-      "last_date": "2026-11-29",
-      "dates": [
-        "2026-11-29",
-        "2026-11-25",
-        "2026-11-21"
-      ],
-      "times": 3
-    },
-    {
       "full_name": "catchorg/Catch2",
       "url": "https://github.com/catchorg/Catch2",
       "description": "A modern, C++-native, test framework for unit-tests, TDD and BDD - using C++14, C++17 and later (C++11 support is in v2.x branch, and C++03 on the Catch1.x branch)",
@@ -2121,85 +2450,6 @@
         "2026-10-23"
       ],
       "times": 3
-    },
-    {
-      "full_name": "Folkbench/folkbench",
-      "url": "https://github.com/Folkbench/folkbench",
-      "description": "AI API 中转站推荐与评测：中转站排行榜、中转站检测、Claude / GPT / Gemini 中转站对比 · AI API relay rankings · Folkbench Switch for Claude Code, Codex & Gemini CLI",
-      "summary": "解决用户难以找到、对比和验证 AI API 中转站的问题，提供评测与检测工具\n适合需要使用或切换 Claude Code、Codex、Gemini CLI 等工具的 AI 开发者\n提供中转站排行榜、检测工具及 CLI 插件，一站式解决 API 中转站选择难题",
-      "stars": 4418,
-      "language": "TypeScript",
-      "topics": [
-        "ai-coding",
-        "aider",
-        "api-gateway",
-        "api-relay",
-        "benchmark",
-        "claude",
-        "claude-code",
-        "codex",
-        "data-security",
-        "deepseek",
-        "developer-tools",
-        "gemini",
-        "gemini-cli",
-        "llm",
-        "llm-benchmark",
-        "model-evaluation",
-        "openai-api",
-        "opencode",
-        "rust",
-        "tauri"
-      ],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-10-02",
-      "first_date": "2026-11-21",
-      "last_date": "2026-11-29",
-      "dates": [
-        "2026-11-29",
-        "2026-11-21"
-      ],
-      "times": 2
-    },
-    {
-      "full_name": "DeadInternetStudios/100x-engineer-skill",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "summary": "将提示词转化为经过形式化验证的生产级代码\n适合需要快速生成高质量、可验证代码的开发者\n结合形式化验证技术，确保代码严谨且可直接投入生产",
-      "stars": 1908,
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "cursor",
-        "formal-verification"
-      ],
-      "categories": [
-        "AI"
-      ],
-      "platforms": [
-        "AI"
-      ],
-      "pick": "ai",
-      "slot": "AI",
-      "kind": "search",
-      "created_at": "2026-11-23",
-      "first_date": "2026-11-29",
-      "last_date": "2026-11-29",
-      "dates": [
-        "2026-11-29"
-      ],
-      "times": 1
     },
     {
       "full_name": "Leaf82770/windows-mica-backdrop-customizer",
@@ -4294,44 +4544,6 @@
         "2026-11-24"
       ],
       "times": 1
-    },
-    {
-      "full_name": "wangzan101/Mika",
-      "url": "https://github.com/wangzan101/Mika",
-      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-      "summary": "解决什么：在安卓设备上运行 AI 代理，自动操作应用和网页完成用户任务\n适合谁：安卓用户，需要自动化处理日常任务，提高效率\n亮点：基于本地 AI 的安卓自动化代理工具",
-      "stars": 9824,
-      "language": "Kotlin",
-      "topics": [
-        "accessibility",
-        "ai-agent",
-        "android",
-        "automation",
-        "jetpack-compose",
-        "kotlin",
-        "llm",
-        "mobile-agent"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI"
-      ],
-      "pick": "ai",
-      "slot": "AI",
-      "kind": "search",
-      "created_at": "2026-10-29",
-      "first_date": "2026-11-01",
-      "last_date": "2026-11-24",
-      "dates": [
-        "2026-11-24",
-        "2026-11-19",
-        "2026-11-05",
-        "2026-11-01"
-      ],
-      "times": 4
     },
     {
       "full_name": "ivall/xcl",
@@ -6916,44 +7128,6 @@
       "dates": [
         "2026-11-16",
         "2026-11-04"
-      ],
-      "times": 2
-    },
-    {
-      "full_name": "cesanta/mongoose",
-      "url": "https://github.com/cesanta/mongoose",
-      "description": "Embedded web server, with TCP/IP network stack, MQTT and Websocket",
-      "summary": "学什么：掌握 C 语言 socket 编程技巧，深入理解 HTTP 协议的状态机实现\n适合谁：适合 C 语言开发者及想深入理解网络协议栈的嵌入式工程师\n怎么读：从 mongoose.c 的主循环和请求处理函数入手",
-      "stars": 13135,
-      "language": "C",
-      "topics": [
-        "embedded",
-        "http",
-        "iot",
-        "mqtt",
-        "tcp",
-        "tcpip",
-        "tls13",
-        "udp",
-        "web-server",
-        "webserver",
-        "websocket"
-      ],
-      "categories": [
-        "C"
-      ],
-      "platforms": [
-        "C"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2012-08-14",
-      "first_date": "2026-10-29",
-      "last_date": "2026-11-16",
-      "dates": [
-        "2026-11-16",
-        "2026-10-29"
       ],
       "times": 2
     },
