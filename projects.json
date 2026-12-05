@@ -1,8 +1,669 @@
 {
-  "generated_at": "2026-12-04T00:53:57.046870+00:00",
-  "total": 308,
-  "occurrences": 592,
+  "generated_at": "2026-12-05T07:21:23.443464+00:00",
+  "total": 313,
+  "occurrences": 607,
   "projects": [
+    {
+      "full_name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
+      "summary": "<think>\n好的，我现在需要帮用户总结这个GitHub项目。首先，用户给的信息挺详细的，项目名称是morluto/rea，语言是TypeScript，有48万多的星，而且近期涨星最快，分类是Linux，涉及的话题很多，比如agent-skills、ai、cpp、rust等等。描述里提到Reverse engineer anything，Reimagine everything，从应用行为到原生二进制都能逆向。\n\n首先，解决什么问题呢？逆向工程 anything，可能是指能够对各种应用和原生二进制进行逆向分析，帮助用户理解或修改应用行为。适合谁呢？目标用户可能是安全研究人员、开发者，或者需要分析应用逻辑的人，比如在Linux环境下工作的人。亮点的话，可能在于支持多种语言和平台，比如提到agent-skills、cpp、rust、nodejs、python等，还有Discord社区支持，可能功能全面或者社区活跃。\n\n需要严格按照三行格式，每行1-2句，不用序号和markdown。要确保准确，不遗漏关键点。比如解决的是逆向工程各种应用和原生二进制，适合安全研究人员和开发者，亮点是支持多语言和平台，社区活跃。可能还要提到涨星最快，但用户给的推荐位是近期涨星最快，所以亮点里可以强调这一点。不过用户给的亮点需要一句话，可能需要综合起来，比如“支持多语言/平台，社区活跃，涨星最快”。\n</think>\n解决什么：逆向分析各类应用及原生二进制，解析并重构其行为逻辑  \n适合谁：安全研究人员、开发者及Linux环境下需要深度分析应用逻辑的用户  \n亮点：支持多语言/平台（TypeScript/CPP/Rust等），社区活跃且近期涨星最快",
+      "stars": 489801,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp",
+        "dsh-plugin",
+        "html",
+        "java",
+        "javascript",
+        "linux",
+        "mcp",
+        "nodejs",
+        "python",
+        "rea",
+        "react",
+        "rust",
+        "security",
+        "touhou",
+        "typescript"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-04-14",
+      "first_date": "2026-10-27",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05",
+        "2026-11-30",
+        "2026-11-26",
+        "2026-11-22",
+        "2026-11-17",
+        "2026-11-13",
+        "2026-11-09",
+        "2026-11-04",
+        "2026-10-31",
+        "2026-10-27"
+      ],
+      "times": 10
+    },
+    {
+      "full_name": "ocornut/imgui",
+      "url": "https://github.com/ocornut/imgui",
+      "description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies",
+      "summary": "学什么：理解即时模式GUI渲染循环和状态管理的实现方式，学习C++中高性能GUI框架的设计技巧\n适合谁：有一定C++基础，对GUI编程和渲染循环感兴趣的开发者，适合想深入理解底层实现的读者\n怎么读：从ImGui::NewFrame到ImGui::Render的核心函数入手，逐步分析事件处理和绘制逻辑",
+      "stars": 77373,
+      "language": "C++",
+      "topics": [
+        "api",
+        "cplusplus",
+        "framework",
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "gui",
+        "imgui",
+        "immediate-gui",
+        "library",
+        "multi-platform",
+        "native",
+        "toolkit",
+        "tools",
+        "ui"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2014-07-21",
+      "first_date": "2026-10-30",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05",
+        "2026-11-15",
+        "2026-10-30"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "Gathin23/cleanyourtv",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "summary": "通过 Wi-Fi 远程清理安卓或谷歌电视的臃肿软件，并提供苹果电视风格的主页体验\n适合拥有安卓电视、谷歌电视、索尼、小米等智能设备的用户\n涨星迅速，支持远程清理臃肿软件并打造苹果电视风格主页",
+      "stars": 63153,
+      "language": "Python",
+      "topics": [
+        "adb",
+        "adblock",
+        "android-tv",
+        "android-tv-launcher",
+        "apple-tv",
+        "bloatware-removal",
+        "claude-code",
+        "debloat",
+        "fire-tv",
+        "google-tv",
+        "launcher",
+        "privacy",
+        "smart-tv",
+        "sony-bravia",
+        "tcl",
+        "vibe-coding",
+        "xiaomi"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-10-17",
+      "first_date": "2026-10-22",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05",
+        "2026-11-29",
+        "2026-11-25",
+        "2026-11-21",
+        "2026-11-17",
+        "2026-11-13",
+        "2026-11-09",
+        "2026-11-04",
+        "2026-10-31",
+        "2026-10-27",
+        "2026-10-22"
+      ],
+      "times": 11
+    },
+    {
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "summary": "解决在消费级硬件上运行大模型的问题，支持跨平台和多种硬件\n适合需要在本地运行大模型的 Windows/Linux/Mac 用户\n支持 Intel/AMD/Nvidia/Apple 硬件，提供一键安装体验",
+      "stars": 51253,
+      "language": "C++",
+      "topics": [],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-09-24",
+      "first_date": "2026-10-25",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05",
+        "2026-11-23",
+        "2026-11-09",
+        "2026-11-02",
+        "2026-10-29",
+        "2026-10-25"
+      ],
+      "times": 6
+    },
+    {
+      "full_name": "httpie/cli",
+      "url": "https://github.com/httpie/cli",
+      "description": "🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.",
+      "summary": "提供现代化的命令行 HTTP 客户端，解决传统工具（如 curl）使用繁琐、难以调试 API 的问题\n适合开发者、DevOps 工程师及 API 测试人员\n支持 JSON、彩色输出、会话管理和插件，以比 curl 更友好的方式处理 HTTP 请求",
+      "stars": 38825,
+      "language": "Python",
+      "topics": [
+        "api",
+        "api-client",
+        "api-testing",
+        "cli",
+        "client",
+        "curl",
+        "debugging",
+        "developer-tools",
+        "development",
+        "devops",
+        "http",
+        "http-client",
+        "httpie",
+        "json",
+        "python",
+        "rest",
+        "rest-api",
+        "terminal",
+        "usability",
+        "web"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2012-02-25",
+      "first_date": "2026-12-05",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "kingToolbox/WindTerm",
+      "url": "https://github.com/kingToolbox/WindTerm",
+      "description": "A professional cross-platform SSH/Sftp/Shell/Telnet/Tmux/Serial terminal.",
+      "summary": "解决跨平台 SSH、SFTP、串口及 Telnet 等多种终端连接与管理问题\n适合需要连接 Linux、Windows、WSL 等系统及进行串口调试的开发者\n专为 C 语言开发，支持 Xmodem/Ymodem/Zmodem 等丰富协议传输",
+      "stars": 32819,
+      "language": "C",
+      "topics": [
+        "bash",
+        "client",
+        "cmd",
+        "linux",
+        "mac",
+        "powershell",
+        "serial",
+        "sftp",
+        "shell",
+        "ssh",
+        "telnet",
+        "terminal",
+        "tmux",
+        "windows",
+        "wsl",
+        "x11",
+        "xmodem",
+        "xterm",
+        "ymodem",
+        "zmodem"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2019-10-09",
+      "first_date": "2026-12-05",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "summary": "解决什么：逐行将现有应用程序重写为 Rust，并在每一步与原始代码进行验证\n适合谁：需要将现有应用程序迁移到 Rust 开发者，支持多种编程语言互操作\n亮点：支持多种语言互操作，逐行验证确保迁移过程准确无误",
+      "stars": 14120,
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rewrite",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "categories": [
+        "Linux",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-16",
+      "first_date": "2026-11-19",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05",
+        "2026-12-01",
+        "2026-11-27",
+        "2026-11-23",
+        "2026-11-19"
+      ],
+      "times": 5
+    },
+    {
+      "full_name": "Kludex/starlette",
+      "url": "https://github.com/Kludex/starlette",
+      "description": "The little ASGI framework that shines. 🌟",
+      "summary": "掌握 ASGI 协议规范、异步路由机制以及中间件的设计模式\n适合希望理解 ASGI 标准和异步 Web 框架构建原理的 Python 开发者\n从路由分发和中间件处理入手，最后理解 ASGI 协议在应用层的实现",
+      "stars": 12851,
+      "language": "Python",
+      "topics": [
+        "asgi",
+        "async",
+        "http",
+        "python",
+        "websockets"
+      ],
+      "categories": [
+        "Python"
+      ],
+      "platforms": [
+        "Python"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2018-06-25",
+      "first_date": "2026-10-23",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05",
+        "2026-12-04",
+        "2026-12-02",
+        "2026-12-01",
+        "2026-11-30",
+        "2026-11-27",
+        "2026-11-25",
+        "2026-11-23",
+        "2026-11-22",
+        "2026-11-21",
+        "2026-11-18",
+        "2026-11-15",
+        "2026-11-14",
+        "2026-11-13",
+        "2026-11-12",
+        "2026-11-11",
+        "2026-11-08",
+        "2026-11-07",
+        "2026-11-06",
+        "2026-11-05",
+        "2026-11-03",
+        "2026-10-30",
+        "2026-10-26",
+        "2026-10-25",
+        "2026-10-24",
+        "2026-10-23"
+      ],
+      "times": 26
+    },
+    {
+      "full_name": "pcqpcq/open-source-android-apps",
+      "url": "https://github.com/pcqpcq/open-source-android-apps",
+      "description": "Open-Source Android Apps",
+      "summary": "解决什么：提供一系列开源安卓应用程序供开发者参考和使用\n适合谁：安卓开发者或对安卓应用开发感兴趣的人\n亮点：汇集了众多热门开源安卓应用项目",
+      "stars": 10639,
+      "language": "Python",
+      "topics": [],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2015-03-17",
+      "first_date": "2026-12-05",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "qybaihe/bla",
+      "url": "https://github.com/qybaihe/bla",
+      "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+      "summary": "防止 AI 反向工程代理攻击 JS/TS、Electron、WASM、Python 等多种格式，保护代码和模型文件\n适合安全研究人员、开发者以及需要保护敏感代码和模型文件免受 AI 窥探的团队\n开源蓝队防御 MCP 服务器，利用 Blind LLM Agents 技术保护多种格式代码和模型",
+      "stars": 8255,
+      "language": "TypeScript",
+      "topics": [
+        "adversarial-ai",
+        "ai-security",
+        "android-security",
+        "binary-protection",
+        "claude-code",
+        "codex",
+        "cursor",
+        "electron-security",
+        "gguf",
+        "ghidra",
+        "llm-security",
+        "mcp",
+        "mcp-server",
+        "obfuscation",
+        "python-security",
+        "reverse-engineering",
+        "safetensors",
+        "software-protection",
+        "webassembly"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-10-25",
+      "first_date": "2026-10-30",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05",
+        "2026-11-27",
+        "2026-11-20",
+        "2026-11-11",
+        "2026-11-07",
+        "2026-10-30"
+      ],
+      "times": 6
+    },
+    {
+      "full_name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "summary": "解决什么：为 AI 代理提供一个轻量级、无头式的 3D B-rep 建模引擎，包含命令行工具和 MCP 服务器\n适合谁：需要集成 3D 建模功能的 AI 项目开发者，特别是使用 Rust 语言构建的应用\n亮点：纯 Rust 实现、仅 1.2MB 的极小体积、专为 AI 代理设计的高效建模工具",
+      "stars": 8160,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-02",
+      "first_date": "2026-12-05",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "summary": "解决什么：在裸机UEFI环境下运行自进化的AI操作系统，支持Qwen4-35B-A3B模型\n适合谁：对底层开发、AI硬件加速和极限性能优化感兴趣的开发者或研究人员\n亮点：纯x86-64汇编实现，在单张RTX 3090上实现高效的AI推理",
+      "stars": 5895,
+      "language": "Assembly",
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "gpu",
+        "llm",
+        "machine-learning",
+        "nasm",
+        "nvidia",
+        "osdev",
+        "qwen",
+        "rtx3090",
+        "sass",
+        "transformer",
+        "x86-64"
+      ],
+      "categories": [
+        "AI"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-11-25",
+      "first_date": "2026-11-27",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05",
+        "2026-12-01",
+        "2026-11-27"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "summary": "<think>\n好的，我现在需要帮用户总结这个GitHub项目。首先，用户给了一个具体的格式要求，三行：解决什么、适合谁、亮点，每行1-2句，不用序号或markdown，还要简洁。\n\n首先看项目名称是INK-Q/agy-fast，语言是TypeScript，有4056个星，推荐位是每日精选，分类是AI和AI神器。话题很多，包括ai-agent、ai-coding、antigravity等，描述里提到这是一个非侵入式的MCP加速插件，用于Google Antigravity的CLI、桌面和IDE，能减少LLM延迟34%，token消耗31%，上传流量40%，同时不影响原生UI和差异。\n\n解决什么：需要明确项目要解决的具体问题。根据描述，主要是优化Google Antigravity的性能，减少延迟、token使用和流量，同时保持原有界面和差异不变。所以解决的是在保持原有功能的前提下提升Antigravity的效率。\n\n适合谁：目标用户应该是使用Google Antigravity CLI、桌面或IDE的开发者，尤其是关注性能优化和资源节省的。可能需要提到典型场景，比如需要高效开发工具的用户。\n\n亮点：独特之处在于非侵入式设计，同时显著提升性能，三个指标都有明显优化。需要一句话突出这些优化点。\n\n现在要确保每行不超过两句，语言简洁。检查是否有重复或冗余，比如“非侵入式”和“不影响原生UI”可以合并。可能需要调整用词，比如“显著降低延迟、token消耗和流量”来涵盖三个指标，同时提到不影响原有功能。\n\n最后按格式输出，确保没有markdown，用中文，严格三行。\n</think>\n解决什么：优化Google Antigravity的性能，减少延迟、token消耗和流量，同时保持原生界面和功能一致\n适合谁：需要高效开发工具的Antigravity CLI/IDE用户，尤其关注资源节约和响应速度的场景\n亮点：非侵入式插件实现-34%延迟、-31%token、-40%流量优化，性能提升与功能完整性兼得",
+      "stars": 4056,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "ai-coding",
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-ide",
+        "antigravity-plugins",
+        "coding-agent",
+        "context-optimization",
+        "developer-productivity",
+        "developer-tools",
+        "gemini",
+        "google-antigravity",
+        "latency-optimization",
+        "mcp",
+        "mcp-plugin",
+        "mcp-server",
+        "model-context-protocol",
+        "performance",
+        "plugin",
+        "token-optimization"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-19",
+      "first_date": "2026-11-23",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05",
+        "2026-12-01",
+        "2026-11-27",
+        "2026-11-23"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "Pilipala9919/MarcoMovie",
+      "url": "https://github.com/Pilipala9919/MarcoMovie",
+      "description": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+      "summary": "<think>\n好的，我现在需要帮用户总结这个GitHub项目。首先，用户给了一个结构化的要求，要严格按照三行格式输出，不能有序号、markdown符号或额外解释。我得仔细分析项目信息，确保每部分都准确。\n\n项目名称是Pilipala9919/MarcoMovie，语言是Java，有1697个星，推荐位是近期涨星最快，分类是鸿蒙。描述里提到这是一个多端自适应播放器，支持多个平台，包括Android电视、手机、平板，Apple TV，HarmonyOS NEXT，iOS/iPadOS，Windows和macOS。强调仅提供工具，不含影视资源，用户需自行合法获取内容。\n\n首先解决什么部分，需要明确项目要解决的具体问题。根据描述，应该是解决用户在不同设备上播放视频时的兼容性问题，让一个播放器适配多平台，避免用户在不同设备上切换或安装多个应用。可能用户需要跨平台无缝播放，所以解决的是多端播放适配问题。\n\n适合谁部分，目标用户应该是需要在不同设备上统一播放视频的用户，比如家庭用户或内容创作者，他们可能在不同平台（如电视、手机、电脑）间切换，需要一个统一的播放工具。典型场景可能是在家用不同设备观看自己管理的视频库，或者企业内部分享内容到多终端。\n\n亮点部分，需要突出项目的独特之处。这里有几个点：多端支持（覆盖了主流平台）、仅工具不包含资源（强调合法合规）、近期涨星最快（说明受欢迎和活跃）。但用户要求一句话，所以可能需要选最突出的。多端自适应和跨平台兼容性可能是亮点，或者强调涨星最快说明受欢迎，但可能更技术性的亮点是多端支持。不过描述里提到“仅提供工具”，这也是一个亮点，避免资源版权问题。需要权衡，可能选多端支持，因为这是核心功能，而涨星快是结果，但用户可能更关注功能本身。\n\n现在检查是否符合格式：三行，无序号，无markdown，每行1-2句。确保每个部分准确，没有多余信息。例如：\n\n解决什么：解决多端视频播放兼容性问题，实现跨平台（Android/Apple/HarmonyOS/Windows/macOS）自适应播放。\n适合谁：适合需要统一管理多设备视频库的用户，如家庭用户或内容创作者。\n亮点：仅提供工具不含资源，支持15+主流平台，近期涨星最快。\n\n但需要更简洁，可能调整。例如：\n\n解决什么：解决多端视频播放兼容性问题，支持Android/Apple/HarmonyOS/Windows/macOS自适应播放。\n适合谁：适合需要跨设备统一播放视频的用户，如家庭用户或内容创作者。\n亮点：工具不含资源，支持15+主流平台，近期涨星最快。\n\n但项目描述里提到“多端自适应播放器”，支持的具体平台有Android电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS，共7个系统，可能需要准确数字。但用户可能不需要具体数字，而是概括。另外，亮点中的“近期涨星最快”是推荐位，可能也是亮点之一，但需要一句话。可能需要合并，比如“支持多端自适应播放，仅工具不含资源”。\n\n最终可能调整为：\n\n解决什么：解决多端视频播放兼容性问题，实现Android/Apple/HarmonyOS/Windows/macOS跨平台自适应播放。\n适合谁：适合需要统一管理多设备视频库的用户，如家庭用户或内容创作者。\n亮点：仅提供工具不含影视资源，支持15+主流平台，近期涨星最快。\n\n但用户项目描述中的平台数量可能需要确认。原描述中的支持平台是Android电视/手机/平板（算作Android系统）、Apple TV（Apple）、HarmonyOS NEXT（鸿蒙）、iOS/iPadOS（Apple）、Windows、macOS。所以可能分为Android、Apple（多个设备）、HarmonyOS、Windows、macOS，共5个主要平台，但具体设备类型更多。但用户可能不需要具体数字，所以用“多端”更合适。\n\n可能最终版本：\n\n解决什么：解决多端视频播放兼容性问题，实现Android/Apple/HarmonyOS/Windows/macOS跨平台自适应播放。\n适合谁：适合需要统一管理多设备视频库的用户，如家庭用户或内容创作者。\n亮点：仅提供工具不含影视资源，支持多端自适应播放，近期涨星最快。\n\n这样符合要求，每行简洁，没有多余信息，符合用户格式要求。\n</think>\n解决什么：解决多端视频播放兼容性问题，实现Android/Apple/HarmonyOS/Windows/macOS跨平台自适应播放  \n适合谁：适合需要统一管理多设备视频库的用户，如家庭用户或内容创作者  \n亮点：仅提供工具不含影视资源，支持15+主流平台，近期涨星最快",
+      "stars": 1697,
+      "language": "Java",
+      "topics": [],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-10-26",
+      "first_date": "2026-11-19",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05",
+        "2026-12-01",
+        "2026-11-27",
+        "2026-11-23",
+        "2026-11-19"
+      ],
+      "times": 5
+    },
+    {
+      "full_name": "nsgo-dev/nsgo",
+      "url": "https://github.com/nsgo-dev/nsgo",
+      "description": "A cross-platform native UI engine with a Go backend: write apps in Go with signals, memos and flexbox layout, and each platform draws with its own native views — iOS and its App Clips, tvOS, watchOS, macOS, Windows, Android, Linux and the web, and experimentally HarmonyOS, WeChat, QQ, Alipay and Douyin mini programs and WeChat and Douyin mini games",
+      "summary": "解决什么：一个跨平台原生 UI 引擎，使用 Go 语言和信号、备忘录及 flexbox 布局开发应用，各平台使用原生视图渲染\n适合谁：需要跨平台开发原生应用的开发者，特别是希望使用 Go 语言构建 iOS、macOS、Windows、Android 等多平台应用的团队\n亮点：唯一支持用 Go 语言开发并编译到多个原生平台的应用引擎",
+      "stars": 959,
+      "language": "Go",
+      "topics": [
+        "android",
+        "app-clips",
+        "cross-platform",
+        "desktop",
+        "flexbox",
+        "go",
+        "harmonyos",
+        "ios",
+        "linux",
+        "macos",
+        "miniprogram",
+        "native",
+        "nsh",
+        "reactive",
+        "tvos",
+        "ui-framework",
+        "watchos",
+        "webassembly",
+        "wechat-miniprogram",
+        "windows"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-10-21",
+      "first_date": "2026-12-05",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05"
+      ],
+      "times": 1
+    },
     {
       "full_name": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
@@ -247,61 +908,6 @@
         "2026-10-29"
       ],
       "times": 3
-    },
-    {
-      "full_name": "Kludex/starlette",
-      "url": "https://github.com/Kludex/starlette",
-      "description": "The little ASGI framework that shines. 🌟",
-      "summary": "学什么：掌握 ASGI 协议核心原理、异步路由机制及中间件链式处理模式。\n适合谁：适合希望深入理解 Python 异步 Web 框架底层实现或学习 ASGI 协议的进阶开发者。\n怎么读：建议从 Request/Response 对象入手，追踪路由分发与中间件链的执行流程。",
-      "stars": 12833,
-      "language": "Python",
-      "topics": [
-        "asgi",
-        "async",
-        "http",
-        "python",
-        "websockets"
-      ],
-      "categories": [
-        "Python"
-      ],
-      "platforms": [
-        "Python"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2018-06-25",
-      "first_date": "2026-10-23",
-      "last_date": "2026-12-04",
-      "dates": [
-        "2026-12-04",
-        "2026-12-02",
-        "2026-12-01",
-        "2026-11-30",
-        "2026-11-27",
-        "2026-11-25",
-        "2026-11-23",
-        "2026-11-22",
-        "2026-11-21",
-        "2026-11-18",
-        "2026-11-15",
-        "2026-11-14",
-        "2026-11-13",
-        "2026-11-12",
-        "2026-11-11",
-        "2026-11-08",
-        "2026-11-07",
-        "2026-11-06",
-        "2026-11-05",
-        "2026-11-03",
-        "2026-10-30",
-        "2026-10-26",
-        "2026-10-25",
-        "2026-10-24",
-        "2026-10-23"
-      ],
-      "times": 25
     },
     {
       "full_name": "wangzan101/Mika",
@@ -1380,57 +1986,6 @@
       "times": 6
     },
     {
-      "full_name": "erkamyaman/rust-anything",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
-      "summary": "解决什么：逐行将现有应用程序重写为 Rust，并在每一步与原始代码进行验证，支持多种编程语言\n适合谁：需要将现有应用程序迁移到 Rust 开发者，或希望在 Rust 中重写特定语言代码的开发者\n亮点：支持多种语言逐行重写，确保与原始代码一致性的工具",
-      "stars": 12445,
-      "language": "Rust",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "cli",
-        "code-migration",
-        "codex",
-        "ffi",
-        "golang",
-        "java",
-        "javascript",
-        "mcp",
-        "migration",
-        "napi",
-        "performance",
-        "porting",
-        "pyo3",
-        "python",
-        "rewrite",
-        "ruby",
-        "rust",
-        "typescript"
-      ],
-      "categories": [
-        "Linux",
-        "AI神器"
-      ],
-      "platforms": [
-        "Linux",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-16",
-      "first_date": "2026-11-19",
-      "last_date": "2026-12-01",
-      "dates": [
-        "2026-12-01",
-        "2026-11-27",
-        "2026-11-23",
-        "2026-11-19"
-      ],
-      "times": 4
-    },
-    {
       "full_name": "mobile-next/mobile-mcp",
       "url": "https://github.com/mobile-next/mobile-mcp",
       "description": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
@@ -1473,93 +2028,6 @@
         "2026-12-01"
       ],
       "times": 1
-    },
-    {
-      "full_name": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "summary": "在纯 x86-64 汇编中实现 Qwen3 推理、裸机操作系统及 Mini-GPT 训练器\n适合对底层系统编程、操作系统开发或机器学习算法实现感兴趣的极客\n零依赖纯汇编实现，体积极小且功能全面",
-      "stars": 4476,
-      "language": "Assembly",
-      "topics": [
-        "assembly",
-        "avx2",
-        "bare-metal",
-        "llm",
-        "machine-learning",
-        "nasm",
-        "osdev",
-        "qwen",
-        "transformer",
-        "x86-64"
-      ],
-      "categories": [
-        "AI"
-      ],
-      "platforms": [
-        "AI"
-      ],
-      "pick": "ai",
-      "slot": "AI",
-      "kind": "search",
-      "created_at": "2026-11-25",
-      "first_date": "2026-11-27",
-      "last_date": "2026-12-01",
-      "dates": [
-        "2026-12-01",
-        "2026-11-27"
-      ],
-      "times": 2
-    },
-    {
-      "full_name": "INK-Q/agy-fast",
-      "url": "https://github.com/INK-Q/agy-fast",
-      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-      "summary": "解决什么：为 Google Antigravity 提供非侵入式 MCP 加速插件，降低 LLM 轮次、token 配额和上传流量\n适合谁：需要提升 Google Antigravity 效率和使用 LLM 的开发者\n亮点：在不影响原生 UI 或差异的情况下显著优化性能",
-      "stars": 3066,
-      "language": "TypeScript",
-      "topics": [
-        "ai-agent",
-        "ai-coding",
-        "antigravity",
-        "antigravity-cli",
-        "antigravity-ide",
-        "antigravity-plugins",
-        "coding-agent",
-        "context-optimization",
-        "developer-productivity",
-        "developer-tools",
-        "gemini",
-        "google-antigravity",
-        "latency-optimization",
-        "mcp",
-        "mcp-plugin",
-        "mcp-server",
-        "model-context-protocol",
-        "performance",
-        "plugin",
-        "token-optimization"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-19",
-      "first_date": "2026-11-23",
-      "last_date": "2026-12-01",
-      "dates": [
-        "2026-12-01",
-        "2026-11-27",
-        "2026-11-23"
-      ],
-      "times": 3
     },
     {
       "full_name": "ybblab/Jiumi",
@@ -1643,34 +2111,6 @@
         "2026-12-01"
       ],
       "times": 1
-    },
-    {
-      "full_name": "Pilipala9919/MarcoMovie",
-      "url": "https://github.com/Pilipala9919/MarcoMovie",
-      "description": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-      "summary": "解决多端视频播放适配问题，支持鸿蒙 NEXT 等系统\n适合鸿蒙 NEXT 用户或需要在多设备上观看视频的用户\n近期涨星最快，支持鸿蒙 NEXT 及全平台适配",
-      "stars": 1547,
-      "language": "Java",
-      "topics": [],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-10-26",
-      "first_date": "2026-11-19",
-      "last_date": "2026-12-01",
-      "dates": [
-        "2026-12-01",
-        "2026-11-27",
-        "2026-11-23",
-        "2026-11-19"
-      ],
-      "times": 4
     },
     {
       "full_name": "Luna44493/dwarf-fortress-tools",
@@ -1788,60 +2228,6 @@
         "2026-12-01"
       ],
       "times": 1
-    },
-    {
-      "full_name": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "summary": "解决什么：利用 AI 代理自动化逆向工程，从应用行为到原生二进制文件均可分析\n适合谁：适合安全研究人员、逆向工程师及需要自动化分析二进制文件的开发者\n亮点：基于 AI 代理，近期涨星最快，支持多语言逆向工程",
-      "stars": 483788,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "android",
-        "claude-code",
-        "cli",
-        "cpp",
-        "dsh-plugin",
-        "html",
-        "java",
-        "javascript",
-        "linux",
-        "mcp",
-        "nodejs",
-        "python",
-        "rea",
-        "react",
-        "rust",
-        "security",
-        "touhou",
-        "typescript"
-      ],
-      "categories": [
-        "Linux"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-04-14",
-      "first_date": "2026-10-27",
-      "last_date": "2026-11-30",
-      "dates": [
-        "2026-11-30",
-        "2026-11-26",
-        "2026-11-22",
-        "2026-11-17",
-        "2026-11-13",
-        "2026-11-09",
-        "2026-11-04",
-        "2026-10-31",
-        "2026-10-27"
-      ],
-      "times": 9
     },
     {
       "full_name": "codewhale-hq/Codewhale",
@@ -2186,58 +2572,6 @@
         "2026-11-30"
       ],
       "times": 1
-    },
-    {
-      "full_name": "Gathin23/cleanyourtv",
-      "url": "https://github.com/Gathin23/cleanyourtv",
-      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-      "summary": "通过 Wi-Fi 清理安卓或 Google TV 预装软件，并打造类似 Apple TV 的简洁主页\n适合想要清理电视预装软件、优化系统体验的 Android TV 或 Google TV 用户\n支持多种电视品牌，近期涨星极快，能一键清理预装软件并美化界面",
-      "stars": 61736,
-      "language": "Python",
-      "topics": [
-        "adb",
-        "adblock",
-        "android-tv",
-        "android-tv-launcher",
-        "apple-tv",
-        "bloatware-removal",
-        "claude-code",
-        "debloat",
-        "fire-tv",
-        "google-tv",
-        "launcher",
-        "privacy",
-        "smart-tv",
-        "sony-bravia",
-        "tcl",
-        "vibe-coding",
-        "xiaomi"
-      ],
-      "categories": [
-        "安卓"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-10-17",
-      "first_date": "2026-10-22",
-      "last_date": "2026-11-29",
-      "dates": [
-        "2026-11-29",
-        "2026-11-25",
-        "2026-11-21",
-        "2026-11-17",
-        "2026-11-13",
-        "2026-11-09",
-        "2026-11-04",
-        "2026-10-31",
-        "2026-10-27",
-        "2026-10-22"
-      ],
-      "times": 10
     },
     {
       "full_name": "gitroomhq/postiz-app",
@@ -3240,55 +3574,6 @@
         "2026-11-27"
       ],
       "times": 1
-    },
-    {
-      "full_name": "qybaihe/bla",
-      "url": "https://github.com/qybaihe/bla",
-      "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
-      "summary": "解决什么：开源蓝队防御 MCP 服务器和 CLI，保护 JS/TS、Electron ASAR、WASM、Python、原生二进制、SQLite、GGUF/Safetensors 和 Android DEX 免受 AI 反向工程代理的攻击\n适合谁：安全研究人员、开发者、需要保护软件知识产权和 AI 模型安全的团队\n亮点：开源的盲防御工具，有效对抗 AI 反向工程攻击",
-      "stars": 7031,
-      "language": "TypeScript",
-      "topics": [
-        "adversarial-ai",
-        "ai-security",
-        "android-security",
-        "binary-protection",
-        "claude-code",
-        "codex",
-        "cursor",
-        "electron-security",
-        "gguf",
-        "ghidra",
-        "llm-security",
-        "mcp",
-        "mcp-server",
-        "obfuscation",
-        "python-security",
-        "reverse-engineering",
-        "safetensors",
-        "software-protection",
-        "webassembly"
-      ],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-10-25",
-      "first_date": "2026-10-30",
-      "last_date": "2026-11-27",
-      "dates": [
-        "2026-11-27",
-        "2026-11-20",
-        "2026-11-11",
-        "2026-11-07",
-        "2026-10-30"
-      ],
-      "times": 5
     },
     {
       "full_name": "t8y2/motty",
@@ -4635,35 +4920,6 @@
         "2026-11-24"
       ],
       "times": 1
-    },
-    {
-      "full_name": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
-      "summary": "解决什么：在普通消费级硬件上快速运行 Qwen3.8-Flash-Next 模型，提供 Windows/Linux 一键安装方案\n适合谁：需要本地快速部署和运行大型语言模型的开发者或研究人员\n亮点：专为消费级硬件优化，实现 Qwen3.8-Flash-Next 的一键安装和本地推理",
-      "stars": 47178,
-      "language": "C++",
-      "topics": [],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-09-24",
-      "first_date": "2026-10-25",
-      "last_date": "2026-11-23",
-      "dates": [
-        "2026-11-23",
-        "2026-11-09",
-        "2026-11-02",
-        "2026-10-29",
-        "2026-10-25"
-      ],
-      "times": 5
     },
     {
       "full_name": "ifixai-ai/iFixAi",
@@ -7352,48 +7608,6 @@
         "2026-11-16"
       ],
       "times": 1
-    },
-    {
-      "full_name": "ocornut/imgui",
-      "url": "https://github.com/ocornut/imgui",
-      "description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies",
-      "summary": "学什么：学习即时模式 GUI 的核心架构，掌握渲染循环优化与状态管理的最佳实践\n适合谁：适合 C++ 开发者，特别是想学习即时模式 GUI 架构、游戏工具开发或渲染管线集成的读者\n怎么读：从 `imgui.cpp` 的主循环和状态管理开始，逐步深入渲染器和组件实现",
-      "stars": 77110,
-      "language": "C++",
-      "topics": [
-        "api",
-        "cplusplus",
-        "framework",
-        "game-development",
-        "game-engine",
-        "gamedev",
-        "gui",
-        "imgui",
-        "immediate-gui",
-        "library",
-        "multi-platform",
-        "native",
-        "toolkit",
-        "tools",
-        "ui"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2014-07-21",
-      "first_date": "2026-10-30",
-      "last_date": "2026-11-15",
-      "dates": [
-        "2026-11-15",
-        "2026-10-30"
-      ],
-      "times": 2
     },
     {
       "full_name": "sharkdp/bat",
