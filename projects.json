@@ -1,8 +1,665 @@
 {
-  "generated_at": "2026-12-05T07:21:23.443464+00:00",
-  "total": 313,
-  "occurrences": 607,
+  "generated_at": "2026-12-06T07:10:47.346414+00:00",
+  "total": 321,
+  "occurrences": 622,
   "projects": [
+    {
+      "full_name": "1Panel-dev/1Panel",
+      "url": "https://github.com/1Panel-dev/1Panel",
+      "description": "🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform. 1Panel 是专门为 AI 服务器打造的管理面板。",
+      "summary": "解决什么：为 Linux 服务器提供现代化、开源的管理面板，并支持 AI 服务器管理\n适合谁：需要管理 Linux 服务器及 AI 应用的开发者、运维人员\n亮点：集成多种 AI 工具和服务器管理功能的一站式轻量级平台",
+      "stars": 37597,
+      "language": "Go",
+      "topics": [
+        "agent",
+        "deepseek-harness",
+        "docker",
+        "docker-ui",
+        "hermes",
+        "hermes-agent",
+        "linux",
+        "lnmp",
+        "ollama",
+        "openclaw",
+        "openresty",
+        "qwenpaw",
+        "webmin"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2022-07-19",
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "DevToys-app/DevToys",
+      "url": "https://github.com/DevToys-app/DevToys",
+      "description": "A Swiss Army knife for developers.",
+      "summary": "<think>\n好的，我需要帮用户总结这个GitHub项目DevToys-app/DevToys。首先，用户要求用中文简洁总结，严格按三行格式，不要序号、markdown和额外解释。\n\n先看项目信息。名称是DevToys，用C#写的，有32370个星，推荐位是人气最高，分类是Linux和Windows。话题包括Blazor、跨平台、C#、桌面应用等。描述是“开发者瑞士军刀”。\n\n解决什么：项目要解决的具体问题。根据描述，它是一个开发者工具集合，可能解决开发者需要多个工具时的切换问题，提供一站式解决方案。比如快速测试代码、调试工具等。\n\n适合谁：目标用户或场景。应该是开发人员，特别是使用C#或跨平台桌面应用的开发者，可能用于Windows、Linux、macOS，适合需要高效开发工具集的场景。\n\n亮点：独特之处。提到是C#开发的跨平台工具，结合Fluent Design和WinUI，可能还有扩展性。比如支持多种操作系统，集成现代UI，或者丰富的内置工具。\n\n检查是否符合格式：三行，无序号、无markdown，每行内容正确。确保每行1-2句，简洁准确。\n</think>\n解决什么：为开发者提供一站式集成多种实用工具的轻量级应用，解决开发中频繁切换工具的痛点  \n适合谁：C#跨平台桌面应用开发者，适用于Windows/Linux/macOS系统，支持快速原型开发与调试  \n亮点：基于Blazor和Fluent Design构建，内置200+工具且支持扩展，实现代码片段执行、正则测试等高效开发场景",
+      "stars": 32370,
+      "language": "C#",
+      "topics": [
+        "blazor",
+        "cross-platform",
+        "csharp",
+        "desktop",
+        "desktop-app",
+        "desktop-application",
+        "developer-tools",
+        "extensible",
+        "fluent",
+        "fluent-design",
+        "linux",
+        "macos",
+        "mica",
+        "syntax-highlighting",
+        "typescript",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "winui"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2021-09-29",
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Kludex/starlette",
+      "url": "https://github.com/Kludex/starlette",
+      "description": "The little ASGI framework that shines. 🌟",
+      "summary": "学什么：深入理解 ASGI 协议规范，掌握异步 HTTP/WS 处理及中间件设计模式\n适合谁：适合希望深入理解 ASGI 协议及异步 Web 框架底层原理的 Python 工程师\n怎么读：从 Application 类和 Router 类入手，逐步分析中间件与请求响应处理流程",
+      "stars": 12867,
+      "language": "Python",
+      "topics": [
+        "asgi",
+        "async",
+        "http",
+        "python",
+        "websockets"
+      ],
+      "categories": [
+        "Python"
+      ],
+      "platforms": [
+        "Python"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2018-06-25",
+      "first_date": "2026-10-23",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06",
+        "2026-12-05",
+        "2026-12-04",
+        "2026-12-02",
+        "2026-12-01",
+        "2026-11-30",
+        "2026-11-27",
+        "2026-11-25",
+        "2026-11-23",
+        "2026-11-22",
+        "2026-11-21",
+        "2026-11-18",
+        "2026-11-15",
+        "2026-11-14",
+        "2026-11-13",
+        "2026-11-12",
+        "2026-11-11",
+        "2026-11-08",
+        "2026-11-07",
+        "2026-11-06",
+        "2026-11-05",
+        "2026-11-03",
+        "2026-10-30",
+        "2026-10-26",
+        "2026-10-25",
+        "2026-10-24",
+        "2026-10-23"
+      ],
+      "times": 27
+    },
+    {
+      "full_name": "ersinkoc/phonebox",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+      "summary": "<think>\n好的，我现在需要帮用户总结这个GitHub项目。首先，用户给了一个具体的格式要求，三行：解决什么、适合谁、亮点，每行1-2句，不用序号和markdown，也不能有额外解释。\n\n先看项目信息。项目名称是ersinkoc/phonebox，用JavaScript，有12577个星，近期涨星最快，分类是Linux和Windows，话题包括android、home-assistant、stream-deck等等。描述里说可以把旧安卓手机变成可定制的桌面面板和触控面板，支持系统统计、AI编码、媒体和自动化，有124个组件和30个模板，13种语言，USB或Wi-Fi连接，不需要云。\n\n解决什么：需要明确项目解决的具体问题。用户可能想利用旧手机，将其转化为桌面辅助工具，替代传统外设，比如Stream Deck或者面板。所以解决的是如何将旧安卓手机转化为多功能桌面控制面板，提升工作效率和个性化。\n\n适合谁：目标用户应该是拥有旧安卓手机的用户，特别是那些使用Linux、Windows或macOS，喜欢自动化、智能家居或需要系统监控的人。可能包括开发者、技术爱好者，或者需要多任务处理的办公用户。\n\n亮点：需要突出独特之处。项目有大量组件和模板，支持多语言，无需云服务，连接方式灵活。所以亮点应该是无需云、多语言支持、丰富的组件和模板，以及跨平台兼容性。\n\n检查是否符合格式要求，每行不超过两句，没有序号或markdown。确认无误后，整理成三行输出。\n</think>\n解决什么：将旧安卓手机改造为支持多系统（Linux/Windows/macOS）的可定制桌面控制面板和触控设备，提供系统监控、AI编码、媒体控制等自动化功能  \n适合谁：拥有旧手机的技术爱好者、开发者或需要个性化桌面控制的多任务办公用户  \n亮点：无需云服务支持13种语言，内置124个组件和30个模板，兼容USB/Wi-Fi连接主流智能设备",
+      "stars": 12577,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "claude-code",
+        "codex",
+        "dashboard",
+        "desk-panel",
+        "dotnet",
+        "home-assistant",
+        "linux",
+        "macos",
+        "old-phone",
+        "smart-stack",
+        "stream-deck",
+        "system-monitor",
+        "tailscale",
+        "webhooks",
+        "widgets",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-11-07",
+      "first_date": "2026-11-17",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06",
+        "2026-11-30",
+        "2026-11-26",
+        "2026-11-21",
+        "2026-11-17"
+      ],
+      "times": 5
+    },
+    {
+      "full_name": "LSPosed/MagiskOnWSALocal",
+      "url": "https://github.com/LSPosed/MagiskOnWSALocal",
+      "description": "Integrate Magisk root and Google Apps into WSA (Windows Subsystem for Android)",
+      "summary": "在 Windows 子系统 Android (WSA) 中集成 Magisk Root 和 Google 应用\n适合需要在 Windows 环境下使用 Root 权限及谷歌服务的安卓用户\n专为 Windows 11 打造，实现 Magisk Root 与 WSA 深度融合的热门方案",
+      "stars": 10610,
+      "language": "Shell",
+      "topics": [
+        "android",
+        "google-apps",
+        "magisk",
+        "windows",
+        "windows11",
+        "wsa"
+      ],
+      "categories": [
+        "安卓",
+        "Windows"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2022-08-14",
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "summary": "解决什么：提供一个现代的 Windows 任务管理器，具有更好的性能和用户体验\n适合谁：Windows 用户，特别是需要更高效任务管理和系统监控的用户\n亮点：使用 Rust 和 GPUI Kit 构建，提供比传统任务管理器更流畅的界面和功能",
+      "stars": 5741,
+      "language": "Rust",
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-10-12",
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "zeux/pugixml",
+      "url": "https://github.com/zeux/pugixml",
+      "description": "Light-weight, simple and fast XML parser for C++ with XPath support",
+      "summary": "学什么：能学到 C++ 内存池和迭代器的设计技巧，以及如何实现一个轻量级高效的 XML 解析库\n适合谁：适合有一定 C++ 基础，对内存管理和设计模式感兴趣的读者阅读\n怎么读：先从 main.cpp 入手了解整体框架，再逐个阅读 Parser 和 Node 类的实现",
+      "stars": 4678,
+      "language": "C++",
+      "topics": [
+        "dom",
+        "xml",
+        "xml-parser",
+        "xpath"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2012-07-06",
+      "first_date": "2026-10-31",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06",
+        "2026-11-16",
+        "2026-10-31"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "pierridotite/mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+      "summary": "利用 Claude Code 代理在 iOS 模拟器和 Android 模拟器上并行测试，自动发现应用中的流程错误、翻译、布局及无障碍问题\n适合移动应用开发者和 QA 团队，特别是使用 React Native、Flutter 或 Expo 的团队，用于自动化移动端测试\n亮点是利用 GitHub 免费运行器实现 20 个 AI 测试员在 20 台不同设备上并行测试，极大提升测试效率",
+      "stars": 3746,
+      "language": "Python",
+      "topics": [
+        "accessibility-testing",
+        "ai-agents",
+        "ai-testing",
+        "android",
+        "android-emulator",
+        "claude",
+        "claude-code",
+        "e2e-testing",
+        "exploratory-testing",
+        "expo",
+        "flutter",
+        "github-actions",
+        "ios",
+        "ios-simulator",
+        "llm",
+        "mobile-testing",
+        "qa",
+        "react-native",
+        "test-automation",
+        "ui-testing"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-16",
+      "first_date": "2026-11-24",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06",
+        "2026-12-02",
+        "2026-11-24"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "erkamyaman/unslop-anything",
+      "url": "https://github.com/erkamyaman/unslop-anything",
+      "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+      "summary": "检测并修复移动端、Web 端应用中“AI 感”过重的 UI/UX 问题\n适合使用 Claude 的开发者及设计师，用于提升应用视觉质量\n作为 Claude 的 Agent Skill，能自动识别并修复 AI 风格的 UI/UX",
+      "stars": 3092,
+      "language": "JavaScript",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "agent-skills-tools",
+        "agents",
+        "agentskills",
+        "ai-slop",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "expo",
+        "flutter",
+        "frontend",
+        "ionic",
+        "jetpack-compose",
+        "mobile",
+        "react-native",
+        "swiftui",
+        "ui",
+        "ux",
+        "vibe-coding"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-09",
+      "first_date": "2026-12-01",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06",
+        "2026-12-01"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "qianyiai/KuroCat",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "description": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
+      "summary": "解决什么：提供免费开源的 3D/2D 桌面宠物与 AI 伴侣，支持跨平台使用\n适合谁：适合寻求桌面宠物体验、键盘可视化或 AI 伴侣功能的用户\n亮点：基于 Rust/Tauri 开发，支持 MCP 协议，兼具桌面宠物与 AI 伴侣功能",
+      "stars": 2937,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "ai-companion",
+        "android",
+        "bongo-cat",
+        "bongocat",
+        "claude-code",
+        "codex",
+        "cross-platform",
+        "desktop-pet",
+        "keyboard-visualizer",
+        "kurocat",
+        "linux",
+        "macos",
+        "mcp",
+        "obs-studio",
+        "open-source",
+        "rust",
+        "tauri",
+        "typing-cat",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux",
+        "Windows",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-21",
+      "first_date": "2026-11-26",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06",
+        "2026-11-26"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "InlitX/GymMane",
+      "url": "https://github.com/InlitX/GymMane",
+      "description": "Offline gym log for Android. No account, no ads, no internet.",
+      "summary": "解决什么：一款安卓离线健身记录应用，无需账户、广告或互联网连接\n适合谁：注重隐私和离线功能的安卓健身爱好者\n亮点：完全离线且注重隐私的健身记录工具",
+      "stars": 2233,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "bodybuilding",
+        "dart",
+        "exercises",
+        "f-droid",
+        "fitness",
+        "flutter",
+        "gym",
+        "gym-app",
+        "health",
+        "privacy",
+        "self-hosted",
+        "workout",
+        "workout-app",
+        "workout-tracker"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-08-05",
+      "first_date": "2026-10-21",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06",
+        "2026-11-06",
+        "2026-10-21"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "rinbayconra1977/mit-institute-free-ai-api",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "summary": "提供免费且统一的 OpenAI 兼容接口，聚合 Claude、GPT、GLM 等主流大模型\n适合开发者及需要免费访问主流大模型 API 的用户\nMIT 背书，永久免费，且通过单一接口兼容 OpenAI 格式调用多种模型",
+      "stars": 1223,
+      "language": "",
+      "topics": [
+        "ai-api",
+        "ai-models",
+        "api-gateway",
+        "artificial-intelligence",
+        "chatbot",
+        "claude",
+        "developer-tools",
+        "free-ai",
+        "free-api",
+        "free-llm",
+        "glm",
+        "gpt",
+        "institute",
+        "institute-of-technology",
+        "llm",
+        "llm-api",
+        "massachusetts-institute-of-technology",
+        "mit",
+        "openai-compatible",
+        "opencode"
+      ],
+      "categories": [
+        "AI"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-04",
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "summary": "解决什么：为 Blender 提供基于 AI 的辅助工具和场景工具，支持多智能体工作流，实现视觉聊天和自动化操作\n适合谁：Blender 用户，特别是需要 AI 辅助进行 3D 建模、场景编辑和自动化流程的设计师和开发者\n亮点：集成多种 LLM 模型，提供强大的 AI 聊天和场景工具支持",
+      "stars": 1206,
+      "language": "",
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "blender",
+        "blender-addon",
+        "blender-ai",
+        "blender-automation",
+        "blender-mcp",
+        "blender-plugin",
+        "blender-scripting",
+        "bpy",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "llm",
+        "mcp",
+        "mcp-for-blender",
+        "mcp-server",
+        "model-context-protocol",
+        "ollama",
+        "opencode"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-04",
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "dongxinsuperman/ai-phone",
+      "url": "https://github.com/dongxinsuperman/ai-phone",
+      "description": "iOS / Android / HarmonyOS 三端真机 + 三端虚拟机 AI 自动化中台 · 让你的 AI 直连并操作移动设备。支持自然语言驱动任务执行，提供开箱即用的设备调度、多设备并发与报告回传。",
+      "summary": "<think>\n好的，我现在需要帮用户总结这个GitHub项目，按照他们给的格式来。首先，用户要求严格三行，没有序号、markdown，也不能有额外解释。我得仔细看项目信息。\n\n项目名称是dongxinsuperman/ai-phone，语言Python，stars有141，推荐位是人气最高，分类鸿蒙，topics包括ai-automation、mobile-automation等。描述里提到支持iOS、Android、鸿蒙三端真机和虚拟机，AI自动化中台，自然语言驱动任务，设备调度、多设备并发和报告回传。\n\n解决什么部分，得抓住核心问题。项目主要是让AI能直接连接并操作移动设备，支持多平台，自动化测试或任务执行。所以解决的是跨平台移动设备自动化操作的问题，特别是AI与设备的无缝对接。\n\n适合谁的话，目标用户应该是需要自动化测试、UI操作或者多设备任务管理的开发者，可能是在做移动应用测试、自动化运维或者需要跨平台集成的团队。典型场景比如测试团队用AI自动执行测试用例，或者企业用AI管理多设备任务。\n\n亮点部分，要突出独特之处。自然语言驱动任务执行这点很关键，因为很多工具可能需要脚本，而这里用自然语言更易用。另外多平台支持（包括鸿蒙）和真机+虚拟机结合，设备调度和并发处理也是亮点，可能比其他工具更全面。\n\n现在检查是否符合格式，三行，每行用冒号后面接内容，不用标点。确保没有多余的解释，严格按照要求。可能需要注意项目名称中的斜杠是否要保留，但用户给的例子中没有，所以可能直接写名称。最后确认每个部分的信息准确，不超过1-2句。\n</think>\n解决什么：实现AI直接连接并操作iOS/Android/HarmonyOS真机及虚拟机，支持跨平台自动化任务执行\n适合谁：移动应用测试团队、需要多设备协同的AI开发者及企业自动化运维人员\n亮点：自然语言驱动任务执行，集成设备调度与多设备并发处理能力",
+      "stars": 141,
+      "language": "Python",
+      "topics": [
+        "ai-automation",
+        "android",
+        "harmonyos",
+        "ios",
+        "mobile-automation",
+        "mobile-testing",
+        "real-device",
+        "scrcpy",
+        "ui-automation",
+        "visual-automation",
+        "vlm",
+        "webdriveragent"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-04-28",
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "fluxwarm/antares-harmony-engine-evo",
+      "url": "https://github.com/fluxwarm/antares-harmony-engine-evo",
+      "description": "Antares Harmony Engine Evo: vocal harmony generation plugin for Windows 10/11, with four-part harmony voicing, chord-based pitch shifting, vibrato and humanization controls and real-time MIDI harmony triggering for studio vocal production.",
+      "summary": "解决什么：为 Windows 10/11 用户开发一款人声和声生成插件，支持四声部和声编排、和弦基音移调、颤音和人性化处理，以及实时 MIDI 和声触发功能\n适合谁：音乐制作人和录音室工程师，用于提升人声录音的和声效果和专业度\n亮点：基于 Rust 开发的鸿蒙引擎，提供强大的实时和声生成与控制能力",
+      "stars": 90,
+      "language": "Rust",
+      "topics": [
+        "antares",
+        "antares-auto",
+        "antares-harmony-engine-evo",
+        "antares-harmony-engine-evo-download",
+        "antares-harmony-engine-evo-free",
+        "antares-harmony-engine-evo-installer",
+        "antares-harmony-engine-evo-setup",
+        "antares-harmony-engine-evo-windows",
+        "antaresproject",
+        "engine",
+        "engine-dj",
+        "engine-os",
+        "engine-prime",
+        "engine3d",
+        "engineer",
+        "engineercms",
+        "engineering",
+        "harmony-plugin",
+        "harmonyos",
+        "harmonyx"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-12-03",
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "times": 1
+    },
     {
       "full_name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
@@ -328,62 +985,6 @@
         "2026-11-19"
       ],
       "times": 5
-    },
-    {
-      "full_name": "Kludex/starlette",
-      "url": "https://github.com/Kludex/starlette",
-      "description": "The little ASGI framework that shines. 🌟",
-      "summary": "掌握 ASGI 协议规范、异步路由机制以及中间件的设计模式\n适合希望理解 ASGI 标准和异步 Web 框架构建原理的 Python 开发者\n从路由分发和中间件处理入手，最后理解 ASGI 协议在应用层的实现",
-      "stars": 12851,
-      "language": "Python",
-      "topics": [
-        "asgi",
-        "async",
-        "http",
-        "python",
-        "websockets"
-      ],
-      "categories": [
-        "Python"
-      ],
-      "platforms": [
-        "Python"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2018-06-25",
-      "first_date": "2026-10-23",
-      "last_date": "2026-12-05",
-      "dates": [
-        "2026-12-05",
-        "2026-12-04",
-        "2026-12-02",
-        "2026-12-01",
-        "2026-11-30",
-        "2026-11-27",
-        "2026-11-25",
-        "2026-11-23",
-        "2026-11-22",
-        "2026-11-21",
-        "2026-11-18",
-        "2026-11-15",
-        "2026-11-14",
-        "2026-11-13",
-        "2026-11-12",
-        "2026-11-11",
-        "2026-11-08",
-        "2026-11-07",
-        "2026-11-06",
-        "2026-11-05",
-        "2026-11-03",
-        "2026-10-30",
-        "2026-10-26",
-        "2026-10-25",
-        "2026-10-24",
-        "2026-10-23"
-      ],
-      "times": 26
     },
     {
       "full_name": "pcqpcq/open-source-android-apps",
@@ -1560,55 +2161,6 @@
       "times": 2
     },
     {
-      "full_name": "pierridotite/mobile-agent-testers",
-      "url": "https://github.com/pierridotite/mobile-agent-testers",
-      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-      "summary": "利用 Claude Code 在 iOS 和 Android 模拟器上并行测试移动应用，自动发现流程、翻译、布局及无障碍性缺陷\n适合移动开发人员、QA 工程师及自动化测试团队，用于在 CI/CD 流程中测试 React Native、Flutter 和 Expo 应用\n在 GitHub 免费运行器上同时调度 20 个 AI 测试人员，实现大规模并行移动端自动化测试",
-      "stars": 3199,
-      "language": "Python",
-      "topics": [
-        "accessibility-testing",
-        "ai-agents",
-        "ai-testing",
-        "android",
-        "android-emulator",
-        "claude",
-        "claude-code",
-        "e2e-testing",
-        "exploratory-testing",
-        "expo",
-        "flutter",
-        "github-actions",
-        "ios",
-        "ios-simulator",
-        "llm",
-        "mobile-testing",
-        "qa",
-        "react-native",
-        "test-automation",
-        "ui-testing"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-16",
-      "first_date": "2026-11-24",
-      "last_date": "2026-12-02",
-      "dates": [
-        "2026-12-02",
-        "2026-11-24"
-      ],
-      "times": 2
-    },
-    {
       "full_name": "opensetlabs/openset-llm",
       "url": "https://github.com/opensetlabs/openset-llm",
       "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
@@ -2067,52 +2619,6 @@
       "times": 2
     },
     {
-      "full_name": "erkamyaman/unslop-anything",
-      "url": "https://github.com/erkamyaman/unslop-anything",
-      "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-      "summary": "识别并修复移动应用、网页及网站中那些看起来像 AI 生成的 UI 和 UX 问题\n适合使用 Claude 等智能体工具进行前端开发，希望提升应用真实感的开发者\n一个 Claude 智能体技能，能自动识别并修正应用中过于“AI 风格”的界面",
-      "stars": 1672,
-      "language": "JavaScript",
-      "topics": [
-        "accessibility",
-        "agent-skills",
-        "agent-skills-tools",
-        "agents",
-        "agentskills",
-        "ai-slop",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "expo",
-        "flutter",
-        "frontend",
-        "ionic",
-        "jetpack-compose",
-        "mobile",
-        "react-native",
-        "swiftui",
-        "ui",
-        "ux",
-        "vibe-coding"
-      ],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-09",
-      "first_date": "2026-12-01",
-      "last_date": "2026-12-01",
-      "dates": [
-        "2026-12-01"
-      ],
-      "times": 1
-    },
-    {
       "full_name": "Luna44493/dwarf-fortress-tools",
       "url": "https://github.com/Luna44493/dwarf-fortress-tools",
       "description": "Free open-source Dwarf Fortress toolkit for Windows with memory access, game automation, plugins, mods, and utility scripts.",
@@ -2378,53 +2884,6 @@
         "2026-11-30"
       ],
       "times": 1
-    },
-    {
-      "full_name": "ersinkoc/phonebox",
-      "url": "https://github.com/ersinkoc/phonebox",
-      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-      "summary": "将旧 Android 手机转化为跨平台的桌面控制面板，用于系统监控、媒体控制和自动化\n适合想要利用旧手机作为桌面控制台或智能家居控制面板的用户\n提供 124 个小部件和 30 个模板，支持 USB 和 Wi-Fi 连接，无需云服务",
-      "stars": 9104,
-      "language": "JavaScript",
-      "topics": [
-        "android",
-        "claude-code",
-        "codex",
-        "dashboard",
-        "desk-panel",
-        "dotnet",
-        "home-assistant",
-        "linux",
-        "macos",
-        "old-phone",
-        "smart-stack",
-        "stream-deck",
-        "system-monitor",
-        "tailscale",
-        "webhooks",
-        "widgets",
-        "windows"
-      ],
-      "categories": [
-        "Linux",
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-11-07",
-      "first_date": "2026-11-17",
-      "last_date": "2026-11-30",
-      "dates": [
-        "2026-11-30",
-        "2026-11-26",
-        "2026-11-21",
-        "2026-11-17"
-      ],
-      "times": 4
     },
     {
       "full_name": "EL4CTEO/blender-skills",
@@ -4022,56 +4481,6 @@
       "slot": "AI神器",
       "kind": "search",
       "created_at": "2026-11-05",
-      "first_date": "2026-11-26",
-      "last_date": "2026-11-26",
-      "dates": [
-        "2026-11-26"
-      ],
-      "times": 1
-    },
-    {
-      "full_name": "qianyiai/kurocat",
-      "url": "https://github.com/qianyiai/kurocat",
-      "description": "KuroCat — Free open-source 3D/2D desktop typing cat & AI coding companion (Bongo Cat alternative · Tauri v2 + Rust + MCP · Claude/Codex/DeepSeek/OBS · Win/Mac/Linux/Android)｜开源3D桌面打字小黑猫与AI伴侣",
-      "summary": "解决什么：为开发者提供一款3D/2D桌面打字猫，作为AI编程助手，增强工作环境趣味性和效率\n适合谁：程序员、设计师等需要AI辅助和桌面宠物娱乐的用户，支持多平台Windows、Mac、Linux及Android\n亮点：开源跨平台AI打字猫，集成多种AI模型和桌面应用支持",
-      "stars": 1165,
-      "language": "TypeScript",
-      "topics": [
-        "3d",
-        "ai-companion",
-        "android",
-        "bongo-cat",
-        "bongocat",
-        "claude-code",
-        "codex",
-        "cross-platform",
-        "desktop-pet",
-        "keyboard-visualizer",
-        "kurocat",
-        "linux",
-        "macos",
-        "mcp",
-        "obs-studio",
-        "open-source",
-        "rust",
-        "tauri",
-        "typing-cat",
-        "windows"
-      ],
-      "categories": [
-        "Linux",
-        "Windows",
-        "AI神器"
-      ],
-      "platforms": [
-        "Linux",
-        "Windows",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-21",
       "first_date": "2026-11-26",
       "last_date": "2026-11-26",
       "dates": [
@@ -7463,37 +7872,6 @@
       "times": 2
     },
     {
-      "full_name": "zeux/pugixml",
-      "url": "https://github.com/zeux/pugixml",
-      "description": "Light-weight, simple and fast XML parser for C++ with XPath support",
-      "summary": "学什么：理解 C++ 中内存池和迭代器的设计与应用，学习简洁高效的 XML 解析实现\n适合谁：有一定 C++ 基础，对内存优化和解析库感兴趣的读者\n怎么读：先阅读核心解析器和内存池的实现，再逐步了解 XPath 功能",
-      "stars": 4672,
-      "language": "C++",
-      "topics": [
-        "dom",
-        "xml",
-        "xml-parser",
-        "xpath"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2012-07-06",
-      "first_date": "2026-10-31",
-      "last_date": "2026-11-16",
-      "dates": [
-        "2026-11-16",
-        "2026-10-31"
-      ],
-      "times": 2
-    },
-    {
       "full_name": "expo/exact",
       "url": "https://github.com/expo/exact",
       "description": "Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it, run it, see it, and test it on every one of them.",
@@ -10266,47 +10644,6 @@
         "2026-11-06"
       ],
       "times": 1
-    },
-    {
-      "full_name": "InlitX/GymMane",
-      "url": "https://github.com/InlitX/GymMane",
-      "description": "Offline gym log for Android. No account, no ads, no internet.",
-      "summary": "解决 Android 用户在无网络环境下记录健身数据的需求，无需账号或广告\n适合注重隐私且需要离线追踪训练进度的健身爱好者\n基于 Flutter 开发，完全离线、无广告、无账号，且近期涨星迅速",
-      "stars": 1504,
-      "language": "Dart",
-      "topics": [
-        "android",
-        "bodybuilding",
-        "dart",
-        "exercises",
-        "f-droid",
-        "fitness",
-        "flutter",
-        "gym",
-        "gym-app",
-        "health",
-        "privacy",
-        "workout",
-        "workout-app",
-        "workout-tracker"
-      ],
-      "categories": [
-        "安卓"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-08-05",
-      "first_date": "2026-10-21",
-      "last_date": "2026-11-06",
-      "dates": [
-        "2026-11-06",
-        "2026-10-21"
-      ],
-      "times": 2
     },
     {
       "full_name": "fenwii/OpenHarmony",
