@@ -1,8 +1,647 @@
 {
-  "generated_at": "2026-12-06T07:10:47.346414+00:00",
-  "total": 321,
-  "occurrences": 622,
+  "generated_at": "2026-12-07T07:39:31.204822+00:00",
+  "total": 330,
+  "occurrences": 637,
   "projects": [
+    {
+      "full_name": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "summary": "让 AI 代理掌握使用 Obsidian 及其开放格式（Markdown、Bases、JSON Canvas）的能力\n适合希望训练 AI 代理通过命令行操作 Obsidian 知识库的用户\n提供了一套技能系统，让 AI 代理能够熟练操作 Obsidian 及其开放格式",
+      "stars": 56904,
+      "language": "Shell",
+      "topics": [
+        "agents",
+        "agentskills",
+        "bases",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "cli",
+        "codex",
+        "defuddle",
+        "grok-bot",
+        "hermes",
+        "jsoncanvas",
+        "knap",
+        "markdown",
+        "md",
+        "obsidian",
+        "openclaw",
+        "opencode",
+        "skills"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-01-02",
+      "first_date": "2026-11-17",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-12-07",
+        "2026-11-17"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "jaywcjlove/linux-command",
+      "url": "https://github.com/jaywcjlove/linux-command",
+      "description": "Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。https://git.io/linux",
+      "summary": "提供Linux命令的全面搜索、手册及详解，解决用户查找和学习命令用法的难题\n面向Linux系统使用者、开发人员及运维人员，提供便捷的命令查询与学习工具\n拥有极高人气，支持Chrome扩展，提供网页与命令行双端访问方式",
+      "stars": 37400,
+      "language": "Markdown",
+      "topics": [
+        "bash",
+        "chrome",
+        "chrome-extension",
+        "command-line",
+        "gh-pages",
+        "linux",
+        "linux-command",
+        "ls",
+        "screen",
+        "screenshot",
+        "search",
+        "ssh",
+        "tools",
+        "web-tools"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2016-11-12",
+      "first_date": "2026-12-07",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-12-07"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "raysan5/raylib",
+      "url": "https://github.com/raysan5/raylib",
+      "description": "A simple and easy-to-use library to enjoy videogames programming",
+      "summary": "深入理解 C 语言图形渲染管线、跨平台底层实现以及简洁的 API 设计模式\n适合 C 语言初学者进阶、游戏开发爱好者或希望深入理解图形渲染循环的程序员\n建议从 `rcore.c` 中的主循环和 `raudio.c` 入手，逐步理解各模块的初始化与调用逻辑",
+      "stars": 35916,
+      "language": "C",
+      "topics": [
+        "android",
+        "c",
+        "embedded",
+        "esp32",
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "graphics",
+        "iot",
+        "linux",
+        "macos",
+        "opengl",
+        "programming",
+        "raspberry-pi",
+        "raylib",
+        "riscv",
+        "wasm",
+        "webassembly",
+        "win32"
+      ],
+      "categories": [
+        "C"
+      ],
+      "platforms": [
+        "C"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2013-10-24",
+      "first_date": "2026-10-31",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-12-07",
+        "2026-11-17",
+        "2026-10-31"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "AvaloniaUI/Avalonia",
+      "url": "https://github.com/AvaloniaUI/Avalonia",
+      "description": "Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI",
+      "summary": "使用 C# 和 XAML 开发跨平台桌面、移动及 Web 应用程序\n适合需要构建跨平台 GUI 应用的 C# 开发者\n支持 Windows、Linux、macOS、Android、iOS 和 WebAssembly 等多平台",
+      "stars": 31914,
+      "language": "C#",
+      "topics": [
+        "android",
+        "app-framework",
+        "avalonia",
+        "avaloniaui",
+        "browser",
+        "c-sharp",
+        "cross-platform",
+        "csharp",
+        "desktop",
+        "dotnet",
+        "gui",
+        "ios",
+        "linux",
+        "macos",
+        "mobile",
+        "mvvm",
+        "wasm",
+        "windows",
+        "xamarin",
+        "xaml"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2013-12-05",
+      "first_date": "2026-12-07",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-12-07"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "DuarteSantos8/openGym",
+      "url": "https://github.com/DuarteSantos8/openGym",
+      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+      "summary": "解决什么：提供开源的健身房与自重训练追踪方案，支持计划制定、锻炼记录及肌肉分析\n适合谁：适合健身爱好者记录训练计划、追踪锻炼进度，以及需要自托管或跨平台使用的用户\n亮点：近期涨星最快，支持自托管、Apple Watch 集成及多 App 数据导入",
+      "stars": 25804,
+      "language": "JavaScript",
+      "topics": [
+        "apple-watch",
+        "bodyweight",
+        "docker",
+        "fitness",
+        "fitness-tracker",
+        "gym",
+        "health",
+        "ios",
+        "mcp",
+        "nodejs",
+        "passkeys",
+        "progressive-web-applications",
+        "pwa",
+        "react",
+        "self-hosted",
+        "self-hosting",
+        "vite",
+        "webauthn",
+        "weightlifting",
+        "workout-tracker"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-07-18",
+      "first_date": "2026-10-24",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-12-07",
+        "2026-12-02",
+        "2026-11-28",
+        "2026-11-24",
+        "2026-11-20",
+        "2026-11-14",
+        "2026-11-10",
+        "2026-11-01",
+        "2026-10-28",
+        "2026-10-24"
+      ],
+      "times": 10
+    },
+    {
+      "full_name": "electerm/electerm",
+      "url": "https://github.com/electerm/electerm",
+      "description": "Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Android, HarmonyOS, iOS)",
+      "summary": "提供跨平台的多协议终端客户端，支持 SSH、SFTP、FTP、RDP、VNC 等多种远程连接\n适合需要在 Windows、Mac、Linux、Android 和鸿蒙系统上统一管理远程服务器和终端的开发者\n近期涨星最快的开源跨平台终端工具，支持 AI 和 MCP 协议集成",
+      "stars": 15797,
+      "language": "JavaScript",
+      "topics": [
+        "ai",
+        "android",
+        "electerm",
+        "electron",
+        "ftp",
+        "harmonyos",
+        "linux-app",
+        "macos-app",
+        "mcp",
+        "open-source",
+        "rdp",
+        "serialport",
+        "sftp",
+        "spice",
+        "ssh",
+        "telnet",
+        "terminal",
+        "vnc",
+        "windows-app",
+        "zmodem"
+      ],
+      "categories": [
+        "鸿蒙",
+        "Windows"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2017-10-07",
+      "first_date": "2026-10-29",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-12-07",
+        "2026-11-24",
+        "2026-11-09",
+        "2026-11-05",
+        "2026-10-29"
+      ],
+      "times": 5
+    },
+    {
+      "full_name": "AppIntro/AppIntro",
+      "url": "https://github.com/AppIntro/AppIntro",
+      "description": "Make a cool intro for your Android app.",
+      "summary": "解决什么：为安卓应用创建酷炫的引导页\n适合谁：安卓开发者需要展示应用功能或引导新用户\n亮点：提供高度可定制的引导页解决方案",
+      "stars": 10565,
+      "language": "Kotlin",
+      "topics": [
+        "appintro",
+        "custom-slides",
+        "hacktoberfest",
+        "material-design",
+        "slide",
+        "slide-policy"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2015-06-03",
+      "first_date": "2026-12-07",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-12-07"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Neargye/magic_enum",
+      "url": "https://github.com/Neargye/magic_enum",
+      "description": "Static reflection for enums (to string, from string, iteration) for modern C++, work with any enum type without any macro or boilerplate code",
+      "summary": "学什么：理解C++模板元编程在编译期枚举反射中的应用，掌握如何通过代码生成实现枚举的字符串转换和迭代等功能\n适合谁：有一定C++基础，对模板元编程和编译期编程感兴趣的读者，适合想要提升代码生成和反射能力的开发者\n怎么读：从magic_enum.h入手，先理解模板特化和SFINAE等技术的应用，再逐步深入到具体枚举操作的实现逻辑",
+      "stars": 6263,
+      "language": "C++",
+      "topics": [
+        "c-plus-plus",
+        "c-plus-plus-17",
+        "cplusplus",
+        "cplusplus-17",
+        "cpp",
+        "cpp17",
+        "enum",
+        "enum-to-string",
+        "header-only",
+        "metaprogramming",
+        "no-dependencies",
+        "reflection",
+        "serialization",
+        "single-file",
+        "string-to-enum"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2019-03-30",
+      "first_date": "2026-11-01",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-12-07",
+        "2026-11-17",
+        "2026-11-01"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "summary": "利用 AI 代理在 Unity 和 Unreal 引擎中快速开发、改编并发布游戏\n适合独立开发者和小型团队，用于快速生成和发布游戏\n集成 20+ AI 编码代理与海量游戏模板，支持一键发布至多平台",
+      "stars": 5914,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "game-development",
+        "game-engine",
+        "indie-game",
+        "local-first",
+        "mcp",
+        "mini-games",
+        "playable-ads",
+        "threejs",
+        "unity",
+        "unreal-engine",
+        "vibe-coding",
+        "wechat-minigame"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-25",
+      "first_date": "2026-11-28",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-12-07",
+        "2026-12-02",
+        "2026-11-28"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "danielwh2/sprite-stacking",
+      "url": "https://github.com/danielwh2/sprite-stacking",
+      "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+      "summary": "将四视图像素艺术转化为可旋转的假 3D 精灵\n适合游戏开发者及使用 Claude Code、Cursor 等工具的 AI 编程助手用户\n作为 Agent skill 支持多种主流 AI 编辑器，实现像素艺术到 3D 的快速转换",
+      "stars": 1657,
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "cursor",
+        "fake-3d",
+        "gamedev",
+        "pixel-art",
+        "sprite-stacking",
+        "voxel"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-20",
+      "first_date": "2026-12-07",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-12-07"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "ThreatDefence/agentic-attack-detections",
+      "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+      "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
+      "summary": "解决什么：为 AI 代理攻击框架提供检测规则和 IOCs，帮助安全团队识别和防御 AI 驱动的攻击\n适合谁：蓝队安全分析师、威胁检测工程师，用于 Microsoft Sentinel、Defender XDR 等平台的威胁狩猎\n亮点：专注于 AI 代理攻击检测，提供跨多种平台的 KQL 和 Sigma 规则集",
+      "stars": 1341,
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "ai-security",
+        "blue-team",
+        "defender-xdr",
+        "detection-engineering",
+        "ioc",
+        "kql",
+        "llm-security",
+        "microsoft-sentinel",
+        "sigma",
+        "sigma-rules",
+        "stix",
+        "suricata",
+        "suricata-rules",
+        "threat-detection",
+        "threat-hunting",
+        "threat-intelligence",
+        "yara",
+        "yara-rules",
+        "zeek"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-20",
+      "first_date": "2026-12-07",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-12-07"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "DimitriFourny/vibeOS",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "summary": "这是一个完全由大语言模型从头编写的基于 Rust 的 ARM64 操作系统，包含桌面环境\n适合对操作系统底层开发、AI 辅助编程或极简内核感兴趣的极客和技术爱好者\n独特之处在于内核体积仅 739KB 且完全由 LLM 生成，无任何外部依赖",
+      "stars": 798,
+      "language": "Rust",
+      "topics": [],
+      "categories": [
+        "AI"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-04",
+      "first_date": "2026-12-07",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-12-07"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "atomsprout/vphone-windows",
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "summary": "在 x86-64 Windows 上通过 QEMU 模拟运行完整的 iOS 系统\n适合希望在 Windows 上体验 iOS 系统或进行相关开发的用户\n利用 QEMU 和 Vulkan 实现高性能的 iOS 虚拟化",
+      "stars": 688,
+      "language": "PowerShell",
+      "topics": [
+        "arm64",
+        "emulator",
+        "ios",
+        "iphone",
+        "metal",
+        "qemu",
+        "reverse-engineering",
+        "tcg",
+        "virtualization",
+        "vphone",
+        "vulkan",
+        "windows"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-12-06",
+      "first_date": "2026-12-07",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-12-07"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "andrewngcanton-gif/MCP-SuperAssistant-G",
+      "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+      "description": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
+      "summary": "解决什么：通过本地代理将 Gemini Web 和 Google AI Studio 转换为代码代理，实现本地项目读写编辑、命令执行和自动循环工具调用\n适合谁：开发者或编程爱好者，希望在本地环境中利用 AI 进行代码辅助和自动化任务\n亮点：增强版 MCP SuperAssistant，支持 WebCodex 和 RTK，提升本地 AI 编程代理能力",
+      "stars": 569,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "aistudio",
+        "argon",
+        "assistant",
+        "carbon",
+        "chrome-extension",
+        "coding-agent",
+        "gemini",
+        "gemini-web",
+        "google",
+        "google-ai-studio",
+        "hydrogen",
+        "mcp",
+        "mcp-client",
+        "model-context-protocol",
+        "neon",
+        "webcodex"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-25",
+      "first_date": "2026-12-07",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-12-07"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "zainabnavarro/toonboom-harmony-25",
+      "url": "https://github.com/zainabnavarro/toonboom-harmony-25",
+      "description": "Toonboom Harmony 25: 2D animation and compositing software for Windows 10/11, with vector and bitmap drawing tools, cut-out rigging, node-based compositing and onion skinning for studio animation and broadcast production.",
+      "summary": "提供 Toonboom Harmony 25 动画与合成软件，支持矢量绘图、骨骼绑定及节点合成\n适合专业动画工作室、广播制作人员及 2D 动画创作者\n基于 Rust 开发，支持 HarmonyX，是 Harmony 25 在鸿蒙及桌面平台上的热门资源",
+      "stars": 178,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "harmony-plugin",
+        "harmonyos",
+        "harmonyx",
+        "toonboom-harmony-25",
+        "toonboom-harmony-25-download",
+        "toonboom-harmony-25-free",
+        "toonboom-harmony-25-installer",
+        "toonboom-harmony-25-setup",
+        "toonboom-harmony-25-windows",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-app"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-12-03",
+      "first_date": "2026-12-07",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-12-07"
+      ],
+      "times": 1
+    },
     {
       "full_name": "1Panel-dev/1Panel",
       "url": "https://github.com/1Panel-dev/1Panel",
@@ -1932,60 +2571,6 @@
       "times": 7
     },
     {
-      "full_name": "DuarteSantos8/openGym",
-      "url": "https://github.com/DuarteSantos8/openGym",
-      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
-      "summary": "提供开源的健身房与自重训练追踪功能，支持计划制定、数据记录及跨应用数据导入\n适合健身爱好者，特别是需要管理训练计划、记录数据以及希望自托管或使用移动端追踪器的用户\n支持自托管，拥有 iPhone 和 Android 客户端，且近期涨星速度极快",
-      "stars": 25269,
-      "language": "JavaScript",
-      "topics": [
-        "apple-watch",
-        "bodyweight",
-        "docker",
-        "fitness",
-        "fitness-tracker",
-        "gym",
-        "health",
-        "ios",
-        "mcp",
-        "nodejs",
-        "passkeys",
-        "progressive-web-applications",
-        "pwa",
-        "react",
-        "self-hosted",
-        "self-hosting",
-        "vite",
-        "webauthn",
-        "weightlifting",
-        "workout-tracker"
-      ],
-      "categories": [
-        "安卓"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-07-18",
-      "first_date": "2026-10-24",
-      "last_date": "2026-12-02",
-      "dates": [
-        "2026-12-02",
-        "2026-11-28",
-        "2026-11-24",
-        "2026-11-20",
-        "2026-11-14",
-        "2026-11-10",
-        "2026-11-01",
-        "2026-10-28",
-        "2026-10-24"
-      ],
-      "times": 9
-    },
-    {
       "full_name": "l0ng-ai/openidea",
       "url": "https://github.com/l0ng-ai/openidea",
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
@@ -2067,55 +2652,6 @@
         "2026-12-02"
       ],
       "times": 1
-    },
-    {
-      "full_name": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "summary": "解决什么：利用 AI 生成和开发游戏，帮助开发者快速创建并发布 3D 和迷你游戏\n适合谁：游戏开发者、独立游戏开发者、寻求 AI 辅助游戏创作的个人或团队\n亮点：集成多种 AI 编码代理，支持游戏原型快速生成和多种平台发布",
-      "stars": 4902,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-game-generator",
-        "claude-code",
-        "codex",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "game-development",
-        "game-engine",
-        "indie-game",
-        "local-first",
-        "mcp",
-        "mini-games",
-        "playable-ads",
-        "threejs",
-        "unity",
-        "unreal-engine",
-        "vibe-coding",
-        "wechat-minigame"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-25",
-      "first_date": "2026-11-28",
-      "last_date": "2026-12-02",
-      "dates": [
-        "2026-12-02",
-        "2026-11-28"
-      ],
-      "times": 2
     },
     {
       "full_name": "gary23w/f-ck_data_brokers",
@@ -5157,56 +5693,6 @@
       "times": 2
     },
     {
-      "full_name": "electerm/electerm",
-      "url": "https://github.com/electerm/electerm",
-      "description": "Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Android, HarmonyOS, iOS)",
-      "summary": "提供跨平台的终端、SSH、SFTP、FTP、RDP、VNC 等多种远程连接功能，解决统一管理多种远程协议的需求\n适合需要在 Windows、Mac、Linux、Android 或鸿蒙系统上进行服务器运维、文件传输及远程桌面管理的开发者或系统管理员\n开源免费且近期涨星迅猛，集成了 AI 能力，支持鸿蒙等全平台，是功能最全的跨平台远程连接工具之一",
-      "stars": 15700,
-      "language": "JavaScript",
-      "topics": [
-        "ai",
-        "android",
-        "electerm",
-        "electron",
-        "ftp",
-        "harmonyos",
-        "linux-app",
-        "macos-app",
-        "mcp",
-        "open-source",
-        "rdp",
-        "serialport",
-        "sftp",
-        "spice",
-        "ssh",
-        "telnet",
-        "terminal",
-        "vnc",
-        "windows-app",
-        "zmodem"
-      ],
-      "categories": [
-        "鸿蒙",
-        "Windows"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2017-10-07",
-      "first_date": "2026-10-29",
-      "last_date": "2026-11-24",
-      "dates": [
-        "2026-11-24",
-        "2026-11-09",
-        "2026-11-05",
-        "2026-10-29"
-      ],
-      "times": 4
-    },
-    {
       "full_name": "expo/create-react-native-app",
       "url": "https://github.com/expo/create-react-native-app",
       "description": "Create React Native apps that run on iOS, Android, and web",
@@ -7385,98 +7871,6 @@
       "times": 1
     },
     {
-      "full_name": "obsidianmd/obsidian-skills",
-      "url": "https://github.com/obsidianmd/obsidian-skills",
-      "description": "Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats including Markdown, Bases, JSON Canvas.",
-      "summary": "解决什么：为 Obsidian 笔记软件提供智能代理技能，使其能通过命令行操作 Markdown、Bases 和 JSON Canvas 等格式\n适合谁：Obsidian 用户，希望增强笔记管理自动化和智能化\n亮点：集成多种 AI 助手如 ChatGPT 和 Claude，实现笔记代理的多样化功能",
-      "stars": 52988,
-      "language": "Shell",
-      "topics": [
-        "agents",
-        "agentskills",
-        "bases",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "cli",
-        "codex",
-        "defuddle",
-        "grok-bot",
-        "hermes",
-        "jsoncanvas",
-        "knap",
-        "markdown",
-        "md",
-        "obsidian",
-        "openclaw",
-        "opencode",
-        "skills"
-      ],
-      "categories": [
-        "Linux"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "top",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-01-02",
-      "first_date": "2026-11-17",
-      "last_date": "2026-11-17",
-      "dates": [
-        "2026-11-17"
-      ],
-      "times": 1
-    },
-    {
-      "full_name": "raysan5/raylib",
-      "url": "https://github.com/raysan5/raylib",
-      "description": "A simple and easy-to-use library to enjoy videogames programming",
-      "summary": "学什么：理解图形库的底层渲染机制，学习C语言在游戏开发中的应用\n适合谁：有一定C语言基础，对游戏开发感兴趣的初学者和中级开发者\n怎么读：从初始化和窗口创建模块入手，逐步阅读渲染和事件处理部分",
-      "stars": 35706,
-      "language": "C",
-      "topics": [
-        "android",
-        "c",
-        "embedded",
-        "esp32",
-        "game-development",
-        "game-engine",
-        "gamedev",
-        "graphics",
-        "iot",
-        "linux",
-        "macos",
-        "opengl",
-        "programming",
-        "raspberry-pi",
-        "raylib",
-        "riscv",
-        "wasm",
-        "webassembly",
-        "win32"
-      ],
-      "categories": [
-        "C"
-      ],
-      "platforms": [
-        "C"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2013-10-24",
-      "first_date": "2026-10-31",
-      "last_date": "2026-11-17",
-      "dates": [
-        "2026-11-17",
-        "2026-10-31"
-      ],
-      "times": 2
-    },
-    {
       "full_name": "T8RIN/ImageToolbox",
       "url": "https://github.com/T8RIN/ImageToolbox",
       "description": "🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options",
@@ -7521,48 +7915,6 @@
         "2026-11-17"
       ],
       "times": 1
-    },
-    {
-      "full_name": "Neargye/magic_enum",
-      "url": "https://github.com/Neargye/magic_enum",
-      "description": "Static reflection for enums (to string, from string, iteration) for modern C++, work with any enum type without any macro or boilerplate code",
-      "summary": "掌握模板元编程技巧，理解如何在编译期实现枚举反射与字符串转换\n适合有一定 C++ 基础、希望深入理解模板元编程与编译期计算的高级开发者\n从核心头文件入手，对照测试用例理解核心函数的实现逻辑",
-      "stars": 6253,
-      "language": "C++",
-      "topics": [
-        "c-plus-plus",
-        "c-plus-plus-17",
-        "cplusplus",
-        "cplusplus-17",
-        "cpp",
-        "cpp17",
-        "enum",
-        "enum-to-string",
-        "header-only",
-        "metaprogramming",
-        "no-dependencies",
-        "reflection",
-        "serialization",
-        "single-file",
-        "string-to-enum"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2019-03-30",
-      "first_date": "2026-11-01",
-      "last_date": "2026-11-17",
-      "dates": [
-        "2026-11-17",
-        "2026-11-01"
-      ],
-      "times": 2
     },
     {
       "full_name": "KKKKhazix/agent-autoloop",
