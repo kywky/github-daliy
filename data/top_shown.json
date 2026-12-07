@@ -4,6 +4,8 @@
   "2dust/v2rayN": "2026-11-06",
   "AGenUI/AGenUI": "2026-11-08",
   "Aider-AI/aider": "2026-11-19",
+  "AppIntro/AppIntro": "2026-12-07",
+  "AvaloniaUI/Avalonia": "2026-12-07",
   "BeyondDimension/SteamTools": "2026-11-06",
   "BurntSushi/ripgrep": "2026-11-13",
   "CharonChui/FullStack-Notes": "2026-11-06",
@@ -77,6 +79,7 @@
   "huiyadanli/RevokeMsgPatcher": "2026-11-24",
   "ifixai-ai/iFixAi": "2026-11-23",
   "ionic-team/capacitor": "2026-11-13",
+  "jaywcjlove/linux-command": "2026-12-07",
   "jeecgboot/JeecgBoot": "2026-11-20",
   "jesseduffield/lazygit": "2026-11-09",
   "jhaizhou-ops/d2r-mobile": "2026-11-09",
@@ -138,5 +141,6 @@
   "x64dbg/x64dbg": "2026-11-18",
   "xiaobaigroup/ClashBox": "2026-11-06",
   "yetone/magpie": "2026-11-27",
-  "yt-dlp/yt-dlp": "2026-11-06"
+  "yt-dlp/yt-dlp": "2026-11-06",
+  "zainabnavarro/toonboom-harmony-25": "2026-12-07"
 }
