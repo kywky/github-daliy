@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://github.com">
+<link rel="dns-prefetch" href="https://github.com">
+<title>GitHub 每日精选 · 2026-12-09</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --ink: #0b1220;
+  --muted: #64748b;
+  --line: #e6e8ee;
+  --accent: #4f46e5;
+  --bg: #f5f6fa;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+               "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+/* hero */
+.hero {
+  background:
+    radial-gradient(1200px 400px at 15% -20%, rgba(139,92,246,.55), transparent 60%),
+    radial-gradient(900px 300px at 110% 10%, rgba(236,72,153,.45), transparent 55%),
+    linear-gradient(135deg, #0f172a 0%, #1e1b4b 60%, #312e81 100%);
+  color: #fff;
+  padding: 52px 0 76px;
+}
+.hero .eyebrow {
+  font-size: 12px; letter-spacing: .16em; text-transform: uppercase;
+  color: #a5b4fc; font-weight: 600; margin-bottom: 14px;
+}
+.hero h1 { font-size: 40px; font-weight: 800; letter-spacing: -1px; line-height: 1.1; }
+.hero h1 .grad {
+  background: linear-gradient(90deg, #c4b5fd, #f0abfc, #fda4af);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.hero .lead { color: #c7d2fe; font-size: 15px; margin-top: 14px; max-width: 620px; line-height: 1.7; }
+.hero .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.pill {
+  font-size: 12px; padding: 6px 12px; border-radius: 999px;
+  background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14);
+  color: #e0e7ff; backdrop-filter: blur(6px);
+}
+a.pill { text-decoration: none; transition: background .15s ease, border-color .15s ease; }
+a.pill:hover { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.28); }
+
+/* tabs */
+.tabbar-wrap { position: relative; margin-top: -34px; z-index: 2; }
+.tabbar {
+  display: flex; gap: 6px; padding: 6px; background: #fff; border-radius: 14px;
+  border: 1px solid var(--line); overflow-x: auto; scrollbar-width: none;
+  box-shadow: 0 10px 30px -18px rgba(15,23,42,.35);
+}
+.tabbar::-webkit-scrollbar { display: none; }
+.tab {
+  flex: 0 0 auto; border: 0; background: transparent; color: #475569;
+  font: inherit; font-size: 13.5px; font-weight: 600; padding: 9px 16px;
+  border-radius: 10px; cursor: pointer; display: inline-flex; align-items: center; gap: 7px;
+  white-space: nowrap;
+  transition: background .15s ease, color .15s ease;
+}
+.tab:hover { background: #f1f5f9; color: var(--ink); }
+.tab.active { background: #0f172a; color: #fff; }
+.tab .count {
+  font-size: 11px; padding: 1px 7px; border-radius: 999px;
+  background: rgba(148,163,184,.22); color: inherit;
+}
+.tab.active .count { background: rgba(255,255,255,.18); }
+.dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+
+/* cards */
+main { padding: 30px 0 10px; }
+.grid { display: grid; gap: 18px; grid-template-columns: 1fr; }
+@media (min-width: 820px) { .grid { grid-template-columns: 1fr 1fr; } }
+.card {
+  background: #fff; border: 1px solid var(--line); border-radius: 16px;
+  padding: 20px 20px 16px; display: flex; flex-direction: column;
+  box-shadow: 0 1px 2px rgba(15,23,42,.03), 0 12px 28px -22px rgba(15,23,42,.22);
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.card:hover {
+  transform: translateY(-3px); border-color: #d8dbf0;
+  box-shadow: 0 2px 4px rgba(15,23,42,.04), 0 22px 40px -24px rgba(49,46,129,.35);
+}
+.card-head { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.rank {
+  flex: 0 0 auto; width: 30px; height: 30px; border-radius: 9px;
+  display: grid; place-items: center; font-size: 13px; font-weight: 800;
+  background: #f1f5f9; color: #64748b;
+}
+.rank.r1 { background: linear-gradient(140deg, #fbbf24, #f59e0b); color: #fff; }
+.rank.r2 { background: linear-gradient(140deg, #cbd5e1, #94a3b8); color: #fff; }
+.rank.r3 { background: linear-gradient(140deg, #fdba74, #ea580c); color: #fff; }
+.cats { display: flex; flex-wrap: wrap; gap: 5px; flex: 1; min-width: 0; }
+.cat {
+  font-size: 10.5px; font-weight: 700; letter-spacing: .02em;
+  padding: 3px 9px; border-radius: 999px; color: #fff; white-space: nowrap;
+}
+.speed {
+  font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px;
+  background: #ecfdf5; color: #047857; white-space: nowrap;
+}
+.speed.neutral { background: #f1f5f9; color: #64748b; }
+.speed.top { background: #fffbeb; color: #b45309; }
+.title { font-size: 18px; font-weight: 700; line-height: 1.35; margin-bottom: 6px; word-break: break-word; }
+.title a { color: var(--ink); text-decoration: none; }
+.title a:hover { color: var(--accent); }
+.title .owner { color: #94a3b8; font-weight: 500; }
+.desc { font-size: 13px; line-height: 1.6; color: var(--muted); margin-bottom: 12px; }
+
+.summary {
+  background: #f8fafc; border: 1px solid #eef2f7; border-left: 3px solid var(--accent);
+  border-radius: 10px; padding: 12px 14px; font-size: 13px; line-height: 1.75;
+  color: #334155; flex: 1;
+}
+.summary ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.summary li { position: relative; padding-left: 18px; }
+.summary li::before {
+  content: ''; position: absolute; left: 3px; top: .62em; width: 5px; height: 5px;
+  border-radius: 50%; background: #c7d2fe;
+}
+.summary strong { color: var(--ink); font-weight: 700; }
+.summary p { margin: 0; }
+
+.card-foot {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 14px; padding-top: 12px; border-top: 1px solid #f1f5f9;
+  font-size: 12px; color: var(--muted);
+}
+.lang { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
+.lang-dot { width: 9px; height: 9px; border-radius: 50%; flex: 0 0 auto; }
+.foot-right { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+.stars { font-weight: 700; color: #475569; white-space: nowrap; }
+.gh-link {
+  color: var(--accent); text-decoration: none; font-weight: 700; font-size: 12.5px;
+  padding: 5px 10px; border-radius: 8px; background: #eef2ff; white-space: nowrap;
+  transition: background .15s ease;
+}
+.gh-link:hover { background: #e0e7ff; }
+
+.topics { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 10px; }
+.topic {
+  font-size: 10.5px; color: #64748b; background: #f8fafc; border: 1px solid #eef2f7;
+  padding: 2px 7px; border-radius: 6px;
+}
+
+.empty { text-align: center; padding: 70px 20px; color: var(--muted); font-size: 14px; }
+footer { padding: 34px 20px 40px; text-align: center; color: #94a3b8; font-size: 12px; }
+footer .sep { margin: 0 8px; }
+</style>
+</head>
+<body>
+<!-- archive-banner -->
+<div style="background:#0f172a;color:#cbd5e1;font-size:13px;text-align:center;padding:10px 16px;line-height:1.6">2026-12-09 存档 · <a href="../index.html" style="color:#c7d2fe;font-weight:600">回到今天</a><span style="color:#475569;margin:0 8px">/</span><a href="../projects.html" style="color:#c7d2fe;font-weight:600">项目总表</a><span style="color:#475569;margin:0 8px">/</span><a href="../archive.html" style="color:#c7d2fe;font-weight:600">全部存档</a></div>
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Daily Digest</div>
+    <h1>GitHub <span class="grad">每日精选</span></h1>
+    <p class="lead">每天安卓 / 鸿蒙 / Linux / Windows 各 2 个好玩或实用的应用；再加 4-5 个 AI 热门项目和好用的 AI 工具/技能/插件/Agent；以及 2 个 C / C++ / Python 经典小项目。</p>
+    <div class="meta">
+      <span class="pill">人气榜全时段按总 star 逐日轮换 · 新秀 90–365 天内新建 · AI 30 天内新建 · AI神器 60–90 天内新建</span>
+      <span class="pill">15 个项目</span>
+      <span class="pill">对比 2026-12-08 快照计算日增</span>
+      <a class="pill" href="../archive.html">历史存档 →</a>
+      <a class="pill" href="projects.html">项目总表 →</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap tabbar-wrap">
+  <div class="tabbar"><button class="tab active" data-cat="all">全部 <span class="count">15</span></button><button class="tab" data-cat="安卓"><span class="dot" style="background:#3ddc84"></span>安卓 <span class="count">2</span></button><button class="tab" data-cat="鸿蒙"><span class="dot" style="background:#e33e31"></span>鸿蒙 <span class="count">2</span></button><button class="tab" data-cat="Linux"><span class="dot" style="background:#f59e0b"></span>Linux <span class="count">2</span></button><button class="tab" data-cat="Windows"><span class="dot" style="background:#0ea5e9"></span>Windows <span class="count">2</span></button><button class="tab" data-cat="AI"><span class="dot" style="background:#8b5cf6"></span>AI <span class="count">1</span></button><button class="tab" data-cat="AI神器"><span class="dot" style="background:#ec4899"></span>AI神器 <span class="count">4</span></button><button class="tab" data-cat="C"><span class="dot" style="background:#5b6ee1"></span>C <span class="count">1</span></button><button class="tab" data-cat="Python"><span class="dot" style="background:#3572A5"></span>Python <span class="count">1</span></button></div>
+</div>
+
+<main class="wrap">
+<div class="grid">
+<article class="card" data-cats="安卓">
+  <div class="card-head">
+    <span class="rank r1">1</span>
+    <div class="cats"><span class="cat" style="background:#3ddc84">安卓</span></div>
+    <span class="speed top">人气榜</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/bitwarden/android" target="_blank" rel="noopener noreferrer"><span class="owner">bitwarden/</span>android</a></h3>
+  <div class="desc">Bitwarden mobile apps (Password Manager and Authenticator) for Android.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：为安卓设备提供 Bitwarden 密码管理器和身份验证器功能</li><li><strong>适合谁</strong>：寻求安全密码存储的安卓用户</li><li><strong>亮点</strong>：基于 Jetpack Compose 的高人气开源密码管理器</li></ul></div>
+  <div class="topics"><span class="topic">#android</span><span class="topic">#bitwarden</span><span class="topic">#compose</span><span class="topic">#jetpack</span><span class="topic">#kotlin</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#A97BFF"></span>Kotlin · 成立于 2016-04-30</span>
+    <span class="foot-right">
+      <span class="stars">★ 9.8k</span>
+      <a class="gh-link" href="https://github.com/bitwarden/android" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="安卓">
+  <div class="card-head">
+    <span class="rank r2">2</span>
+    <div class="cats"><span class="cat" style="background:#3ddc84">安卓</span></div>
+    <span class="speed">↑ 184★/天</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/Gathin23/cleanyourtv" target="_blank" rel="noopener noreferrer"><span class="owner">Gathin23/</span>cleanyourtv</a></h3>
+  <div class="desc">Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：通过 Wi-Fi 远程清理 Android 或 Google TV 上的臃肿软件与广告，提升隐私与性能</li><li><strong>适合谁</strong>：拥有 Android TV、Google TV 或 Fire TV 等设备的用户，希望优化系统体验或恢复出厂设置</li><li><strong>亮点</strong>：提供类 Apple TV 的界面，且是近期涨星最快的开源项目</li></ul></div>
+  <div class="topics"><span class="topic">#adb</span><span class="topic">#adblock</span><span class="topic">#android-tv</span><span class="topic">#android-tv-launcher</span><span class="topic">#apple-tv</span><span class="topic">#bloatware-removal</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#3572A5"></span>Python · 成立于 2026-10-17</span>
+    <span class="foot-right">
+      <span class="stars">★ 64.0k</span>
+      <a class="gh-link" href="https://github.com/Gathin23/cleanyourtv" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="鸿蒙">
+  <div class="card-head">
+    <span class="rank r3">3</span>
+    <div class="cats"><span class="cat" style="background:#e33e31">鸿蒙</span></div>
+    <span class="speed top">人气榜</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/banggx/account_app_harmonyos" target="_blank" rel="noopener noreferrer"><span class="owner">banggx/</span>account_app_harmonyos</a></h3>
+  <div class="desc">原生鸿蒙ArkTs 记账助手APP</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：提供原生鸿蒙系统的记账工具，帮助用户记录和管理日常收支</li><li><strong>适合谁</strong>：适合鸿蒙系统用户进行日常记账，也适合开发者学习 ArkTS 原生开发</li><li><strong>亮点</strong>：基于 ArkTS 语言开发的原生鸿蒙记账应用，是鸿蒙生态的高人气项目</li></ul></div>
+  <div class="topics"><span class="topic">#arkts</span><span class="topic">#harmony</span><span class="topic">#harmonyos</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#3178c6"></span>TypeScript · 成立于 2024-04-24</span>
+    <span class="foot-right">
+      <span class="stars">★ 135</span>
+      <a class="gh-link" href="https://github.com/banggx/account_app_harmonyos" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="鸿蒙">
+  <div class="card-head">
+    <span class="rank">4</span>
+    <div class="cats"><span class="cat" style="background:#e33e31">鸿蒙</span></div>
+    <span class="speed">↑ 51★/天</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/Pilipala9919/MarcoMovie" target="_blank" rel="noopener noreferrer"><span class="owner">Pilipala9919/</span>MarcoMovie</a></h3>
+  <div class="desc">由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：一款跨平台自适应播放器，支持多种设备，提供工具帮助用户播放合法获取的影视内容</li><li><strong>适合谁</strong>：需要在不同设备上观看视频的用户，特别是鸿蒙设备用户</li><li><strong>亮点</strong>：多端自适应播放器，支持多种操作系统和设备</li></ul></div>
+  
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#b07219"></span>Java · 成立于 2026-10-26</span>
+    <span class="foot-right">
+      <span class="stars">★ 1.9k</span>
+      <a class="gh-link" href="https://github.com/Pilipala9919/MarcoMovie" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="Linux">
+  <div class="card-head">
+    <span class="rank">5</span>
+    <div class="cats"><span class="cat" style="background:#f59e0b">Linux</span></div>
+    <span class="speed top">人气榜</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener noreferrer"><span class="owner">BaaRai/</span>ARTEX</a></h3>
+  <div class="desc">ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：一个自托管的人工智能自动渗透测试系统，支持多种模型，提供有证据支持的测试结果</li><li><strong>适合谁</strong>：网络安全专家、渗透测试人员、需要自动化安全测试的团队</li><li><strong>亮点</strong>：模型无关的通用渗透测试平台，社区驱动，支持多种技术栈</li></ul></div>
+  <div class="topics"><span class="topic">#ai</span><span class="topic">#ai-agents</span><span class="topic">#artex</span><span class="topic">#autonomous-agents</span><span class="topic">#bug-bounty</span><span class="topic">#docker</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#00ADD8"></span>Go · 成立于 2026-10-08</span>
+    <span class="foot-right">
+      <span class="stars">★ 35.2k</span>
+      <a class="gh-link" href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="Linux">
+  <div class="card-head">
+    <span class="rank">6</span>
+    <div class="cats"><span class="cat" style="background:#f59e0b">Linux</span></div>
+    <span class="speed">↑ 1134★/天</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/morluto/rea" target="_blank" rel="noopener noreferrer"><span class="owner">morluto/</span>rea</a></h3>
+  <div class="desc">Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：逆向工程任何软件，从应用行为到原生二进制</li><li><strong>适合谁</strong>：开发者、安全研究员、逆向工程师等需要深入分析软件的人</li><li><strong>亮点</strong>：功能强大的逆向工程工具集，支持多种平台和语言</li></ul></div>
+  <div class="topics"><span class="topic">#agent-skills</span><span class="topic">#ai</span><span class="topic">#android</span><span class="topic">#claude-code</span><span class="topic">#cli</span><span class="topic">#cpp</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#3178c6"></span>TypeScript · 成立于 2026-04-14</span>
+    <span class="foot-right">
+      <span class="stars">★ 494.2k</span>
+      <a class="gh-link" href="https://github.com/morluto/rea" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="Windows">
+  <div class="card-head">
+    <span class="rank">7</span>
+    <div class="cats"><span class="cat" style="background:#f59e0b">Linux</span><span class="cat" style="background:#0ea5e9">Windows</span></div>
+    <span class="speed top">人气榜</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/keepassxreboot/keepassxc" target="_blank" rel="noopener noreferrer"><span class="owner">keepassxreboot/</span>keepassxc</a></h3>
+  <div class="desc">KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：提供跨平台密码管理解决方案，解决用户在多系统下统一存储与安全访问密码的需求</li><li><strong>适合谁</strong>：适合需要在 Linux、Windows 和 macOS 等多系统间无缝切换并管理密码的用户</li><li><strong>亮点</strong>：KeePass 的跨平台社区移植版，支持 YubiKey 硬件密钥增强安全性</li></ul></div>
+  <div class="topics"><span class="topic">#cross-platform</span><span class="topic">#hacktoberfest</span><span class="topic">#keepass</span><span class="topic">#keepassxc</span><span class="topic">#linux</span><span class="topic">#macos</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#f34b7d"></span>C++ · 成立于 2016-02-28</span>
+    <span class="foot-right">
+      <span class="stars">★ 30.5k</span>
+      <a class="gh-link" href="https://github.com/keepassxreboot/keepassxc" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="Windows">
+  <div class="card-head">
+    <span class="rank">8</span>
+    <div class="cats"><span class="cat" style="background:#0ea5e9">Windows</span></div>
+    <span class="speed">↑ 1329★/天</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/Koimsurai/Arke" target="_blank" rel="noopener noreferrer"><span class="owner">Koimsurai/</span>Arke</a></h3>
+  <div class="desc">A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：解决 Windows 文件管理器卡顿问题，提供极速体验</li><li><strong>适合谁</strong>：追求极致性能和现代化界面的 Windows 11 用户</li><li><strong>亮点</strong>：基于 Rust 和 GPUI 构建，近期涨星最快的 Windows 文件管理器</li></ul></div>
+  <div class="topics"><span class="topic">#file-explorer</span><span class="topic">#file-manager</span><span class="topic">#gpui</span><span class="topic">#rust</span><span class="topic">#windows</span><span class="topic">#windows-11</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#dea584"></span>Rust · 成立于 2026-11-08</span>
+    <span class="foot-right">
+      <span class="stars">★ 6.4k</span>
+      <a class="gh-link" href="https://github.com/Koimsurai/Arke" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="AI神器">
+  <div class="card-head">
+    <span class="rank">9</span>
+    <div class="cats"><span class="cat" style="background:#8b5cf6">AI</span><span class="cat" style="background:#ec4899">AI神器</span></div>
+    <span class="speed" style="background:#fdf2f8;color:#be185d">AI神器</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener noreferrer"><span class="owner">wrong-nebula/</span>sculta</a></h3>
+  <div class="desc">A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：为 AI 代理提供轻量级 3D 建模引擎，作为无头 Blender 的独立替代方案，支持 B-rep 建模</li><li><strong>适合谁</strong>：适合需要集成 3D 建模能力的 AI 代理或开发者</li><li><strong>亮点</strong>：纯 Rust 实现，体积仅 1.2MB，支持 MCP 服务器协议</li></ul></div>
+  <div class="topics"><span class="topic">#3d</span><span class="topic">#3mf</span><span class="topic">#ai-agents</span><span class="topic">#cad</span><span class="topic">#gltf</span><span class="topic">#mcp</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#dea584"></span>Rust · 成立于 2026-12-02</span>
+    <span class="foot-right">
+      <span class="stars">★ 14.6k</span>
+      <a class="gh-link" href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="AI神器">
+  <div class="card-head">
+    <span class="rank">10</span>
+    <div class="cats"><span class="cat" style="background:#f59e0b">Linux</span><span class="cat" style="background:#0ea5e9">Windows</span><span class="cat" style="background:#ec4899">AI神器</span></div>
+    <span class="speed" style="background:#fdf2f8;color:#be185d">AI神器</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/andrew-babo/muse4ai" target="_blank" rel="noopener noreferrer"><span class="owner">andrew-babo/</span>muse4ai</a></h3>
+  <div class="desc">Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：将 Muse 账号转化为具备持久身份、记忆和技能的 AI 员工，支持其他 AI 代理通过多种协议与其交互。</li><li><strong>适合谁</strong>：适合需要自动化工作流、构建 AI 劳动力或作为独立开发者使用本地 AI 工具的个人。</li><li><strong>亮点</strong>：本地优先的桌面应用，通过 MCP 协议让各类 AI 代理能够管理并指挥 AI 员工。</li></ul></div>
+  <div class="topics"><span class="topic">#agent-skills</span><span class="topic">#ai-agents</span><span class="topic">#ai-employees</span><span class="topic">#ai-workforce</span><span class="topic">#automation</span><span class="topic">#cli</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#3178c6"></span>TypeScript · 成立于 2026-11-03</span>
+    <span class="foot-right">
+      <span class="stars">★ 2.2k</span>
+      <a class="gh-link" href="https://github.com/andrew-babo/muse4ai" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="AI神器">
+  <div class="card-head">
+    <span class="rank">11</span>
+    <div class="cats"><span class="cat" style="background:#f59e0b">Linux</span><span class="cat" style="background:#ec4899">AI神器</span></div>
+    <span class="speed" style="background:#fdf2f8;color:#be185d">AI神器</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/erkamyaman/rust-anything" target="_blank" rel="noopener noreferrer"><span class="owner">erkamyaman/</span>rust-anything</a></h3>
+  <div class="desc">Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：逐行将现有应用程序重写为 Rust，并在每一步与原始代码进行验证</li><li><strong>适合谁</strong>：需要将不同语言编写的应用程序迁移到 Rust 的开发者</li><li><strong>亮点</strong>：支持多种语言的原生代码迁移工具</li></ul></div>
+  <div class="topics"><span class="topic">#agent-skills</span><span class="topic">#claude-code</span><span class="topic">#cli</span><span class="topic">#code-migration</span><span class="topic">#codex</span><span class="topic">#ffi</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#dea584"></span>Rust · 成立于 2026-11-16</span>
+    <span class="foot-right">
+      <span class="stars">★ 15.5k</span>
+      <a class="gh-link" href="https://github.com/erkamyaman/rust-anything" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="AI神器">
+  <div class="card-head">
+    <span class="rank">12</span>
+    <div class="cats"><span class="cat" style="background:#8b5cf6">AI</span><span class="cat" style="background:#ec4899">AI神器</span></div>
+    <span class="speed" style="background:#fdf2f8;color:#be185d">AI神器</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/INK-Q/agy-fast" target="_blank" rel="noopener noreferrer"><span class="owner">INK-Q/</span>agy-fast</a></h3>
+  <div class="desc">Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：为 Google Antigravity 提供非侵入式 MCP 加速插件，大幅降低 LLM 调用轮次、Token 消耗及流量传输</li><li><strong>适合谁</strong>：面向使用 Google Antigravity (CLI/IDE) 进行 AI 编码的开发者</li><li><strong>亮点</strong>：非侵入式设计，不影响原生 UI 和代码差异，性能优化效果显著</li></ul></div>
+  <div class="topics"><span class="topic">#ai-agent</span><span class="topic">#ai-coding</span><span class="topic">#antigravity</span><span class="topic">#antigravity-cli</span><span class="topic">#antigravity-ide</span><span class="topic">#antigravity-plugins</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#3178c6"></span>TypeScript · 成立于 2026-11-19</span>
+    <span class="foot-right">
+      <span class="stars">★ 5.0k</span>
+      <a class="gh-link" href="https://github.com/INK-Q/agy-fast" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="AI">
+  <div class="card-head">
+    <span class="rank">13</span>
+    <div class="cats"><span class="cat" style="background:#8b5cf6">AI</span></div>
+    <span class="speed" style="background:#f5f3ff;color:#6d28d9">AI 热门</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/DeadInternetStudios/100x-engineer-skill" target="_blank" rel="noopener noreferrer"><span class="owner">DeadInternetStudios/</span>100x-engineer-skill</a></h3>
+  <div class="desc">100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：将自然语言提示转化为经过形式化验证的生产级代码</li><li><strong>适合谁</strong>：专为 AI 代理开发者设计，用于生成高质量代码</li><li><strong>亮点</strong>：前 Cursor 工程师打造，支持代码形式化验证</li></ul></div>
+  <div class="topics"><span class="topic">#agent-skills</span><span class="topic">#ai-agents</span><span class="topic">#claude-code</span><span class="topic">#codex</span><span class="topic">#cursor</span><span class="topic">#formal-verification</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#f1e05a"></span>JavaScript · 成立于 2026-11-23</span>
+    <span class="foot-right">
+      <span class="stars">★ 5.7k</span>
+      <a class="gh-link" href="https://github.com/DeadInternetStudios/100x-engineer-skill" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="C">
+  <div class="card-head">
+    <span class="rank">14</span>
+    <div class="cats"><span class="cat" style="background:#5b6ee1">C</span></div>
+    <span class="speed neutral">经典可读</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/richgel999/miniz" target="_blank" rel="noopener noreferrer"><span class="owner">richgel999/</span>miniz</a></h3>
+  <div class="desc">miniz: Single C source file zlib-replacement library, originally from code.google.com/p/miniz</div>
+  <div class="summary"><ul><li><strong>学什么</strong>：学习 deflate 压缩算法的具体实现细节，掌握单文件 C/C++ 库的高效架构设计。</li><li><strong>适合谁</strong>：适合想要深入理解 deflate 压缩算法底层原理的 C/C++ 开发者，是入门压缩库源码的绝佳选择。</li><li><strong>怎么读</strong>：建议从 `mz_compress` 和 `mz_uncompress` 入手，逐步追踪 `mz_deflate` 和 `mz_inflate` 的实现逻辑。</li></ul></div>
+  
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#f34b7d"></span>C++ · 成立于 2015-05-21</span>
+    <span class="foot-right">
+      <span class="stars">★ 2.9k</span>
+      <a class="gh-link" href="https://github.com/richgel999/miniz" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="Python">
+  <div class="card-head">
+    <span class="rank">15</span>
+    <div class="cats"><span class="cat" style="background:#3572A5">Python</span></div>
+    <span class="speed neutral">经典可读</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/Kludex/starlette" target="_blank" rel="noopener noreferrer"><span class="owner">Kludex/</span>starlette</a></h3>
+  <div class="desc">The little ASGI framework that shines. 🌟</div>
+  <div class="summary"><ul><li><strong>学什么</strong>：掌握 ASGI 协议规范、异步路由匹配算法及中间件链式处理模式。</li><li><strong>适合谁</strong>：适合希望深入理解 ASGI 协议、异步路由及中间件机制的 Python 后端开发者。</li><li><strong>怎么读</strong>：建议从核心路由模块和中间件模块入手，逐步理解 ASGI 请求处理流程。</li></ul></div>
+  <div class="topics"><span class="topic">#asgi</span><span class="topic">#async</span><span class="topic">#http</span><span class="topic">#python</span><span class="topic">#websockets</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#3572A5"></span>Python · 成立于 2018-06-25</span>
+    <span class="foot-right">
+      <span class="stars">★ 12.9k</span>
+      <a class="gh-link" href="https://github.com/Kludex/starlette" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article></div>
+</main>
+
+<footer>
+  github-daily · 每天自动整理<span class="sep">·</span>数据来源 GitHub API<span class="sep">·</span>摘要由 AI 生成
+</footer>
+
+<script>
+document.querySelectorAll('.tab').forEach(function (tab) {
+  tab.addEventListener('click', function () {
+    document.querySelectorAll('.tab').forEach(function (t) { t.classList.remove('active'); });
+    tab.classList.add('active');
+    var cat = tab.getAttribute('data-cat');
+    document.querySelectorAll('.card').forEach(function (card) {
+      var cats = (card.getAttribute('data-cats') || '').split(',');
+      card.style.display = (cat === 'all' || cats.indexOf(cat) !== -1) ? '' : 'none';
+    });
+  });
+});
+</script>
+</body>
+</html>
