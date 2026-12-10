@@ -1,8 +1,606 @@
 {
-  "generated_at": "2026-12-09T10:56:37.898482+00:00",
-  "total": 344,
-  "occurrences": 667,
+  "generated_at": "2026-12-10T14:08:56.157671+00:00",
+  "total": 354,
+  "occurrences": 682,
   "projects": [
+    {
+      "full_name": "Twigpine/openclaude",
+      "url": "https://github.com/Twigpine/openclaude",
+      "description": "runs anywhere. uses anything",
+      "summary": "解决什么：一个跨平台的命令行工具，用于与各种 AI 模型交互，提供灵活的集成方式\n适合谁：开发者或研究人员，需要快速构建或测试基于 AI 的命令行应用\n亮点：高度可定制，支持多种 AI 模型，易于部署和使用",
+      "stars": 34712,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-tools",
+        "cli",
+        "coding"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-04-01",
+      "first_date": "2026-12-10",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "notepad-plus-plus/notepad-plus-plus",
+      "url": "https://github.com/notepad-plus-plus/notepad-plus-plus",
+      "description": "Notepad++ official repository",
+      "summary": "解决什么：一个轻量级但功能丰富的文本编辑器，提供语法高亮、代码折叠、宏录制等功能，旨在提升 Windows 用户的基本文本编辑体验\n适合谁：Windows 系统下的开发者、程序员、学生或任何需要进行代码编写、文本编辑的用户\n亮点：开源免费且高度可定制，拥有丰富的插件生态和活跃的社区支持",
+      "stars": 30110,
+      "language": "C++",
+      "topics": [
+        "editor",
+        "notepad",
+        "notepad-official",
+        "windows"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2015-03-28",
+      "first_date": "2026-12-10",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "simdjson/simdjson",
+      "url": "https://github.com/simdjson/simdjson",
+      "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
+      "summary": "学什么：理解 SIMD 技术在 JSON 解析中的应用，掌握高性能 C++ 编程技巧\n适合谁：有一定 C++ 基础和性能优化需求的开发者，适合想深入底层实现的读者\n怎么读：先阅读 SIMDJSON_API 接口文档，再逐步深入 parse_json 函数的实现逻辑",
+      "stars": 24846,
+      "language": "C++",
+      "topics": [
+        "aarch64",
+        "arm64",
+        "avx2",
+        "avx512",
+        "c-plus-plus",
+        "clang",
+        "clang-cl",
+        "cpp11",
+        "gcc-compiler",
+        "json",
+        "json-parser",
+        "json-pointer",
+        "loongarch",
+        "loongarch64",
+        "neon",
+        "risc-v",
+        "simd",
+        "sse42",
+        "vs2019",
+        "x64"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2018-03-23",
+      "first_date": "2026-11-04",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10",
+        "2026-11-19",
+        "2026-11-04"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "summary": "为 Windows 系统提供现代化的进程管理和系统监控功能\n适合需要高效管理 Windows 进程和系统资源的用户\n使用 Rust 和 GPUI Kit 构建，近期涨星速度极快",
+      "stars": 12330,
+      "language": "Rust",
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-10-12",
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10",
+        "2026-12-06"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "rikkahub/rikkahub",
+      "url": "https://github.com/rikkahub/rikkahub",
+      "description": "RikkaHub is an Android APP that supports for multiple LLM providers.",
+      "summary": "提供统一的 Android 客户端，支持接入 ChatGPT、DeepSeek、Gemini 等多种大语言模型\n适合需要在安卓设备上统一管理并使用多种 AI 模型（如 DeepSeek、Gemini）的用户\n基于 Jetpack Compose 开发，支持 MCP 协议，是目前人气极高的多模型安卓客户端",
+      "stars": 9489,
+      "language": "Kotlin",
+      "topics": [
+        "agent",
+        "android",
+        "app",
+        "chatgpt",
+        "deepseek",
+        "gemini",
+        "jetpack-compose",
+        "llm-ui",
+        "mcp",
+        "openrouter"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2025-03-11",
+      "first_date": "2026-12-10",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "summary": "解决本地 AI 工作室配置繁琐的问题，提供集聊天、绘图、视频生成及代码辅助于一体的桌面端一站式解决方案\n适合需要在 Windows 或 Linux 桌面端本地部署各类 AI 功能（如聊天、绘图、编程）且注重隐私和易用性的用户\n无需 Docker 或终端，完全本地运行且免费开源，近期涨星迅速，是集成多种 AI 能力的无限制桌面应用",
+      "stars": 6915,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai-chat",
+        "ai-studio",
+        "all-in-one",
+        "coding-agent",
+        "desktop-app",
+        "flux",
+        "image-generation",
+        "linux",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "open-source",
+        "privacy",
+        "self-hosted",
+        "stable-diffusion",
+        "uncensored",
+        "uncensored-ai",
+        "video-generation",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-03-24",
+      "first_date": "2026-12-10",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "EL4CTEO/blender-skills",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+      "summary": "解决什么：将 Blender 5.3 的专业 3D 工作流转化为 AI 代理技能，实现建模、材质、绑定、动画等全流程自动化\n适合谁：适合使用 Claude Code、Copilot 或 Cursor 等 AI 编码工具的 Blender 用户、3D 艺术家及游戏开发者\n亮点：覆盖 Blender 5.3 全流程，支持多款主流 AI 编码助手",
+      "stars": 5568,
+      "language": "Python",
+      "topics": [
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "blender",
+        "blender-python",
+        "bpy",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "game-assets",
+        "gemini-cli",
+        "godot",
+        "mcp",
+        "pbr",
+        "rigging",
+        "roblox",
+        "unity",
+        "unreal-engine"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-10-14",
+      "first_date": "2026-11-17",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10",
+        "2026-11-30",
+        "2026-11-17"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "antirez/linenoise",
+      "url": "https://github.com/antirez/linenoise",
+      "description": "A small self-contained alternative to readline and libedit",
+      "summary": "学什么：能学到简洁高效的命令行交互实现，理解 C 语言中常见的数据结构和算法应用\n适合谁：适合有一定 C 语言基础，想学习小而精项目实现的开发者\n怎么读：先阅读 main 函数和命令行解析部分，再逐步深入到历史记录和编辑功能模块",
+      "stars": 4390,
+      "language": "C",
+      "topics": [],
+      "categories": [
+        "C"
+      ],
+      "platforms": [
+        "C"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2010-03-20",
+      "first_date": "2026-11-02",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10",
+        "2026-11-20",
+        "2026-11-02"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "liebridunin1973/meshmuse",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "summary": "解决什么：为 Blender 提供本地或云端 AI 助手，通过自然语言生成场景中的物体、材质和灯光\n适合谁：适合 3D 建模师、Blender 用户及需要通过文本生成场景和自动化工作流的创作者\n亮点：支持 MCP 协议，允许外部 AI 客户端连接并与 Blender 进行交互",
+      "stars": 1424,
+      "language": "",
+      "topics": [
+        "3d-modeling",
+        "ai-3d",
+        "ai-assistant",
+        "automation",
+        "blender",
+        "blender-addon",
+        "blender-extension",
+        "creative-tools",
+        "lighting",
+        "llm",
+        "local-llm",
+        "materials",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "procedural-modeling",
+        "scene-generation",
+        "text-to-3d",
+        "windows"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-07",
+      "first_date": "2026-12-10",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "scrolltide/ai-studio-skill",
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
+      "summary": "为网站添加复杂的滚动动画效果，如视差滚动和路径绘制\n适合需要为网页制作高级滚动动画效果的开发者\n免费的 Claude 技能，基于真实源码构建，支持多端检查",
+      "stars": 1108,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-website-builder",
+        "anthropic",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "frame-sequence",
+        "frontend",
+        "landing-page",
+        "lenis",
+        "parallax",
+        "react",
+        "scroll-animation",
+        "scrollytelling",
+        "tailwindcss",
+        "vibe-coding",
+        "vite",
+        "web-design"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-23",
+      "first_date": "2026-12-10",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "nsgo-dev/nsgo",
+      "url": "https://github.com/nsgo-dev/nsgo",
+      "description": "A cross-platform native UI engine with a Go backend: write apps in Go with signals, memos and flexbox layout, and each platform draws with its own native views — iOS and its App Clips, tvOS, watchOS, macOS, Windows, Android, Linux and the web, and experimentally HarmonyOS, WeChat, QQ, Alipay and Douyin mini programs and WeChat and Douyin mini games",
+      "summary": "解决什么：一个基于 Go 后端的跨平台原生 UI 引擎，支持 iOS、Android、Web 等多端绘制\n适合谁：适合希望使用 Go 语言开发跨平台原生应用的开发者\n亮点：每个平台使用原生视图绘制，支持包括小程序和游戏在内的广泛平台",
+      "stars": 1035,
+      "language": "Go",
+      "topics": [
+        "android",
+        "app-clips",
+        "cross-platform",
+        "desktop",
+        "flexbox",
+        "go",
+        "harmonyos",
+        "ios",
+        "linux",
+        "macos",
+        "miniprogram",
+        "native",
+        "nsh",
+        "reactive",
+        "tvos",
+        "ui-framework",
+        "watchos",
+        "webassembly",
+        "wechat-miniprogram",
+        "windows"
+      ],
+      "categories": [
+        "鸿蒙",
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-10-21",
+      "first_date": "2026-12-05",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10",
+        "2026-12-05"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "komako-workshop/stringers",
+      "url": "https://github.com/komako-workshop/stringers",
+      "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
+      "summary": "解决什么：为 AI 代理提供开源的独立移动应用开发栈，包含海量 UI 样式与动画资源。\n适合谁：需要快速构建 iOS/React Native 移动应用的独立开发者或 AI 代理。\n亮点：拥有 300+ UI 样式、100+ 60fps 动画及 166 种付费墙等丰富素材。",
+      "stars": 779,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "app-store",
+        "app-store-review",
+        "claude-code",
+        "codex",
+        "cursor",
+        "design-md",
+        "developer-tools",
+        "expo",
+        "flutter",
+        "indie-hacker",
+        "ios-animations",
+        "ios-design",
+        "mcp",
+        "mcp-server",
+        "mobile-ui",
+        "onboarding",
+        "paywall",
+        "react-native",
+        "swiftui"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-04",
+      "first_date": "2026-12-10",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "summary": "解决什么：自动消耗未使用的 AI 令牌，将笔记中的想法转化为项目\n适合谁：需要最大化 AI 模型使用效率的开发者和内容创作者\n亮点：在夜间自动运行，将 AI 令牌利用最大化",
+      "stars": 659,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini-cli",
+        "grok",
+        "llm",
+        "overnight",
+        "productivity",
+        "rust",
+        "tokens"
+      ],
+      "categories": [
+        "Linux",
+        "AI"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-08",
+      "first_date": "2026-12-10",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Taocrypt/MicMask",
+      "url": "https://github.com/Taocrypt/MicMask",
+      "description": "安卓端真正的原生实时 AI 变声：无需 Root、无需虚拟机，本地 RVC 推理，低延迟（约 300ms），开源免费 | Real-time on-device AI voice changer for Android",
+      "summary": "解决安卓端无需 Root 的实时 AI 变声问题，实现低延迟本地推理\n适合需要本地化、低延迟 AI 变声功能的安卓用户或开发者\n亮点是原生实时 RVC 推理，延迟低至约 300ms，且完全开源免费",
+      "stars": 457,
+      "language": "Kotlin",
+      "topics": [
+        "ai",
+        "android",
+        "jetpack-compose",
+        "kotlin",
+        "no-root",
+        "onnxruntime",
+        "open-source",
+        "real-time",
+        "rvc",
+        "shizuku",
+        "voice-changer",
+        "voice-conversion"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-11-19",
+      "first_date": "2026-12-10",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "codematrixer/ui-viewer",
+      "url": "https://github.com/codematrixer/ui-viewer",
+      "description": "UI hierarchy inspector for Mobile App, supporting Android, iOS, HarmonyOS NEXT.",
+      "summary": "解决移动应用 UI 层级查看问题，支持 Android、iOS 和 HarmonyOS NEXT 平台\n适合移动应用开发者和测试人员，用于调试 UI 结构和布局\n支持多平台 UI 检查，且在鸿蒙分类中人气最高",
+      "stars": 135,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "harmonyos",
+        "hierarchy",
+        "inspector",
+        "ios",
+        "mobile-testing",
+        "ui-testing",
+        "ui-viewer"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2024-09-29",
+      "first_date": "2026-12-10",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "times": 1
+    },
     {
       "full_name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
@@ -1931,39 +2529,6 @@
       "times": 1
     },
     {
-      "full_name": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "summary": "解决什么：提供一个现代的 Windows 任务管理器，具有更好的性能和用户体验\n适合谁：Windows 用户，特别是需要更高效任务管理和系统监控的用户\n亮点：使用 Rust 和 GPUI Kit 构建，提供比传统任务管理器更流畅的界面和功能",
-      "stars": 5741,
-      "language": "Rust",
-      "topics": [
-        "gpui",
-        "process-manager",
-        "rust",
-        "system-monitor",
-        "task-manager",
-        "windows",
-        "windows-11"
-      ],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-10-12",
-      "first_date": "2026-12-06",
-      "last_date": "2026-12-06",
-      "dates": [
-        "2026-12-06"
-      ],
-      "times": 1
-    },
-    {
       "full_name": "zeux/pugixml",
       "url": "https://github.com/zeux/pugixml",
       "description": "Light-weight, simple and fast XML parser for C++ with XPath support",
@@ -2682,52 +3247,6 @@
         "2026-11-27"
       ],
       "times": 3
-    },
-    {
-      "full_name": "nsgo-dev/nsgo",
-      "url": "https://github.com/nsgo-dev/nsgo",
-      "description": "A cross-platform native UI engine with a Go backend: write apps in Go with signals, memos and flexbox layout, and each platform draws with its own native views — iOS and its App Clips, tvOS, watchOS, macOS, Windows, Android, Linux and the web, and experimentally HarmonyOS, WeChat, QQ, Alipay and Douyin mini programs and WeChat and Douyin mini games",
-      "summary": "解决什么：一个跨平台原生 UI 引擎，使用 Go 语言和信号、备忘录及 flexbox 布局开发应用，各平台使用原生视图渲染\n适合谁：需要跨平台开发原生应用的开发者，特别是希望使用 Go 语言构建 iOS、macOS、Windows、Android 等多平台应用的团队\n亮点：唯一支持用 Go 语言开发并编译到多个原生平台的应用引擎",
-      "stars": 959,
-      "language": "Go",
-      "topics": [
-        "android",
-        "app-clips",
-        "cross-platform",
-        "desktop",
-        "flexbox",
-        "go",
-        "harmonyos",
-        "ios",
-        "linux",
-        "macos",
-        "miniprogram",
-        "native",
-        "nsh",
-        "reactive",
-        "tvos",
-        "ui-framework",
-        "watchos",
-        "webassembly",
-        "wechat-miniprogram",
-        "windows"
-      ],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "top",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-10-21",
-      "first_date": "2026-12-05",
-      "last_date": "2026-12-05",
-      "dates": [
-        "2026-12-05"
-      ],
-      "times": 1
     },
     {
       "full_name": "vadimdemedes/ink",
@@ -3978,51 +4497,6 @@
         "2026-11-30"
       ],
       "times": 1
-    },
-    {
-      "full_name": "EL4CTEO/blender-skills",
-      "url": "https://github.com/EL4CTEO/blender-skills",
-      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-      "summary": "将 Blender 5.3 专业工作流转化为 AI 代理技能，涵盖建模、PBR、烘焙及动画\n适合使用 Claude、Codex 等工具进行 3D 建模和游戏资产开发的用户\n将 Blender 的专业流程封装为 AI 技能，实现自动化建模与渲染",
-      "stars": 3361,
-      "language": "Python",
-      "topics": [
-        "3d",
-        "agent-skills",
-        "ai-agents",
-        "blender",
-        "blender-python",
-        "bpy",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "game-assets",
-        "gemini-cli",
-        "godot",
-        "mcp",
-        "pbr",
-        "rigging",
-        "roblox",
-        "unity",
-        "unreal-engine"
-      ],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-10-14",
-      "first_date": "2026-11-17",
-      "last_date": "2026-11-30",
-      "dates": [
-        "2026-11-30",
-        "2026-11-17"
-      ],
-      "times": 2
     },
     {
       "full_name": "sol1560/Captae",
@@ -7699,32 +8173,6 @@
       "times": 1
     },
     {
-      "full_name": "antirez/linenoise",
-      "url": "https://github.com/antirez/linenoise",
-      "description": "A small self-contained alternative to readline and libedit",
-      "summary": "学什么：学习 C 语言终端交互编程，掌握命令行编辑、历史记录及自动补全等核心功能的精简实现\n适合谁：适合 C 语言初学者或系统编程爱好者，用于学习终端 I/O 和命令行交互库的底层原理\n怎么读：从 `linenoise.c` 中的输入处理函数入手，逐步分析光标移动、历史记录和补全逻辑",
-      "stars": 4372,
-      "language": "C",
-      "topics": [],
-      "categories": [
-        "C"
-      ],
-      "platforms": [
-        "C"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2010-03-20",
-      "first_date": "2026-11-02",
-      "last_date": "2026-11-20",
-      "dates": [
-        "2026-11-20",
-        "2026-11-02"
-      ],
-      "times": 2
-    },
-    {
       "full_name": "imxieyi/Kernarium",
       "url": "https://github.com/imxieyi/Kernarium",
       "description": "Run real Linux kernel natively on iOS",
@@ -7860,53 +8308,6 @@
         "2026-11-19"
       ],
       "times": 1
-    },
-    {
-      "full_name": "simdjson/simdjson",
-      "url": "https://github.com/simdjson/simdjson",
-      "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
-      "summary": "学什么：学习如何利用 SIMD 指令集加速 JSON 解析，掌握底层内存操作与高性能 C++ 编程技巧\n适合谁：适合有一定 C++ 基础并希望深入理解性能优化、底层系统编程或高性能数据处理架构的开发者\n怎么读：建议先从核心解析逻辑和 SIMD 指令实现入手，再逐步深入内存管理和数据结构优化部分",
-      "stars": 24584,
-      "language": "C++",
-      "topics": [
-        "aarch64",
-        "arm64",
-        "avx2",
-        "avx512",
-        "c-plus-plus",
-        "clang",
-        "clang-cl",
-        "cpp11",
-        "gcc-compiler",
-        "json",
-        "json-parser",
-        "json-pointer",
-        "loongarch",
-        "loongarch64",
-        "neon",
-        "risc-v",
-        "simd",
-        "sse42",
-        "vs2019",
-        "x64"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2018-03-23",
-      "first_date": "2026-11-04",
-      "last_date": "2026-11-19",
-      "dates": [
-        "2026-11-19",
-        "2026-11-04"
-      ],
-      "times": 2
     },
     {
       "full_name": "OrchestratorInc/agent-orchestrator",
