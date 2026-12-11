@@ -1,8 +1,573 @@
 {
-  "generated_at": "2026-12-10T14:08:56.157671+00:00",
-  "total": 354,
-  "occurrences": 682,
+  "generated_at": "2026-12-11T14:49:10.792205+00:00",
+  "total": 362,
+  "occurrences": 697,
   "projects": [
+    {
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "summary": "解决什么：在普通消费级硬件上运行大型 AI 模型，提供跨平台一键安装方案\n适合谁：需要在不同操作系统上部署 AI 模型的开发者或研究人员\n亮点：支持所有主流硬件的 AI 推理引擎，实现快速便捷部署",
+      "stars": 60375,
+      "language": "C++",
+      "topics": [],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-09-24",
+      "first_date": "2026-10-25",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-11",
+        "2026-12-05",
+        "2026-11-23",
+        "2026-11-09",
+        "2026-11-02",
+        "2026-10-29",
+        "2026-10-25"
+      ],
+      "times": 7
+    },
+    {
+      "full_name": "iOfficeAI/OfficeCLI",
+      "url": "https://github.com/iOfficeAI/OfficeCLI",
+      "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
+      "summary": "为 AI 代理提供直接读取、编辑和自动化 Word、Excel、PPT 文件的解决方案\n适合需要通过命令行操作 Office 文档的 AI Agent 开发者\n首个专为 AI 代理构建的 Office 套件，单二进制文件，无需安装 Office",
+      "stars": 33951,
+      "language": "C#",
+      "topics": [
+        "agent",
+        "ai",
+        "claude-code",
+        "cli",
+        "codex",
+        "docx",
+        "excel",
+        "office",
+        "openclaw",
+        "pptx",
+        "presentation",
+        "skills",
+        "word",
+        "xlsx"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-03-15",
+      "first_date": "2026-12-11",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-11"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "mbadolato/iTerm2-Color-Schemes",
+      "url": "https://github.com/mbadolato/iTerm2-Color-Schemes",
+      "description": "Our next-generation, interactive app is currently in beta!  Come try it out at terminalthemes.com! Over 1250 terminal color schemes/themes for iTerm, with ports to Terminal, Konsole, PuTTY, Xresources, XRDB, Remmina, Termite, XFCE, Tilda, FreeBSD VT, Terminator, Kitty, Windows, Visual Studio,, Ghostty, and dozens more",
+      "summary": "解决什么：提供超过1250种终端配色方案，支持iTerm2及多种终端模拟器\n适合谁：需要个性化终端外观的开发者、系统管理员和终端用户\n亮点：拥有海量配色方案且支持多种终端环境",
+      "stars": 27355,
+      "language": "Shell",
+      "topics": [
+        "color-scheme",
+        "freebsd-vt",
+        "iterm",
+        "iterm2",
+        "konsole",
+        "konsole-color-schemes",
+        "lxterminal",
+        "osx-terminal-themes",
+        "putty",
+        "putty-color-schemes",
+        "schemes",
+        "terminal",
+        "terminal-schemes",
+        "terminal-themes",
+        "terminator",
+        "theme",
+        "themes",
+        "windows-terminal",
+        "xrdb",
+        "xresources"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2011-04-01",
+      "first_date": "2026-12-11",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-11"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "pockethub/PocketHub",
+      "url": "https://github.com/pockethub/PocketHub",
+      "description": "PocketHub Android App",
+      "summary": "解决什么：解决用户在安卓设备上无法便捷管理 GitHub 仓库及代码的需求\n适合谁：适合需要在移动端频繁查看代码、提交 Pull Request 的 GitHub 用户\n亮点：作为一款拥有高 star 数的成熟开源客户端，提供了完整的 GitHub 移动端管理体验",
+      "stars": 9349,
+      "language": "Java",
+      "topics": [],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2011-09-08",
+      "first_date": "2026-12-11",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-11"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "antirez/sds",
+      "url": "https://github.com/antirez/sds",
+      "description": "Simple Dynamic Strings library for C",
+      "summary": "学什么：理解 C 语言中动态字符串的实现原理，掌握内存管理技巧\n适合谁：有一定 C 语言基础，想深入理解内存管理和字符串处理的开发者\n怎么读：先阅读 sds.h 和 sds.c 两个核心文件，了解基本结构和函数用法",
+      "stars": 5607,
+      "language": "C",
+      "topics": [],
+      "categories": [
+        "C"
+      ],
+      "platforms": [
+        "C"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2014-02-06",
+      "first_date": "2026-10-21",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-11",
+        "2026-11-21",
+        "2026-11-03",
+        "2026-10-21"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "summary": "解决什么：自动向数据经纪人发送退订和个人数据删除请求\n适合谁：需要保护个人隐私的用户，特别是关注 GDPR、CCPA 等隐私法规的用户\n亮点：免费开源的命令行工具，帮助用户对抗数据经纪人",
+      "stars": 5410,
+      "language": "Python",
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ],
+      "categories": [
+        "Linux",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-26",
+      "first_date": "2026-11-28",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-11",
+        "2026-12-02",
+        "2026-11-28"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "ericniebler/range-v3",
+      "url": "https://github.com/ericniebler/range-v3",
+      "description": "Range library for C++14/17/20, basis for C++20's std::ranges",
+      "summary": "学什么：理解 C++ 标准库扩展的设计思想和实现技巧，学习组合子模式的应用\n适合谁：有一定 C++ 基础，对 STL 扩展和函数式编程感兴趣的读者\n怎么读：从核心 Range 和 View 概念入手，逐步阅读 Adapter 和 Generator 的实现",
+      "stars": 4378,
+      "language": "C++",
+      "topics": [
+        "c-plus-plus",
+        "iterator",
+        "proposal",
+        "range",
+        "range-library"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2013-11-11",
+      "first_date": "2026-11-20",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-11",
+        "2026-11-20"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "summary": "解决在本地设备上部署无审查 AI 模型复杂繁琐的问题\n需要在本地运行无审查大模型且注重隐私的用户\n支持一键自动检测硬件并安装调优最佳模型",
+      "stars": 3676,
+      "language": "Python",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ],
+      "categories": [
+        "Linux",
+        "AI"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-12-10",
+      "first_date": "2026-12-11",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-11"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "summary": "解决什么：一款开源的 AI 原生屏幕录制工具，可以录制屏幕并实时生成文字转录，供 AI 代理如 Claude Code、Codex 和 Cursor 使用\n适合谁：需要将屏幕录制内容与 AI 代理结合使用的开发者或研究人员\n亮点：专为 AI 代理设计的屏幕录制工具，支持实时转录和关键信息提取",
+      "stars": 2512,
+      "language": "Rust",
+      "topics": [
+        "agent-readable",
+        "ai-agents",
+        "ai-screen-recorder",
+        "arec",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "cursor",
+        "local-first",
+        "macos",
+        "mcp-server",
+        "privacy",
+        "rust",
+        "screen-recorder",
+        "screen-recording",
+        "tauri",
+        "transcription",
+        "typescript",
+        "video-to-markdown",
+        "windows"
+      ],
+      "categories": [
+        "Windows",
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-11-22",
+      "first_date": "2026-11-29",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-11",
+        "2026-11-29"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "ybblab/Jiumi",
+      "url": "https://github.com/ybblab/Jiumi",
+      "description": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.",
+      "summary": "解决安卓应用权限访问和网络活动监控问题，无需 Root\n适合关注安卓应用隐私安全及网络活动监控的用户\n无需 Root 权限即可监测应用行为，近期涨星速度极快",
+      "stars": 2489,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "app-management",
+        "app-monitoring",
+        "appops",
+        "kotlin",
+        "network-monitoring",
+        "privacy",
+        "shizuku",
+        "wireless-debugging"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-11-13",
+      "first_date": "2026-11-19",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-11",
+        "2026-12-01",
+        "2026-11-19"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "summary": "解决什么：为 LangCore 提供基于 WebGL2 的 Live2D Studio，支持本地隐私面部追踪与物理模拟。\n适合谁：适合 AI 代理开发者、VTuber 及需要高性能 2D 动画与交互的 Web 应用构建者。\n亮点：集成 Nano Banana 3 rig 与本地 ARKit 追踪，提供多语言 UI 与 Agent Skill 支持。",
+      "stars": 2438,
+      "language": "TypeScript",
+      "topics": [
+        "2d-animation",
+        "agent-skills",
+        "ai-agent",
+        "anime",
+        "arkit",
+        "avatar",
+        "cloudflare-workers",
+        "face-tracking",
+        "gemini",
+        "live2d",
+        "mediapipe",
+        "nano-banana-3",
+        "physics",
+        "react",
+        "typescript",
+        "vtuber",
+        "webgl2",
+        "zero-sdk"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-09",
+      "first_date": "2026-12-11",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-11"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "metasequoiaime/msime",
+      "url": "https://github.com/metasequoiaime/msime",
+      "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
+      "summary": "解决多平台中文输入兼容性问题，提供统一的输入引擎\n适合需要在 Android、HarmonyOS 等多平台使用中文输入法的用户\n使用 Rust 开发，支持多平台，近期涨星最快",
+      "stars": 1627,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "chinese",
+        "cpp",
+        "harmonyos",
+        "ime",
+        "input-method",
+        "inputmethodkit",
+        "ios",
+        "linux",
+        "macos",
+        "pinyin",
+        "rust",
+        "windows"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-09-02",
+      "first_date": "2026-10-25",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-11",
+        "2026-12-02",
+        "2026-11-20",
+        "2026-11-16",
+        "2026-11-11",
+        "2026-11-03",
+        "2026-10-30",
+        "2026-10-25"
+      ],
+      "times": 8
+    },
+    {
+      "full_name": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "summary": "解决什么：结合写作、绘图与真实 Office 文档编辑，打造下一代 AI 协作工作空间\n适合谁：适合需要一体化 AI 工作区、文档协作及办公软件替代方案的用户\n亮点：基于 MR Office 开发，支持实时协作与真实 Office 文档编辑",
+      "stars": 1460,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "app",
+        "crdt",
+        "docx",
+        "editor",
+        "electron",
+        "knowledge-base",
+        "markdown",
+        "mcp",
+        "miro",
+        "notes",
+        "notion",
+        "notion-alternative",
+        "office-suite",
+        "pptx",
+        "table",
+        "whiteboard",
+        "wiki",
+        "workspace",
+        "xlsx"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-02",
+      "first_date": "2026-12-11",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-11"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "summary": "原始描述：Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)\n\n（摘要生成失败，本次展示原文）",
+      "stars": 800,
+      "language": "Python",
+      "topics": [],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-09",
+      "first_date": "2026-12-11",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-11"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "panhaichen-creator/LibreTV-for-HarmonyOS",
+      "url": "https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS",
+      "description": "LibreTV的鸿蒙原生客户端 · ArkTS + ArkUI · HarmonyOS NEXT",
+      "summary": "提供LibreTV的鸿蒙原生客户端，适配HarmonyOS NEXT系统\n适合HarmonyOS NEXT系统的用户使用LibreTV\n采用ArkTS和ArkUI原生开发，并获选为每日人气最高的推荐项目",
+      "stars": 104,
+      "language": "TypeScript",
+      "topics": [
+        "harmonyos-app",
+        "harmonyos-next",
+        "harmonyos6",
+        "harmonyosnext",
+        "libretv"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-10-19",
+      "first_date": "2026-12-11",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-11"
+      ],
+      "times": 1
+    },
     {
       "full_name": "Twigpine/openclaude",
       "url": "https://github.com/Twigpine/openclaude",
@@ -2973,36 +3538,6 @@
       "times": 3
     },
     {
-      "full_name": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "summary": "解决在消费级硬件上运行大模型的问题，支持跨平台和多种硬件\n适合需要在本地运行大模型的 Windows/Linux/Mac 用户\n支持 Intel/AMD/Nvidia/Apple 硬件，提供一键安装体验",
-      "stars": 51253,
-      "language": "C++",
-      "topics": [],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-09-24",
-      "first_date": "2026-10-25",
-      "last_date": "2026-12-05",
-      "dates": [
-        "2026-12-05",
-        "2026-11-23",
-        "2026-11-09",
-        "2026-11-02",
-        "2026-10-29",
-        "2026-10-25"
-      ],
-      "times": 6
-    },
-    {
       "full_name": "httpie/cli",
       "url": "https://github.com/httpie/cli",
       "description": "🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.",
@@ -3731,49 +4266,6 @@
       "times": 1
     },
     {
-      "full_name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "summary": "解决什么：自动向数据经纪人发送退订和个人数据删除请求\n适合谁：需要保护个人隐私的用户，特别是关注 GDPR、CCPA 等隐私法规的用户\n亮点：免费开源的命令行工具，帮助用户对抗数据经纪人",
-      "stars": 4036,
-      "language": "Python",
-      "topics": [
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr",
-        "lgpd",
-        "mcp",
-        "mcp-server",
-        "opt-out",
-        "personal-data",
-        "pipeda",
-        "privacy",
-        "privacy-tools",
-        "python"
-      ],
-      "categories": [
-        "Linux",
-        "AI神器"
-      ],
-      "platforms": [
-        "Linux",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-26",
-      "first_date": "2026-11-28",
-      "last_date": "2026-12-02",
-      "dates": [
-        "2026-12-02",
-        "2026-11-28"
-      ],
-      "times": 2
-    },
-    {
       "full_name": "opensetlabs/openset-llm",
       "url": "https://github.com/opensetlabs/openset-llm",
       "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
@@ -3819,51 +4311,6 @@
         "2026-11-28"
       ],
       "times": 2
-    },
-    {
-      "full_name": "metasequoiaime/msime",
-      "url": "https://github.com/metasequoiaime/msime",
-      "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
-      "summary": "解决多平台中文输入法开发与使用问题，提供统一的共享输入引擎\n需要在 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 等多系统使用中文输入法的用户\n使用 Rust 开发，共享引擎架构，近期涨星最快",
-      "stars": 1552,
-      "language": "Rust",
-      "topics": [
-        "android",
-        "chinese",
-        "cpp",
-        "harmonyos",
-        "ime",
-        "input-method",
-        "inputmethodkit",
-        "ios",
-        "linux",
-        "macos",
-        "pinyin",
-        "rust",
-        "windows"
-      ],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-09-02",
-      "first_date": "2026-10-25",
-      "last_date": "2026-12-02",
-      "dates": [
-        "2026-12-02",
-        "2026-11-20",
-        "2026-11-16",
-        "2026-11-11",
-        "2026-11-03",
-        "2026-10-30",
-        "2026-10-25"
-      ],
-      "times": 7
     },
     {
       "full_name": "notinferred/keypaste",
@@ -4193,43 +4640,6 @@
         "2026-12-01"
       ],
       "times": 1
-    },
-    {
-      "full_name": "ybblab/Jiumi",
-      "url": "https://github.com/ybblab/Jiumi",
-      "description": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.",
-      "summary": "解决什么：安卓应用行为监测与管理，查看权限访问和网络活动\n适合谁：安卓开发者或用户，需要监控应用行为和隐私\n亮点：无需 root 即可监测应用行为和隐私",
-      "stars": 1981,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "app-management",
-        "app-monitoring",
-        "appops",
-        "kotlin",
-        "network-monitoring",
-        "privacy",
-        "shizuku",
-        "wireless-debugging"
-      ],
-      "categories": [
-        "安卓"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-11-13",
-      "first_date": "2026-11-19",
-      "last_date": "2026-12-01",
-      "dates": [
-        "2026-12-01",
-        "2026-11-19"
-      ],
-      "times": 2
     },
     {
       "full_name": "Luna44493/dwarf-fortress-tools",
@@ -4913,50 +5323,6 @@
       "slot": "AI神器",
       "kind": "search",
       "created_at": "2026-10-26",
-      "first_date": "2026-11-29",
-      "last_date": "2026-11-29",
-      "dates": [
-        "2026-11-29"
-      ],
-      "times": 1
-    },
-    {
-      "full_name": "clipy-recorder/clipy",
-      "url": "https://github.com/clipy-recorder/clipy",
-      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
-      "summary": "解决什么：一款面向 AI 的屏幕录制工具，支持录制屏幕和语音，方便与人和 AI 代理共享\n适合谁：需要与 AI 代理协作或分享屏幕内容的人，如开发者、内容创作者\n亮点：专为 AI 优化，支持语音录制，实现人机共享屏幕内容",
-      "stars": 614,
-      "language": "Rust",
-      "topics": [
-        "agent-readable",
-        "ai-agents",
-        "arec",
-        "claude-code",
-        "codex",
-        "cursor",
-        "local-first",
-        "macos",
-        "privacy",
-        "rust",
-        "screen-recorder",
-        "screen-recording",
-        "tauri",
-        "transcription",
-        "typescript",
-        "windows"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-22",
       "first_date": "2026-11-29",
       "last_date": "2026-11-29",
       "dates": [
@@ -7681,33 +8047,6 @@
       "times": 1
     },
     {
-      "full_name": "antirez/sds",
-      "url": "https://github.com/antirez/sds",
-      "description": "Simple Dynamic Strings library for C",
-      "summary": "学什么：学习 C 语言底层内存管理机制，掌握动态字符串的扩容策略及防止缓冲区溢出的技巧\n适合谁：适合有一定 C 语言基础，想深入理解 Redis 内部实现原理或学习高性能字符串库设计的开发者\n怎么读：建议先看结构体定义，再按初始化、追加、截断等核心功能的顺序阅读实现代码",
-      "stars": 5595,
-      "language": "C",
-      "topics": [],
-      "categories": [
-        "C"
-      ],
-      "platforms": [
-        "C"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2014-02-06",
-      "first_date": "2026-10-21",
-      "last_date": "2026-11-21",
-      "dates": [
-        "2026-11-21",
-        "2026-11-03",
-        "2026-10-21"
-      ],
-      "times": 3
-    },
-    {
       "full_name": "jhaizhou-ops/d2r-mobile",
       "url": "https://github.com/jhaizhou-ops/d2r-mobile",
       "description": "Open-source compatibility layer for Diablo II: Resurrected with the Reign of the Warlock expansion. Runs your own Switch copy natively on iPhone, iPad, Mac, Android and HarmonyOS — full touch controls, 60 fps, new endgame modes. Bring your own game files. 开源的《暗黑破坏神 II：狱火重生》术士君临 iOS / macOS / 安卓 / 鸿蒙兼容层",
@@ -8140,37 +8479,6 @@
         "2026-10-26"
       ],
       "times": 5
-    },
-    {
-      "full_name": "ericniebler/range-v3",
-      "url": "https://github.com/ericniebler/range-v3",
-      "description": "Range library for C++14/17/20, basis for C++20's std::ranges",
-      "summary": "掌握 C++ 泛型编程的高级技巧，理解 STL 的扩展机制及组合子设计模式\n适合希望深入理解 C++ 泛型编程、STL 设计思想以及 C++20 标准演进的中高级开发者\n建议先阅读核心概念定义，再逐步深入视图和算法模块的实现",
-      "stars": 4379,
-      "language": "C++",
-      "topics": [
-        "c-plus-plus",
-        "iterator",
-        "proposal",
-        "range",
-        "range-library"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2013-11-11",
-      "first_date": "2026-11-20",
-      "last_date": "2026-11-20",
-      "dates": [
-        "2026-11-20"
-      ],
-      "times": 1
     },
     {
       "full_name": "imxieyi/Kernarium",
