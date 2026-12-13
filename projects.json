@@ -1,8 +1,630 @@
 {
-  "generated_at": "2026-12-12T14:33:07.990881+00:00",
-  "total": 370,
-  "occurrences": 712,
+  "generated_at": "2026-12-13T13:02:03.939941+00:00",
+  "total": 374,
+  "occurrences": 727,
   "projects": [
+    {
+      "full_name": "Gathin23/cleanyourtv",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "summary": "解决什么：通过无线方式精简安卓或谷歌电视上的冗余软件，打造类似苹果电视风格的首页\n适合谁：安卓电视或谷歌电视用户，希望移除预装应用、提升系统流畅度和个性化桌面\n亮点：无需连接线即可移除冗余软件，快速打造简洁高效的电视界面",
+      "stars": 64561,
+      "language": "Python",
+      "topics": [
+        "adb",
+        "adblock",
+        "android-tv",
+        "android-tv-launcher",
+        "apple-tv",
+        "bloatware-removal",
+        "claude-code",
+        "debloat",
+        "fire-tv",
+        "google-tv",
+        "launcher",
+        "privacy",
+        "smart-tv",
+        "sony-bravia",
+        "tcl",
+        "vibe-coding",
+        "xiaomi"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-10-17",
+      "first_date": "2026-10-22",
+      "last_date": "2026-12-13",
+      "dates": [
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-05",
+        "2026-11-29",
+        "2026-11-25",
+        "2026-11-21",
+        "2026-11-17",
+        "2026-11-13",
+        "2026-11-09",
+        "2026-11-04",
+        "2026-10-31",
+        "2026-10-27",
+        "2026-10-22"
+      ],
+      "times": 13
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "summary": "解决 AI 自主渗透测试难题，提供自托管、模型无关的漏洞发现与验证\n适合安全研究人员、红队及渗透测试人员，用于自动化安全测试\nAutumn-27/ARTEX 的社区延续版，近期涨星最快，支持多技术栈与 AGPL-3.0 协议",
+      "stars": 39799,
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-10-08",
+      "first_date": "2026-11-21",
+      "last_date": "2026-12-13",
+      "dates": [
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-04",
+        "2026-11-29",
+        "2026-11-25",
+        "2026-11-21"
+      ],
+      "times": 6
+    },
+    {
+      "full_name": "nothings/stb",
+      "url": "https://github.com/nothings/stb",
+      "description": "stb single-file public domain libraries for C/C++",
+      "summary": "学什么：理解单文件库的设计与实现，学习如何组织头文件和代码结构\n适合谁：C语言开发者，特别是需要快速集成图像或字体处理功能的开发者\n怎么读：先阅读 stb_image.h 和 stb_truetype.h，了解基础功能实现",
+      "stars": 35215,
+      "language": "C",
+      "topics": [],
+      "categories": [
+        "C"
+      ],
+      "platforms": [
+        "C"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2014-05-25",
+      "first_date": "2026-11-05",
+      "last_date": "2026-12-13",
+      "dates": [
+        "2026-12-13",
+        "2026-11-24",
+        "2026-11-05"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "summary": "解决什么：将任何网站变成命令行界面，并自动化登录状态的 Chrome 浏览器用于 AI 代理（如 Claude Code、Cursor、MCP）\n适合谁：需要将网页交互自动化或集成 AI 工具的开发者或研究人员\n亮点：提供 170 多个内置网站适配器及通用浏览器原语，支持浏览器自动化",
+      "stars": 33275,
+      "language": "JavaScript",
+      "topics": [
+        "agent-browser",
+        "ai-agent",
+        "ai-agents",
+        "ai-tools",
+        "automation",
+        "browser-automation",
+        "browser-use",
+        "chrome-extension",
+        "claude-code",
+        "cli",
+        "cursor",
+        "developer-tools",
+        "mcp",
+        "opencli",
+        "playwright",
+        "web-automation"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-03-14",
+      "first_date": "2026-12-13",
+      "last_date": "2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "beekeeper-studio/beekeeper-studio",
+      "url": "https://github.com/beekeeper-studio/beekeeper-studio",
+      "description": "Modern and easy to use database GUI & SQL client for MySQL, Postgres, SQLite, SQL Server, ClickHouse, and more. Linux, MacOS, and Windows.",
+      "summary": "解决什么：为 MySQL、Postgres、SQLite 等多种数据库提供现代化易用的图形界面和 SQL 客户端\n适合谁：数据库管理员、开发者等需要跨平台数据库管理和 SQL 编写的用户\n亮点：功能丰富的跨平台数据库管理工具",
+      "stars": 23982,
+      "language": "TypeScript",
+      "topics": [
+        "cockroachdb",
+        "database-client",
+        "database-gui",
+        "database-management",
+        "datagrip-alternative",
+        "dbeaver-alternative",
+        "electron",
+        "firebird",
+        "linux-app",
+        "mac-app",
+        "mariadb",
+        "mssql",
+        "mysql",
+        "postgres",
+        "postgresql",
+        "sql",
+        "sql-editor",
+        "sql-server",
+        "sqlite",
+        "windows-app"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2019-07-23",
+      "first_date": "2026-12-13",
+      "last_date": "2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "summary": "解决什么：为 AI 代理提供轻量级纯 Rust 3D 建模引擎，替代头 Blender 实现高效 B-rep 建模和场景交互\n适合谁：AI 开发者和研究人员，用于快速构建 3D 场景和模型，支持 CLI 和 MCP 服务器集成\n亮点：1.2MB 轻量级纯 Rust 实现，支持多种 3D 格式和 AI 交互功能",
+      "stars": 22042,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-02",
+      "first_date": "2026-12-09",
+      "last_date": "2026-12-13",
+      "dates": [
+        "2026-12-13",
+        "2026-12-09"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "summary": "解决什么：逐步将现有应用程序重写为 Rust，并在每一步与原始代码进行验证\n适合谁：需要将不同语言编写的应用程序迁移到 Rust 的开发者\n亮点：支持多种语言逐步迁移并实时验证",
+      "stars": 16437,
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rea",
+        "rewrite",
+        "rust",
+        "typescript"
+      ],
+      "categories": [
+        "Linux",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-16",
+      "first_date": "2026-11-19",
+      "last_date": "2026-12-13",
+      "dates": [
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-05",
+        "2026-12-01",
+        "2026-11-27",
+        "2026-11-23",
+        "2026-11-19"
+      ],
+      "times": 7
+    },
+    {
+      "full_name": "Kludex/starlette",
+      "url": "https://github.com/Kludex/starlette",
+      "description": "The little ASGI framework that shines. 🌟",
+      "summary": "学什么：理解 ASGI 框架设计，学习异步编程中路由与中间件的应用\n适合谁：有一定 Python 基础和异步编程经验的开发者，想学习轻量级框架设计\n怎么读：先阅读核心的 router 和 middleware 模块，再逐步扩展到其他功能模块",
+      "stars": 12917,
+      "language": "Python",
+      "topics": [
+        "asgi",
+        "async",
+        "http",
+        "python",
+        "websockets"
+      ],
+      "categories": [
+        "Python"
+      ],
+      "platforms": [
+        "Python"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2018-06-25",
+      "first_date": "2026-10-23",
+      "last_date": "2026-12-13",
+      "dates": [
+        "2026-12-13",
+        "2026-12-12",
+        "2026-12-09",
+        "2026-12-08",
+        "2026-12-06",
+        "2026-12-05",
+        "2026-12-04",
+        "2026-12-02",
+        "2026-12-01",
+        "2026-11-30",
+        "2026-11-27",
+        "2026-11-25",
+        "2026-11-23",
+        "2026-11-22",
+        "2026-11-21",
+        "2026-11-18",
+        "2026-11-15",
+        "2026-11-14",
+        "2026-11-13",
+        "2026-11-12",
+        "2026-11-11",
+        "2026-11-08",
+        "2026-11-07",
+        "2026-11-06",
+        "2026-11-05",
+        "2026-11-03",
+        "2026-10-30",
+        "2026-10-26",
+        "2026-10-25",
+        "2026-10-24",
+        "2026-10-23"
+      ],
+      "times": 31
+    },
+    {
+      "full_name": "Koimsurai/Arke",
+      "url": "https://github.com/Koimsurai/Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "summary": "解决什么：为 Windows 用户提供一个快速、美观且响应迅速的文件管理器\n适合谁：Windows 用户寻找替代传统文件资源管理器的现代化解决方案\n亮点：使用 Rust 和 GPUI 打造的高性能文件浏览器",
+      "stars": 12009,
+      "language": "Rust",
+      "topics": [
+        "file-explorer",
+        "file-manager",
+        "gpui",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-11-08",
+      "first_date": "2026-12-09",
+      "last_date": "2026-12-13",
+      "dates": [
+        "2026-12-13",
+        "2026-12-09"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "houzi3/StatusBarUtil",
+      "url": "https://github.com/houzi3/StatusBarUtil",
+      "description": "A util for setting status bar style on Android App.",
+      "summary": "解决什么：为 Android 应用提供设置状态栏样式的工具类\n适合谁：Android 开发者需要快速定制应用状态栏外观时使用\n亮点：简单易用的状态栏样式设置工具",
+      "stars": 8717,
+      "language": "Java",
+      "topics": [
+        "android",
+        "statusbar",
+        "statusbarutil",
+        "utils"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2016-02-15",
+      "first_date": "2026-12-13",
+      "last_date": "2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "summary": "解决什么：它通过 AI 代理与浏览器游戏交互，解决了如何通过游戏学习任何东西的问题\n适合谁：适合对 AI 代理、游戏开发和基于游戏的学习感兴趣的开发者或学习者\n亮点：结合了 LLM 和强化学习，实现了游戏生成与交互式学习的结合",
+      "stars": 6819,
+      "language": "JavaScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "categories": [
+        "AI"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-06",
+      "first_date": "2026-12-08",
+      "last_date": "2026-12-13",
+      "dates": [
+        "2026-12-13",
+        "2026-12-08"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "summary": "解决什么：将用户提示转化为经过形式化验证的、可直接投入生产的代码\n适合谁：程序员、开发者、需要高质量代码生成的AI工具用户\n亮点：将提示转化为形式化验证代码的独特技能库",
+      "stars": 6686,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skill",
+        "agent-tools",
+        "agentic-engineering",
+        "ai-agent-skills",
+        "ai-code-review",
+        "ai-coding-agent",
+        "ai-skills",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex-cli",
+        "codex-skill",
+        "cursor-ai",
+        "formal-methods",
+        "formal-verification",
+        "model-checking",
+        "openai-codex",
+        "property-based-testing",
+        "skill-library",
+        "verification",
+        "windsurf"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-23",
+      "first_date": "2026-11-29",
+      "last_date": "2026-12-13",
+      "dates": [
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-04",
+        "2026-11-29"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
+      "summary": "将 SSH、SFTP、端口转发、VNC/RDP 和 AI 助手集成到一个原生窗口中\n需要 SSH、远程桌面和 AI 助手功能的开发者或系统管理员\n基于 Go 和 Viva 构建的原生桌面应用，无 webview 且功能全面",
+      "stars": 4054,
+      "language": "Go",
+      "topics": [
+        "ai-assistant",
+        "golang",
+        "native",
+        "port-forwarding",
+        "rdp",
+        "sftp",
+        "ssh",
+        "ssh-client",
+        "terminal",
+        "viva",
+        "vnc"
+      ],
+      "categories": [
+        "Windows",
+        "AI神器"
+      ],
+      "platforms": [
+        "Windows",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-10-22",
+      "first_date": "2026-11-19",
+      "last_date": "2026-12-13",
+      "dates": [
+        "2026-12-13",
+        "2026-11-27",
+        "2026-11-19"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "Pilipala9919/MarcoMovie",
+      "url": "https://github.com/Pilipala9919/MarcoMovie",
+      "description": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+      "summary": "提供跨平台视频播放工具，支持多端设备自适应播放\n适合需要在 Android、HarmonyOS、iOS 等多端设备上观看视频的用户\n支持多端自适应播放，近期涨星最快",
+      "stars": 2061,
+      "language": "Java",
+      "topics": [],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-10-26",
+      "first_date": "2026-11-19",
+      "last_date": "2026-12-13",
+      "dates": [
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-05",
+        "2026-12-01",
+        "2026-11-27",
+        "2026-11-23",
+        "2026-11-19"
+      ],
+      "times": 7
+    },
+    {
+      "full_name": "siyuan-note/siyuan-harmony",
+      "url": "https://github.com/siyuan-note/siyuan-harmony",
+      "description": "SiYuan HarmonyOS NEXT APP",
+      "summary": "为 SiYuan 笔记提供 HarmonyOS NEXT 原生客户端，解决鸿蒙系统访问需求\n适合在鸿蒙设备上使用 SiYuan 笔记的用户\nSiYuan 官方维护的鸿蒙 NEXT 原生应用，基于 ArkTS 开发",
+      "stars": 67,
+      "language": "ArkTS",
+      "topics": [
+        "harmonyos",
+        "siyuan"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2024-11-22",
+      "first_date": "2026-12-13",
+      "last_date": "2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "times": 1
+    },
     {
       "full_name": "ccch1mneyyy/dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
@@ -168,66 +790,6 @@
         "2026-11-04"
       ],
       "times": 3
-    },
-    {
-      "full_name": "Kludex/starlette",
-      "url": "https://github.com/Kludex/starlette",
-      "description": "The little ASGI framework that shines. 🌟",
-      "summary": "学什么：理解 ASGI 框架设计，学习异步编程中路由与中间件的应用\n适合谁：有一定 Python 基础和异步编程经验的开发者，想学习轻量级框架设计\n怎么读：先阅读核心的 router 和 middleware 模块，再逐步探索 request 和 response 处理逻辑",
-      "stars": 12908,
-      "language": "Python",
-      "topics": [
-        "asgi",
-        "async",
-        "http",
-        "python",
-        "websockets"
-      ],
-      "categories": [
-        "Python"
-      ],
-      "platforms": [
-        "Python"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2018-06-25",
-      "first_date": "2026-10-23",
-      "last_date": "2026-12-12",
-      "dates": [
-        "2026-12-12",
-        "2026-12-09",
-        "2026-12-08",
-        "2026-12-06",
-        "2026-12-05",
-        "2026-12-04",
-        "2026-12-02",
-        "2026-12-01",
-        "2026-11-30",
-        "2026-11-27",
-        "2026-11-25",
-        "2026-11-23",
-        "2026-11-22",
-        "2026-11-21",
-        "2026-11-18",
-        "2026-11-15",
-        "2026-11-14",
-        "2026-11-13",
-        "2026-11-12",
-        "2026-11-11",
-        "2026-11-08",
-        "2026-11-07",
-        "2026-11-06",
-        "2026-11-05",
-        "2026-11-03",
-        "2026-10-30",
-        "2026-10-26",
-        "2026-10-25",
-        "2026-10-24",
-        "2026-10-23"
-      ],
-      "times": 30
     },
     {
       "full_name": "microsoft/FreeHand",
@@ -1807,110 +2369,6 @@
       "times": 11
     },
     {
-      "full_name": "Gathin23/cleanyourtv",
-      "url": "https://github.com/Gathin23/cleanyourtv",
-      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-      "summary": "通过 Wi-Fi 远程清理 Android 或 Google TV 上的臃肿软件与广告，提升隐私与性能\n拥有 Android TV、Google TV 或 Fire TV 等设备的用户，希望优化系统体验或恢复出厂设置\n提供类 Apple TV 的界面，且是近期涨星最快的开源项目",
-      "stars": 64002,
-      "language": "Python",
-      "topics": [
-        "adb",
-        "adblock",
-        "android-tv",
-        "android-tv-launcher",
-        "apple-tv",
-        "bloatware-removal",
-        "claude-code",
-        "debloat",
-        "fire-tv",
-        "google-tv",
-        "launcher",
-        "privacy",
-        "smart-tv",
-        "sony-bravia",
-        "tcl",
-        "vibe-coding",
-        "xiaomi"
-      ],
-      "categories": [
-        "安卓"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-10-17",
-      "first_date": "2026-10-22",
-      "last_date": "2026-12-09",
-      "dates": [
-        "2026-12-09",
-        "2026-12-05",
-        "2026-11-29",
-        "2026-11-25",
-        "2026-11-21",
-        "2026-11-17",
-        "2026-11-13",
-        "2026-11-09",
-        "2026-11-04",
-        "2026-10-31",
-        "2026-10-27",
-        "2026-10-22"
-      ],
-      "times": 12
-    },
-    {
-      "full_name": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "summary": "解决什么：一个自托管的人工智能自动渗透测试系统，支持多种模型，提供有证据支持的测试结果\n适合谁：网络安全专家、渗透测试人员、需要自动化安全测试的团队\n亮点：模型无关的通用渗透测试平台，社区驱动，支持多种技术栈",
-      "stars": 35206,
-      "language": "Go",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "artex",
-        "autonomous-agents",
-        "bug-bounty",
-        "docker",
-        "golang",
-        "linux",
-        "llm",
-        "mcp",
-        "nextjs",
-        "penetration-testing",
-        "pentest",
-        "postgresql",
-        "rea",
-        "red-team",
-        "security",
-        "security-automation",
-        "sqlite",
-        "typescript"
-      ],
-      "categories": [
-        "Linux"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "top",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-10-08",
-      "first_date": "2026-11-21",
-      "last_date": "2026-12-09",
-      "dates": [
-        "2026-12-09",
-        "2026-12-04",
-        "2026-11-29",
-        "2026-11-25",
-        "2026-11-21"
-      ],
-      "times": 5
-    },
-    {
       "full_name": "keepassxreboot/keepassxc",
       "url": "https://github.com/keepassxreboot/keepassxc",
       "description": "KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.",
@@ -1950,95 +2408,6 @@
       "times": 1
     },
     {
-      "full_name": "erkamyaman/rust-anything",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-      "summary": "解决什么：逐行将现有应用程序重写为 Rust，并在每一步与原始代码进行验证\n适合谁：需要将不同语言编写的应用程序迁移到 Rust 的开发者\n亮点：支持多种语言的原生代码迁移工具",
-      "stars": 15472,
-      "language": "Rust",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "cli",
-        "code-migration",
-        "codex",
-        "ffi",
-        "golang",
-        "java",
-        "javascript",
-        "mcp",
-        "migration",
-        "napi",
-        "performance",
-        "porting",
-        "pyo3",
-        "python",
-        "rewrite",
-        "ruby",
-        "rust",
-        "typescript"
-      ],
-      "categories": [
-        "Linux",
-        "AI神器"
-      ],
-      "platforms": [
-        "Linux",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-16",
-      "first_date": "2026-11-19",
-      "last_date": "2026-12-09",
-      "dates": [
-        "2026-12-09",
-        "2026-12-05",
-        "2026-12-01",
-        "2026-11-27",
-        "2026-11-23",
-        "2026-11-19"
-      ],
-      "times": 6
-    },
-    {
-      "full_name": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "summary": "为 AI 代理提供轻量级 3D 建模引擎，作为无头 Blender 的独立替代方案，支持 B-rep 建模\n适合需要集成 3D 建模能力的 AI 代理或开发者\n纯 Rust 实现，体积仅 1.2MB，支持 MCP 服务器协议",
-      "stars": 14634,
-      "language": "Rust",
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
-        "mcp",
-        "rust",
-        "step"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-02",
-      "first_date": "2026-12-09",
-      "last_date": "2026-12-09",
-      "dates": [
-        "2026-12-09"
-      ],
-      "times": 1
-    },
-    {
       "full_name": "bitwarden/android",
       "url": "https://github.com/bitwarden/android",
       "description": "Bitwarden mobile apps (Password Manager and Authenticator) for Android.",
@@ -2068,72 +2437,6 @@
         "2026-12-09"
       ],
       "times": 1
-    },
-    {
-      "full_name": "Koimsurai/Arke",
-      "url": "https://github.com/Koimsurai/Arke",
-      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-      "summary": "解决 Windows 文件管理器卡顿问题，提供极速体验\n追求极致性能和现代化界面的 Windows 11 用户\n基于 Rust 和 GPUI 构建，近期涨星最快的 Windows 文件管理器",
-      "stars": 6407,
-      "language": "Rust",
-      "topics": [
-        "file-explorer",
-        "file-manager",
-        "gpui",
-        "rust",
-        "windows",
-        "windows-11"
-      ],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-11-08",
-      "first_date": "2026-12-09",
-      "last_date": "2026-12-09",
-      "dates": [
-        "2026-12-09"
-      ],
-      "times": 1
-    },
-    {
-      "full_name": "DeadInternetStudios/100x-engineer-skill",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "summary": "将自然语言提示转化为经过形式化验证的生产级代码\n专为 AI 代理开发者设计，用于生成高质量代码\n前 Cursor 工程师打造，支持代码形式化验证",
-      "stars": 5734,
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "cursor",
-        "formal-verification"
-      ],
-      "categories": [
-        "AI"
-      ],
-      "platforms": [
-        "AI"
-      ],
-      "pick": "ai",
-      "slot": "AI",
-      "kind": "search",
-      "created_at": "2026-11-23",
-      "first_date": "2026-11-29",
-      "last_date": "2026-12-09",
-      "dates": [
-        "2026-12-09",
-        "2026-12-04",
-        "2026-11-29"
-      ],
-      "times": 3
     },
     {
       "full_name": "INK-Q/agy-fast",
@@ -2263,36 +2566,6 @@
         "2026-12-09"
       ],
       "times": 1
-    },
-    {
-      "full_name": "Pilipala9919/MarcoMovie",
-      "url": "https://github.com/Pilipala9919/MarcoMovie",
-      "description": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-      "summary": "解决什么：一款跨平台自适应播放器，支持多种设备，提供工具帮助用户播放合法获取的影视内容\n适合谁：需要在不同设备上观看视频的用户，特别是鸿蒙设备用户\n亮点：多端自适应播放器，支持多种操作系统和设备",
-      "stars": 1903,
-      "language": "Java",
-      "topics": [],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-10-26",
-      "first_date": "2026-11-19",
-      "last_date": "2026-12-09",
-      "dates": [
-        "2026-12-09",
-        "2026-12-05",
-        "2026-12-01",
-        "2026-11-27",
-        "2026-11-23",
-        "2026-11-19"
-      ],
-      "times": 6
     },
     {
       "full_name": "banggx/account_app_harmonyos",
@@ -2504,42 +2777,6 @@
         "2026-11-02"
       ],
       "times": 3
-    },
-    {
-      "full_name": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "summary": "解决什么：通过游戏化学习平台，利用 AI 技术实现寓教于乐的学习体验\n适合谁：学生和教育工作者，寻求创新和互动性强的学习方式\n亮点：集成 AI 技术的游戏化学习平台，提升学习趣味性和效率",
-      "stars": 3119,
-      "language": "JavaScript",
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "browser-games",
-        "edtech",
-        "game-based-learning",
-        "game-development",
-        "game-generation",
-        "llm",
-        "reinforcement-learning",
-        "rl-environment"
-      ],
-      "categories": [
-        "AI"
-      ],
-      "platforms": [
-        "AI"
-      ],
-      "pick": "ai",
-      "slot": "AI",
-      "kind": "search",
-      "created_at": "2026-12-06",
-      "first_date": "2026-12-08",
-      "last_date": "2026-12-08",
-      "dates": [
-        "2026-12-08"
-      ],
-      "times": 1
     },
     {
       "full_name": "openartifactsai/open-artifacts",
@@ -6287,46 +6524,6 @@
       "times": 1
     },
     {
-      "full_name": "t8y2/motty",
-      "url": "https://github.com/t8y2/motty",
-      "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
-      "summary": "将 SSH、SFTP、VNC/RDP 及 AI 助手集成在一个原生窗口中\n适合需要在 Windows 上进行多种远程连接并使用 AI 辅助的开发者\n基于 Go 和 Viva 开发的原生应用，无 WebView，内置 AI 助手",
-      "stars": 2023,
-      "language": "Go",
-      "topics": [
-        "ai-assistant",
-        "golang",
-        "native",
-        "port-forwarding",
-        "rdp",
-        "sftp",
-        "ssh",
-        "ssh-client",
-        "terminal",
-        "viva",
-        "vnc"
-      ],
-      "categories": [
-        "Windows",
-        "AI神器"
-      ],
-      "platforms": [
-        "Windows",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-10-22",
-      "first_date": "2026-11-19",
-      "last_date": "2026-11-27",
-      "dates": [
-        "2026-11-27",
-        "2026-11-19"
-      ],
-      "times": 2
-    },
-    {
       "full_name": "grapedjuice/ytm-rs",
       "url": "https://github.com/grapedjuice/ytm-rs",
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
@@ -7381,32 +7578,6 @@
         "2026-11-24"
       ],
       "times": 1
-    },
-    {
-      "full_name": "nothings/stb",
-      "url": "https://github.com/nothings/stb",
-      "description": "stb single-file public domain libraries for C/C++",
-      "summary": "掌握单文件头文件库的代码组织技巧，学习高效的图像与数学算法实现\n适合希望快速集成图像或字体处理功能的 C/C++ 开发者，以及想学习代码组织的前端工程师\n建议从 stb_image 或 stb_truetype 入手，体会单文件库的精妙设计",
-      "stars": 35091,
-      "language": "C",
-      "topics": [],
-      "categories": [
-        "C"
-      ],
-      "platforms": [
-        "C"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2014-05-25",
-      "first_date": "2026-11-05",
-      "last_date": "2026-11-24",
-      "dates": [
-        "2026-11-24",
-        "2026-11-05"
-      ],
-      "times": 2
     },
     {
       "full_name": "expo/create-react-native-app",
