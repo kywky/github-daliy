@@ -1,8 +1,600 @@
 {
-  "generated_at": "2026-12-13T13:02:03.939941+00:00",
-  "total": 374,
-  "occurrences": 727,
+  "generated_at": "2026-12-14T13:40:07.641663+00:00",
+  "total": 383,
+  "occurrences": 742,
   "projects": [
+    {
+      "full_name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "解决什么：逆向工程任何软件，从应用行为到原生二进制\n适合谁：开发者、安全研究员、逆向工程师等需要深入分析软件的人\n亮点：功能强大且全面的逆向工程工具集",
+      "stars": 499076,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp",
+        "dsh-plugin",
+        "html",
+        "java",
+        "javascript",
+        "linux",
+        "mcp",
+        "nodejs",
+        "python",
+        "rea",
+        "react",
+        "rust",
+        "security",
+        "touhou",
+        "typescript"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-04-14",
+      "first_date": "2026-10-27",
+      "last_date": "2026-12-14",
+      "dates": [
+        "2026-12-14",
+        "2026-12-09",
+        "2026-12-05",
+        "2026-11-30",
+        "2026-11-26",
+        "2026-11-22",
+        "2026-11-17",
+        "2026-11-13",
+        "2026-11-09",
+        "2026-11-04",
+        "2026-10-31",
+        "2026-10-27"
+      ],
+      "times": 12
+    },
+    {
+      "full_name": "t8y2/dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "summary": "解决什么：为开发者提供轻量级跨平台数据库管理工具，支持多种数据库的连接、查询和管理\n适合谁：需要频繁切换不同数据库进行管理、查询和开发的程序员或数据分析师\n亮点：集成了桌面端、Docker、CLI、内置AI助手和MCP Server等多种功能于一身",
+      "stars": 33200,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "cli",
+        "clickhouse",
+        "database",
+        "database-client",
+        "database-management",
+        "docker",
+        "gui",
+        "mcp",
+        "mongodb",
+        "mysql",
+        "postgresql",
+        "redis",
+        "rust",
+        "sql-server",
+        "sqlite",
+        "tauri",
+        "vue"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-04-29",
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "winboat-org/winboat",
+      "url": "https://github.com/winboat-org/winboat",
+      "description": "Run Windows apps on 🐧 Linux with ✨ seamless integration",
+      "summary": "解决什么：在 Linux 系统上运行 Windows 应用程序，并提供无缝集成体验\n适合谁：需要在 Linux 环境中使用 Windows 应用的开发者或用户\n亮点：通过 Docker 等技术实现 Windows 应用与 Linux 系统的无缝集成",
+      "stars": 23563,
+      "language": "TypeScript",
+      "topics": [
+        "docker",
+        "docker-compose",
+        "linux",
+        "rdp",
+        "virtualization",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2025-04-04",
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "summary": "解决什么：为 Windows 用户打造一个现代化、高性能的任务管理器\n适合谁：需要更优任务管理体验的 Windows 用户\n亮点：基于 Rust 和 GPUI Kit 开发的现代 Windows 任务管理器",
+      "stars": 19299,
+      "language": "Rust",
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-10-12",
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-14",
+      "dates": [
+        "2026-12-14",
+        "2026-12-10",
+        "2026-12-06"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "wolfpld/tracy",
+      "url": "https://github.com/wolfpld/tracy",
+      "description": "Frame profiler",
+      "summary": "学什么：学习 C++ 高性能编程、零拷贝数据传输、多线程同步机制以及客户端/服务端架构设计\n适合谁：适合有一定 C++ 基础，希望深入理解性能分析工具实现原理及底层系统编程的开发者\n怎么读：建议先阅读客户端的数据采集模块，再深入服务端的数据接收与可视化渲染流程",
+      "stars": 17269,
+      "language": "C++",
+      "topics": [
+        "gamedev",
+        "gamedev-library",
+        "gamedevelopment",
+        "library",
+        "performance",
+        "performance-analysis",
+        "profiler",
+        "profiling",
+        "profiling-library"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2020-03-17",
+      "first_date": "2026-11-22",
+      "last_date": "2026-12-14",
+      "dates": [
+        "2026-12-14",
+        "2026-11-22"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "Kludex/starlette",
+      "url": "https://github.com/Kludex/starlette",
+      "description": "The little ASGI framework that shines. 🌟",
+      "summary": "学什么：理解 ASGI 框架设计，学习异步编程中路由与中间件实现\n适合谁：有一定 Python 基础和异步编程经验的开发者，想学习轻量级框架设计\n怎么读：先阅读核心的星号路由和中间件处理模块，再扩展到请求处理流程",
+      "stars": 12927,
+      "language": "Python",
+      "topics": [
+        "asgi",
+        "async",
+        "http",
+        "python",
+        "websockets"
+      ],
+      "categories": [
+        "Python"
+      ],
+      "platforms": [
+        "Python"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2018-06-25",
+      "first_date": "2026-10-23",
+      "last_date": "2026-12-14",
+      "dates": [
+        "2026-12-14",
+        "2026-12-13",
+        "2026-12-12",
+        "2026-12-09",
+        "2026-12-08",
+        "2026-12-06",
+        "2026-12-05",
+        "2026-12-04",
+        "2026-12-02",
+        "2026-12-01",
+        "2026-11-30",
+        "2026-11-27",
+        "2026-11-25",
+        "2026-11-23",
+        "2026-11-22",
+        "2026-11-21",
+        "2026-11-18",
+        "2026-11-15",
+        "2026-11-14",
+        "2026-11-13",
+        "2026-11-12",
+        "2026-11-11",
+        "2026-11-08",
+        "2026-11-07",
+        "2026-11-06",
+        "2026-11-05",
+        "2026-11-03",
+        "2026-10-30",
+        "2026-10-26",
+        "2026-10-25",
+        "2026-10-24",
+        "2026-10-23"
+      ],
+      "times": 32
+    },
+    {
+      "full_name": "CeuiLiSA/Pixiv-Shaft",
+      "url": "https://github.com/CeuiLiSA/Pixiv-Shaft",
+      "description": "Pixiv第三方Android客户端",
+      "summary": "解决什么：为Pixiv用户提供一个功能丰富、界面美观的第三方Android客户端\n适合谁：喜欢Pixiv的Android用户，希望有更流畅和个性化的浏览体验\n亮点：基于Material UI开发，提供高度定制化和流畅的用户体验",
+      "stars": 8631,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "google-play",
+        "material-ui",
+        "pixiv"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2019-04-01",
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "summary": "在纯汇编和裸机环境下运行 Qwen4-35B-A3B 大模型，无需操作系统和 CUDA 支持\n适合底层系统开发者、AI 硬件极客及 OSDev 爱好者\n纯 x86-64 汇编实现，单卡 RTX 3090 跑通 35B 模型，性能达 150 tok/s",
+      "stars": 7896,
+      "language": "Assembly",
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "gpu",
+        "llm",
+        "machine-learning",
+        "nasm",
+        "nvidia",
+        "osdev",
+        "qwen",
+        "rtx3090",
+        "sass",
+        "transformer",
+        "x86-64"
+      ],
+      "categories": [
+        "AI"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-11-25",
+      "first_date": "2026-11-27",
+      "last_date": "2026-12-14",
+      "dates": [
+        "2026-12-14",
+        "2026-12-05",
+        "2026-12-01",
+        "2026-11-27"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "xiaobaigroup/ClashBox",
+      "url": "https://github.com/xiaobaigroup/ClashBox",
+      "description": "HarmonyOS NEXT的代理软件",
+      "summary": "解决什么：为鸿蒙 NEXT 系统提供代理服务，支持 Clash 和 VLESS 等协议\n适合谁：鸿蒙 NEXT 用户，需要使用代理工具进行网络访问\n亮点：专为 HarmonyOS NEXT 打造的 Clash 代理软件",
+      "stars": 5045,
+      "language": "",
+      "topics": [
+        "arkts",
+        "arkui",
+        "clash",
+        "flclash",
+        "harmonyos",
+        "harmonyos-next",
+        "proxy",
+        "vless",
+        "vpn",
+        "vpn-client"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2025-02-22",
+      "first_date": "2026-10-23",
+      "last_date": "2026-12-14",
+      "dates": [
+        "2026-12-14",
+        "2026-11-29",
+        "2026-11-12",
+        "2026-10-23"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "mikutyan4/P-Accept",
+      "url": "https://github.com/mikutyan4/P-Accept",
+      "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+      "summary": "解决什么：为顶级AI会议（ICLR、NeurIPS、ICML）提供校准的论文接受概率和定位，并支持零样本迁移到架构会议\n适合谁：AI研究人员的论文投稿辅助工具，用于预测论文接受概率和优化论文定位\n亮点：基于盲同行评审锚定的排名，结合本地Web GUI和Codex/Claude/Gemini Agent Skill进行评估",
+      "stars": 1024,
+      "language": "Python",
+      "topics": [
+        "academic-writing",
+        "agent-skill",
+        "calibration",
+        "iclr",
+        "llm-evaluation",
+        "neurips",
+        "peer-review",
+        "research-tools"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-08",
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Renakoni/VoiceBag",
+      "url": "https://github.com/Renakoni/VoiceBag",
+      "description": "VoiceBag— 最好用的 Android 离线多模型 TTS 与音色克隆（误），支持 GPU/NPU 加速 | Offline multi-model TTS & voice cloning on Android with GPU/NPU acceleration.",
+      "summary": "解决什么：为安卓设备提供离线多模型文本转语音和音色克隆功能，支持GPU/NPU加速\n适合谁：安卓开发者或用户，需要本地化、高性能的语音合成解决方案\n亮点：集成多种模型和加速技术，实现高效的离线音色克隆和TTS",
+      "stars": 948,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-tts",
+        "edge-ai",
+        "gpt-sovits",
+        "multilingual",
+        "npu",
+        "offline-ai",
+        "on-device-ai",
+        "onnx-runtime",
+        "qnn",
+        "snapdragon",
+        "speech-synthesis",
+        "streaming-tts",
+        "text-to-speech",
+        "tts",
+        "voice-cloning",
+        "webgpu",
+        "zero-shot-tts"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-11-14",
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "O2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "summary": "解决什么：提供从编写和评估提示到使用规范、项目指令和代码审查指导编码代理的实用指南\n适合谁：适合需要进行提示工程和代理软件开发的专业人士和开发者\n亮点：全面覆盖提示工程和代理软件开发的实用方法",
+      "stars": 614,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agentic-coding",
+        "ai-agents",
+        "code-review",
+        "context-engineering",
+        "large-language-models",
+        "llm-evaluation",
+        "prompt-engineering",
+        "spec-driven-development",
+        "textbook"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-10",
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "zhenbai123/GPT-code-video-skills",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "summary": "解决AI视频生成提示词反推与逆向拆解功能，整合662个开源代码视频技能\n适合需要使用GPT、Claude等大模型生成视频的开发者与创作者\n全量整合662个开源技能与10大分类手册，支持零依赖本地运行",
+      "stars": 596,
+      "language": "Python",
+      "topics": [],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-12",
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Exploit-Garbage/Plumb",
+      "url": "https://github.com/Exploit-Garbage/Plumb",
+      "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "summary": "解决什么：自动化多智能体0day漏洞研究系统，用于闭源自托管软件，支持真实部署和实时RCE验证\n适合谁：网络安全研究员和渗透测试人员，用于探索和利用闭源软件中的未公开漏洞\n亮点：集成完整推理追踪，实现自主多智能体0day漏洞研究",
+      "stars": 529,
+      "language": "Python",
+      "topics": [
+        "0day",
+        "ai-security",
+        "appsec",
+        "autonomous-agents",
+        "codex",
+        "cybersecurity",
+        "exploit-development",
+        "llm-agents",
+        "multi-agent",
+        "offensive-security",
+        "rce",
+        "reverse-engineering",
+        "security-research",
+        "vulnerability-research",
+        "zero-day"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-12",
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "awaLiny2333/STUFFS_NEXT",
+      "url": "https://github.com/awaLiny2333/STUFFS_NEXT",
+      "description": "A HarmonyOS NEXT App to Help You Record Your Work and Plan Your Schedule",
+      "summary": "帮助用户记录工作内容并规划日程安排\n适合需要记录工作或规划日程的 HarmonyOS NEXT 用户\n专为 HarmonyOS NEXT 设计的日程与工作记录应用",
+      "stars": 51,
+      "language": "TypeScript",
+      "topics": [
+        "arkui",
+        "harmonyos",
+        "harmonyos-next",
+        "openharmony"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2024-06-28",
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "times": 1
+    },
     {
       "full_name": "Gathin23/cleanyourtv",
       "url": "https://github.com/Gathin23/cleanyourtv",
@@ -314,67 +906,6 @@
         "2026-11-19"
       ],
       "times": 7
-    },
-    {
-      "full_name": "Kludex/starlette",
-      "url": "https://github.com/Kludex/starlette",
-      "description": "The little ASGI framework that shines. 🌟",
-      "summary": "学什么：理解 ASGI 框架设计，学习异步编程中路由与中间件的应用\n适合谁：有一定 Python 基础和异步编程经验的开发者，想学习轻量级框架设计\n怎么读：先阅读核心的 router 和 middleware 模块，再逐步扩展到其他功能模块",
-      "stars": 12917,
-      "language": "Python",
-      "topics": [
-        "asgi",
-        "async",
-        "http",
-        "python",
-        "websockets"
-      ],
-      "categories": [
-        "Python"
-      ],
-      "platforms": [
-        "Python"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2018-06-25",
-      "first_date": "2026-10-23",
-      "last_date": "2026-12-13",
-      "dates": [
-        "2026-12-13",
-        "2026-12-12",
-        "2026-12-09",
-        "2026-12-08",
-        "2026-12-06",
-        "2026-12-05",
-        "2026-12-04",
-        "2026-12-02",
-        "2026-12-01",
-        "2026-11-30",
-        "2026-11-27",
-        "2026-11-25",
-        "2026-11-23",
-        "2026-11-22",
-        "2026-11-21",
-        "2026-11-18",
-        "2026-11-15",
-        "2026-11-14",
-        "2026-11-13",
-        "2026-11-12",
-        "2026-11-11",
-        "2026-11-08",
-        "2026-11-07",
-        "2026-11-06",
-        "2026-11-05",
-        "2026-11-03",
-        "2026-10-30",
-        "2026-10-26",
-        "2026-10-25",
-        "2026-10-24",
-        "2026-10-23"
-      ],
-      "times": 31
     },
     {
       "full_name": "Koimsurai/Arke",
@@ -1824,40 +2355,6 @@
       "times": 3
     },
     {
-      "full_name": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "summary": "为 Windows 系统提供现代化的进程管理和系统监控功能\n适合需要高效管理 Windows 进程和系统资源的用户\n使用 Rust 和 GPUI Kit 构建，近期涨星速度极快",
-      "stars": 12330,
-      "language": "Rust",
-      "topics": [
-        "gpui",
-        "process-manager",
-        "rust",
-        "system-monitor",
-        "task-manager",
-        "windows",
-        "windows-11"
-      ],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-10-12",
-      "first_date": "2026-12-06",
-      "last_date": "2026-12-10",
-      "dates": [
-        "2026-12-10",
-        "2026-12-06"
-      ],
-      "times": 2
-    },
-    {
       "full_name": "rikkahub/rikkahub",
       "url": "https://github.com/rikkahub/rikkahub",
       "description": "RikkaHub is an Android APP that supports for multiple LLM providers.",
@@ -2311,62 +2808,6 @@
         "2026-12-10"
       ],
       "times": 1
-    },
-    {
-      "full_name": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "summary": "解决什么：逆向工程任何软件，从应用行为到原生二进制\n适合谁：开发者、安全研究员、逆向工程师等需要深入分析软件的人\n亮点：功能强大的逆向工程工具集，支持多种平台和语言",
-      "stars": 494197,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "android",
-        "claude-code",
-        "cli",
-        "cpp",
-        "dsh-plugin",
-        "html",
-        "java",
-        "javascript",
-        "linux",
-        "mcp",
-        "nodejs",
-        "python",
-        "rea",
-        "react",
-        "rust",
-        "security",
-        "touhou",
-        "typescript"
-      ],
-      "categories": [
-        "Linux"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-04-14",
-      "first_date": "2026-10-27",
-      "last_date": "2026-12-09",
-      "dates": [
-        "2026-12-09",
-        "2026-12-05",
-        "2026-11-30",
-        "2026-11-26",
-        "2026-11-22",
-        "2026-11-17",
-        "2026-11-13",
-        "2026-11-09",
-        "2026-11-04",
-        "2026-10-31",
-        "2026-10-27"
-      ],
-      "times": 11
     },
     {
       "full_name": "keepassxreboot/keepassxc",
@@ -4297,48 +4738,6 @@
       "times": 1
     },
     {
-      "full_name": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-      "summary": "解决什么：在裸机UEFI环境下运行自进化的AI操作系统，支持Qwen4-35B-A3B模型\n适合谁：对底层开发、AI硬件加速和极限性能优化感兴趣的开发者或研究人员\n亮点：纯x86-64汇编实现，在单张RTX 3090上实现高效的AI推理",
-      "stars": 5895,
-      "language": "Assembly",
-      "topics": [
-        "assembly",
-        "avx2",
-        "bare-metal",
-        "gpu",
-        "llm",
-        "machine-learning",
-        "nasm",
-        "nvidia",
-        "osdev",
-        "qwen",
-        "rtx3090",
-        "sass",
-        "transformer",
-        "x86-64"
-      ],
-      "categories": [
-        "AI"
-      ],
-      "platforms": [
-        "AI"
-      ],
-      "pick": "ai",
-      "slot": "AI",
-      "kind": "search",
-      "created_at": "2026-11-25",
-      "first_date": "2026-11-27",
-      "last_date": "2026-12-05",
-      "dates": [
-        "2026-12-05",
-        "2026-12-01",
-        "2026-11-27"
-      ],
-      "times": 3
-    },
-    {
       "full_name": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "description": "🌈 React for interactive command-line apps",
@@ -5736,44 +6135,6 @@
         "2026-11-29",
         "2026-11-12",
         "2026-10-27"
-      ],
-      "times": 3
-    },
-    {
-      "full_name": "xiaobaigroup/ClashBox",
-      "url": "https://github.com/xiaobaigroup/ClashBox",
-      "description": "HarmonyOS NEXT的代理软件",
-      "summary": "解决鸿蒙系统 NEXT 的网络代理需求\n适合 HarmonyOS NEXT 系统用户使用\n基于 Clash/FlClash 协议，近期涨星最快",
-      "stars": 4917,
-      "language": "",
-      "topics": [
-        "arkts",
-        "arkui",
-        "clash",
-        "flclash",
-        "harmonyos",
-        "harmonyos-next",
-        "proxy",
-        "vless",
-        "vpn",
-        "vpn-client"
-      ],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2025-02-22",
-      "first_date": "2026-10-23",
-      "last_date": "2026-11-29",
-      "dates": [
-        "2026-11-29",
-        "2026-11-12",
-        "2026-10-23"
       ],
       "times": 3
     },
@@ -8104,41 +8465,6 @@
       "slot": "Windows",
       "kind": "search",
       "created_at": "2024-05-09",
-      "first_date": "2026-11-22",
-      "last_date": "2026-11-22",
-      "dates": [
-        "2026-11-22"
-      ],
-      "times": 1
-    },
-    {
-      "full_name": "wolfpld/tracy",
-      "url": "https://github.com/wolfpld/tracy",
-      "description": "Frame profiler",
-      "summary": "学什么：通过阅读客户端和服务端交互，学习C++高性能网络通信和实时数据处理的实现方式\n适合谁：有一定C++基础，对性能分析工具和系统架构感兴趣的读者\n怎么读：先阅读客户端模块，理解数据采集和上报逻辑，再深入服务端模块，学习数据存储和处理机制",
-      "stars": 17160,
-      "language": "C++",
-      "topics": [
-        "gamedev",
-        "gamedev-library",
-        "gamedevelopment",
-        "library",
-        "performance",
-        "performance-analysis",
-        "profiler",
-        "profiling",
-        "profiling-library"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2020-03-17",
       "first_date": "2026-11-22",
       "last_date": "2026-11-22",
       "dates": [
