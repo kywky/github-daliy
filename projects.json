@@ -1,8 +1,623 @@
 {
-  "generated_at": "2026-12-14T13:40:07.641663+00:00",
-  "total": 383,
-  "occurrences": 742,
+  "generated_at": "2026-12-15T19:21:52.409892+00:00",
+  "total": 391,
+  "occurrences": 757,
   "projects": [
+    {
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "summary": "解决什么：在普通消费级硬件上运行大型 AI 模型，提供跨平台一键安装方案\n适合谁：需要在不同操作系统上部署 AI 模型的开发者或研究人员\n亮点：支持所有主流硬件的一键 AI 推理引擎",
+      "stars": 64127,
+      "language": "C++",
+      "topics": [],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-09-24",
+      "first_date": "2026-10-25",
+      "last_date": "2026-12-15",
+      "dates": [
+        "2026-12-15",
+        "2026-12-11",
+        "2026-12-05",
+        "2026-11-23",
+        "2026-11-09",
+        "2026-11-02",
+        "2026-10-29",
+        "2026-10-25"
+      ],
+      "times": 8
+    },
+    {
+      "full_name": "nlohmann/json",
+      "url": "https://github.com/nlohmann/json",
+      "description": "JSON for Modern C++",
+      "summary": "学什么：理解现代 C++ 模板元编程和 API 设计，掌握 JSON 数据处理的核心技巧\n适合谁：有一定 C++ 基础，对模板编程感兴趣的开发者，或需要高效 JSON 处理方案的开发者\n怎么读：从 main 函数和 json.hpp 入手，逐步阅读 parse、serialize、operator[] 等核心函数实现",
+      "stars": 51124,
+      "language": "C++",
+      "topics": [
+        "bson",
+        "cbor",
+        "header-only",
+        "json",
+        "json-diff",
+        "json-merge-patch",
+        "json-parser",
+        "json-patch",
+        "json-pointer",
+        "json-serialization",
+        "messagepack",
+        "msgpack",
+        "rfc-6901",
+        "rfc-6902",
+        "rfc-7049",
+        "rfc-7159",
+        "rfc-8259",
+        "stl-containers",
+        "ubjson"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2013-07-04",
+      "first_date": "2026-10-22",
+      "last_date": "2026-12-15",
+      "dates": [
+        "2026-12-15",
+        "2026-11-24",
+        "2026-11-07",
+        "2026-10-22"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "ibraheemdev/modern-unix",
+      "url": "https://github.com/ibraheemdev/modern-unix",
+      "description": "A collection of modern/faster/saner alternatives to common unix commands.",
+      "summary": "解决什么：提供一系列比传统 Unix 命令更现代、更快、更简洁的工具\n适合谁：喜欢使用现代化命令行工具的 Unix 用户\n亮点：汇集了大量现代 Unix 命令行工具的替代方案",
+      "stars": 33045,
+      "language": "",
+      "topics": [
+        "cli",
+        "command-line",
+        "lists",
+        "shell",
+        "terminal",
+        "tools",
+        "unix"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2021-01-12",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "DuarteSantos8/openGym",
+      "url": "https://github.com/DuarteSantos8/openGym",
+      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+      "summary": "解决健身爱好者记录训练计划、追踪肌肉训练情况以及从其他应用导入数据的问题\n适合使用 iPhone/Apple Watch 或 Android 的健身爱好者，也适合需要自托管方案的用户\n支持自托管、Apple Watch 以及从主流健身 App 导入数据",
+      "stars": 26756,
+      "language": "JavaScript",
+      "topics": [
+        "apple-watch",
+        "bodyweight",
+        "docker",
+        "fitness",
+        "fitness-tracker",
+        "gym",
+        "health",
+        "ios",
+        "mcp",
+        "nodejs",
+        "passkeys",
+        "progressive-web-applications",
+        "pwa",
+        "react",
+        "self-hosted",
+        "self-hosting",
+        "vite",
+        "webauthn",
+        "weightlifting",
+        "workout-tracker"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-07-18",
+      "first_date": "2026-10-24",
+      "last_date": "2026-12-15",
+      "dates": [
+        "2026-12-15",
+        "2026-12-07",
+        "2026-12-02",
+        "2026-11-28",
+        "2026-11-24",
+        "2026-11-20",
+        "2026-11-14",
+        "2026-11-10",
+        "2026-11-01",
+        "2026-10-28",
+        "2026-10-24"
+      ],
+      "times": 11
+    },
+    {
+      "full_name": "ntdevlabs/tiny11builder",
+      "url": "https://github.com/ntdevlabs/tiny11builder",
+      "description": "WinUI app for building smaller, customized Windows 11 images.",
+      "summary": "解决什么：为 Windows 11 制作更小、更定制的镜像的图形界面工具\n适合谁：需要定制 Windows 11 启动盘或安装镜像的开发者或高级用户\n亮点：使用 WinUI 开发的轻量级工具，简化了镜像定制过程",
+      "stars": 23018,
+      "language": "C#",
+      "topics": [],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2023-02-24",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "electerm/electerm",
+      "url": "https://github.com/electerm/electerm",
+      "description": "Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Android, HarmonyOS, iOS)",
+      "summary": "提供跨平台免费开源的终端、SSH、SFTP、FTP、Telnet、RDP、VNC 等多种协议客户端\n适合需要在 Linux、Mac、Windows、Android、鸿蒙及 iOS 等多平台进行远程连接和管理的用户\n集成 AI 功能的跨平台终端工具，支持鸿蒙系统",
+      "stars": 15865,
+      "language": "JavaScript",
+      "topics": [
+        "ai",
+        "android",
+        "electerm",
+        "electron",
+        "ftp",
+        "harmonyos",
+        "linux-app",
+        "macos-app",
+        "mcp",
+        "open-source",
+        "rdp",
+        "serialport",
+        "sftp",
+        "spice",
+        "ssh",
+        "telnet",
+        "terminal",
+        "vnc",
+        "windows-app",
+        "zmodem"
+      ],
+      "categories": [
+        "鸿蒙",
+        "Windows"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2017-10-07",
+      "first_date": "2026-10-29",
+      "last_date": "2026-12-15",
+      "dates": [
+        "2026-12-15",
+        "2026-12-07",
+        "2026-11-24",
+        "2026-11-09",
+        "2026-11-05",
+        "2026-10-29"
+      ],
+      "times": 6
+    },
+    {
+      "full_name": "munificent/craftinginterpreters",
+      "url": "https://github.com/munificent/craftinginterpreters",
+      "description": "Repository for the book \"Crafting Interpreters\"",
+      "summary": "学什么：深入理解解释器设计原理，掌握词法分析、语法分析、语义分析等核心构建过程\n适合谁：对编程语言实现感兴趣，有一定编程基础，希望系统学习编译原理的读者\n怎么读：从词法分析器和语法分析器开始，逐步深入到解释执行和类型系统实现",
+      "stars": 11225,
+      "language": "HTML",
+      "topics": [
+        "book",
+        "bytecode",
+        "c",
+        "compiler",
+        "interpreter",
+        "java",
+        "language",
+        "lox",
+        "markdown",
+        "parser",
+        "scripting-language"
+      ],
+      "categories": [
+        "C"
+      ],
+      "platforms": [
+        "C"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2017-01-15",
+      "first_date": "2026-11-25",
+      "last_date": "2026-12-15",
+      "dates": [
+        "2026-12-15",
+        "2026-11-25"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "summary": "解决什么：自动向数据经纪人发送退订和个人数据删除请求\n适合谁：需要保护个人隐私的用户，特别是关注 GDPR、CCPA 等数据保护法规的用户\n亮点：免费开源的命令行工具，帮助用户对抗数据经纪人",
+      "stars": 8986,
+      "language": "Python",
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ],
+      "categories": [
+        "Linux",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-26",
+      "first_date": "2026-11-28",
+      "last_date": "2026-12-15",
+      "dates": [
+        "2026-12-15",
+        "2026-12-11",
+        "2026-12-02",
+        "2026-11-28"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "samolego/Canta",
+      "url": "https://github.com/samolego/Canta",
+      "description": "Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!",
+      "summary": "解决安卓应用卸载和去臃肿问题，无需 root 权限\n适合想要管理应用或去臃肿但不想获取 root 权限的安卓用户\n支持通过浏览器远程卸载应用",
+      "stars": 8519,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "app-manager",
+        "debloater",
+        "no-root",
+        "shizuku"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2023-08-29",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "summary": "解决什么：提供极速低延迟的远程桌面连接，支持本地部署和 Tailscale 网络\n适合谁：需要高效远程工作或游戏，追求流畅体验的用户\n亮点：极轻量级原生主机程序，实现超低延迟远程桌面",
+      "stars": 6815,
+      "language": "C",
+      "topics": [
+        "hevc",
+        "hyprland",
+        "linux",
+        "low-latency",
+        "macos",
+        "omarchy",
+        "remote-desktop",
+        "screen-sharing",
+        "self-hosted",
+        "tailscale",
+        "virtual-display",
+        "webrtc",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-12-02",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "summary": "解决什么：开源 AI 原生屏幕录制工具，录制屏幕与语音后自动生成转录文本、关键片段及截图，供 AI 代理（如 Claude Code）直接读取\n适合谁：使用 Claude Code、Codex 或 Cursor 等开发工具的开发者，以及需要 AI 辅助理解屏幕操作与内容的用户\n亮点：Rust 开发注重隐私，支持本地处理，并能无缝对接主流 AI 代理获取屏幕内容",
+      "stars": 3960,
+      "language": "Rust",
+      "topics": [
+        "agent-readable",
+        "ai-agents",
+        "ai-screen-recorder",
+        "arec",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "cursor",
+        "local-first",
+        "macos",
+        "mcp-server",
+        "privacy",
+        "rust",
+        "screen-recorder",
+        "screen-recording",
+        "tauri",
+        "transcription",
+        "typescript",
+        "video-to-markdown",
+        "windows"
+      ],
+      "categories": [
+        "Windows",
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-11-22",
+      "first_date": "2026-11-29",
+      "last_date": "2026-12-15",
+      "dates": [
+        "2026-12-15",
+        "2026-12-11",
+        "2026-11-29"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "summary": "利用纯 Three.js 和 Canvas 代码，以零成本复刻 Vox、Kurzgesagt 等 YouTube 病毒式 3D 动画风格\n适合使用 Claude Code、Cursor 或 Codex 等工具，需要制作高质量 3D 动画视频的开发者或创作者\n作为 Claude/Cursor 的技能插件，无需昂贵的 AI 视频生成成本即可生成复杂的 3D 动画",
+      "stars": 1638,
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex",
+        "codex-skill",
+        "cursor",
+        "data-visualization",
+        "explainer-video",
+        "faceless-youtube",
+        "google-antigravity",
+        "manim",
+        "mcp-server",
+        "motion-graphics",
+        "product-launch",
+        "remotion",
+        "threejs",
+        "video-generation",
+        "webgl",
+        "youtube-automation"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-06",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "PopostAI/popost",
+      "url": "https://github.com/PopostAI/popost",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "summary": "解决什么：利用AI代理将病毒视频和图片帖子重制为可编辑项目\n适合谁：适合需要自动化视频生成和内容重制的社交媒体创作者\n亮点：支持20多种AI代理（如Claude Code和Codex），提供200+模板，支持本地免费运行",
+      "stars": 1074,
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "carousel-generator",
+        "claude-code",
+        "codex",
+        "content-creation",
+        "content-repurposing",
+        "image-editing",
+        "image-generation",
+        "instagram",
+        "post-to-code",
+        "social-media",
+        "tiktok",
+        "video-automation",
+        "video-clone",
+        "video-editing",
+        "video-generation",
+        "xiaohongshu",
+        "youtube"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-19",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "summary": "解决什么：构建长生存期、自我改进的自主AI代理和代理团队的开源框架\n适合谁：AI开发者或研究人员，用于创建复杂的、协作的智能代理系统\n亮点：下一代开源框架，支持长期运行和自我改进的AI代理团队",
+      "stars": 814,
+      "language": "TypeScript",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-10",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "VOD-Studio/ArkClash",
+      "url": "https://github.com/VOD-Studio/ArkClash",
+      "description": "原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/ArkUI 界面，交互参考 FlClash",
+      "summary": "为 HarmonyOS NEXT 系统提供基于 mihomo 内核的代理服务\n鸿蒙 NEXT 系统用户及开发者，用于网络代理加速\n原生 HarmonyOS NEXT 开发，交互参考 FlClash，近期涨星最快",
+      "stars": 133,
+      "language": "ArkTS",
+      "topics": [
+        "arkts",
+        "arkui",
+        "clash",
+        "harmonyos",
+        "harmonyos-next",
+        "mihomo",
+        "openharmony",
+        "proxy",
+        "vpn"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-11-06",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "times": 1
+    },
     {
       "full_name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
@@ -1681,37 +2296,6 @@
       "times": 1
     },
     {
-      "full_name": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "summary": "解决什么：在普通消费级硬件上运行大型 AI 模型，提供跨平台一键安装方案\n适合谁：需要在不同操作系统上部署 AI 模型的开发者或研究人员\n亮点：支持所有主流硬件的 AI 推理引擎，实现快速便捷部署",
-      "stars": 60375,
-      "language": "C++",
-      "topics": [],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-09-24",
-      "first_date": "2026-10-25",
-      "last_date": "2026-12-11",
-      "dates": [
-        "2026-12-11",
-        "2026-12-05",
-        "2026-11-23",
-        "2026-11-09",
-        "2026-11-02",
-        "2026-10-29",
-        "2026-10-25"
-      ],
-      "times": 7
-    },
-    {
       "full_name": "iOfficeAI/OfficeCLI",
       "url": "https://github.com/iOfficeAI/OfficeCLI",
       "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
@@ -1851,50 +2435,6 @@
       "times": 4
     },
     {
-      "full_name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "summary": "解决什么：自动向数据经纪人发送退订和个人数据删除请求\n适合谁：需要保护个人隐私的用户，特别是关注 GDPR、CCPA 等隐私法规的用户\n亮点：免费开源的命令行工具，帮助用户对抗数据经纪人",
-      "stars": 5410,
-      "language": "Python",
-      "topics": [
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr",
-        "lgpd",
-        "mcp",
-        "mcp-server",
-        "opt-out",
-        "personal-data",
-        "pipeda",
-        "privacy",
-        "privacy-tools",
-        "python"
-      ],
-      "categories": [
-        "Linux",
-        "AI神器"
-      ],
-      "platforms": [
-        "Linux",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-26",
-      "first_date": "2026-11-28",
-      "last_date": "2026-12-11",
-      "dates": [
-        "2026-12-11",
-        "2026-12-02",
-        "2026-11-28"
-      ],
-      "times": 3
-    },
-    {
       "full_name": "ericniebler/range-v3",
       "url": "https://github.com/ericniebler/range-v3",
       "description": "Range library for C++14/17/20, basis for C++20's std::ranges",
@@ -1965,55 +2505,6 @@
         "2026-12-11"
       ],
       "times": 1
-    },
-    {
-      "full_name": "clipy-recorder/clipy",
-      "url": "https://github.com/clipy-recorder/clipy",
-      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-      "summary": "解决什么：一款开源的 AI 原生屏幕录制工具，可以录制屏幕并实时生成文字转录，供 AI 代理如 Claude Code、Codex 和 Cursor 使用\n适合谁：需要将屏幕录制内容与 AI 代理结合使用的开发者或研究人员\n亮点：专为 AI 代理设计的屏幕录制工具，支持实时转录和关键信息提取",
-      "stars": 2512,
-      "language": "Rust",
-      "topics": [
-        "agent-readable",
-        "ai-agents",
-        "ai-screen-recorder",
-        "arec",
-        "claude-code",
-        "claude-code-plugin",
-        "codex",
-        "cursor",
-        "local-first",
-        "macos",
-        "mcp-server",
-        "privacy",
-        "rust",
-        "screen-recorder",
-        "screen-recording",
-        "tauri",
-        "transcription",
-        "typescript",
-        "video-to-markdown",
-        "windows"
-      ],
-      "categories": [
-        "Windows",
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI"
-      ],
-      "pick": "ai",
-      "slot": "AI",
-      "kind": "search",
-      "created_at": "2026-11-22",
-      "first_date": "2026-11-29",
-      "last_date": "2026-12-11",
-      "dates": [
-        "2026-12-11",
-        "2026-11-29"
-      ],
-      "times": 2
     },
     {
       "full_name": "ybblab/Jiumi",
@@ -3511,112 +4002,6 @@
         "2026-12-07"
       ],
       "times": 1
-    },
-    {
-      "full_name": "DuarteSantos8/openGym",
-      "url": "https://github.com/DuarteSantos8/openGym",
-      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
-      "summary": "解决什么：提供开源的健身房与自重训练追踪方案，支持计划制定、锻炼记录及肌肉分析\n适合谁：适合健身爱好者记录训练计划、追踪锻炼进度，以及需要自托管或跨平台使用的用户\n亮点：近期涨星最快，支持自托管、Apple Watch 集成及多 App 数据导入",
-      "stars": 25804,
-      "language": "JavaScript",
-      "topics": [
-        "apple-watch",
-        "bodyweight",
-        "docker",
-        "fitness",
-        "fitness-tracker",
-        "gym",
-        "health",
-        "ios",
-        "mcp",
-        "nodejs",
-        "passkeys",
-        "progressive-web-applications",
-        "pwa",
-        "react",
-        "self-hosted",
-        "self-hosting",
-        "vite",
-        "webauthn",
-        "weightlifting",
-        "workout-tracker"
-      ],
-      "categories": [
-        "安卓"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-07-18",
-      "first_date": "2026-10-24",
-      "last_date": "2026-12-07",
-      "dates": [
-        "2026-12-07",
-        "2026-12-02",
-        "2026-11-28",
-        "2026-11-24",
-        "2026-11-20",
-        "2026-11-14",
-        "2026-11-10",
-        "2026-11-01",
-        "2026-10-28",
-        "2026-10-24"
-      ],
-      "times": 10
-    },
-    {
-      "full_name": "electerm/electerm",
-      "url": "https://github.com/electerm/electerm",
-      "description": "Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Android, HarmonyOS, iOS)",
-      "summary": "提供跨平台的多协议终端客户端，支持 SSH、SFTP、FTP、RDP、VNC 等多种远程连接\n适合需要在 Windows、Mac、Linux、Android 和鸿蒙系统上统一管理远程服务器和终端的开发者\n近期涨星最快的开源跨平台终端工具，支持 AI 和 MCP 协议集成",
-      "stars": 15797,
-      "language": "JavaScript",
-      "topics": [
-        "ai",
-        "android",
-        "electerm",
-        "electron",
-        "ftp",
-        "harmonyos",
-        "linux-app",
-        "macos-app",
-        "mcp",
-        "open-source",
-        "rdp",
-        "serialport",
-        "sftp",
-        "spice",
-        "ssh",
-        "telnet",
-        "terminal",
-        "vnc",
-        "windows-app",
-        "zmodem"
-      ],
-      "categories": [
-        "鸿蒙",
-        "Windows"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2017-10-07",
-      "first_date": "2026-10-29",
-      "last_date": "2026-12-07",
-      "dates": [
-        "2026-12-07",
-        "2026-11-24",
-        "2026-11-09",
-        "2026-11-05",
-        "2026-10-29"
-      ],
-      "times": 5
     },
     {
       "full_name": "AppIntro/AppIntro",
@@ -7455,43 +7840,6 @@
       "times": 1
     },
     {
-      "full_name": "munificent/craftinginterpreters",
-      "url": "https://github.com/munificent/craftinginterpreters",
-      "description": "Repository for the book \"Crafting Interpreters\"",
-      "summary": "学习如何从零构建一个完整的解释器，掌握词法分析、语法分析及代码生成等编译原理核心实现\n适合对编译器底层原理感兴趣，希望通过 C 语言实战项目提升系统架构能力的进阶开发者\n按照书籍章节顺序，从 Scanner 模块入手，逐步理解 Token 流到 AST 的转换过程",
-      "stars": 11183,
-      "language": "HTML",
-      "topics": [
-        "book",
-        "bytecode",
-        "c",
-        "compiler",
-        "interpreter",
-        "java",
-        "language",
-        "lox",
-        "markdown",
-        "parser",
-        "scripting-language"
-      ],
-      "categories": [
-        "C"
-      ],
-      "platforms": [
-        "C"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2017-01-15",
-      "first_date": "2026-11-25",
-      "last_date": "2026-11-25",
-      "dates": [
-        "2026-11-25"
-      ],
-      "times": 1
-    },
-    {
       "full_name": "openfilm/openfilm",
       "url": "https://github.com/openfilm/openfilm",
       "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
@@ -7821,53 +8169,6 @@
         "2026-10-25"
       ],
       "times": 4
-    },
-    {
-      "full_name": "nlohmann/json",
-      "url": "https://github.com/nlohmann/json",
-      "description": "JSON for Modern C++",
-      "summary": "学什么：理解现代 C++ 模板元编程和 API 设计，掌握 JSON 数据处理的核心技巧\n适合谁：有一定 C++ 基础，对模板编程感兴趣的开发者，或需要高效 JSON 处理方案的开发者\n怎么读：从 main.cpp 入手理解库的整体结构和用法，再逐步深入到 json.hpp 核心实现",
-      "stars": 50967,
-      "language": "C++",
-      "topics": [
-        "bson",
-        "cbor",
-        "header-only",
-        "json",
-        "json-diff",
-        "json-merge-patch",
-        "json-parser",
-        "json-patch",
-        "json-pointer",
-        "json-serialization",
-        "messagepack",
-        "msgpack",
-        "rfc-6901",
-        "rfc-6902",
-        "rfc-7049",
-        "rfc-7159",
-        "rfc-8259",
-        "stl-containers",
-        "ubjson"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2013-07-04",
-      "first_date": "2026-10-22",
-      "last_date": "2026-11-24",
-      "dates": [
-        "2026-11-24",
-        "2026-11-07",
-        "2026-10-22"
-      ],
-      "times": 3
     },
     {
       "full_name": "google/zx",
