@@ -1,8 +1,622 @@
 {
-  "generated_at": "2026-12-16T11:45:43.453163+00:00",
-  "total": 400,
-  "occurrences": 772,
+  "generated_at": "2026-12-17T05:40:57.783120+00:00",
+  "total": 406,
+  "occurrences": 787,
   "projects": [
+    {
+      "full_name": "Gathin23/cleanyourtv",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "summary": "解决什么：通过 Wi-Fi 清理 Android 或 Google TV 设备上的预装软件，并恢复到类似 Apple TV 的原生体验\n适合谁：适合希望清理 Fire TV、Xiaomi 或 Sony 等智能电视上的臃肿软件和广告，以获得更纯净体验的用户\n亮点：利用 ADB 通过 Wi-Fi 远程卸载应用，无需物理连接",
+      "stars": 65160,
+      "language": "Python",
+      "topics": [
+        "adb",
+        "adblock",
+        "android-tv",
+        "android-tv-launcher",
+        "apple-tv",
+        "bloatware-removal",
+        "claude-code",
+        "debloat",
+        "fire-tv",
+        "google-tv",
+        "launcher",
+        "privacy",
+        "smart-tv",
+        "sony-bravia",
+        "tcl",
+        "vibe-coding",
+        "xiaomi"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-10-17",
+      "first_date": "2026-10-22",
+      "last_date": "2026-12-17",
+      "dates": [
+        "2026-12-17",
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-05",
+        "2026-11-29",
+        "2026-11-25",
+        "2026-11-21",
+        "2026-11-17",
+        "2026-11-13",
+        "2026-11-09",
+        "2026-11-04",
+        "2026-10-31",
+        "2026-10-27",
+        "2026-10-22"
+      ],
+      "times": 14
+    },
+    {
+      "full_name": "FujiwaraChoki/MoneyPrinterV2",
+      "url": "https://github.com/FujiwaraChoki/MoneyPrinterV2",
+      "description": "Automate the process of making money online.",
+      "summary": "解决什么：自动化在线赚钱流程\n适合谁：希望自动化网络赚钱流程的用户\n亮点：人气极高的自动化赚钱工具",
+      "stars": 32725,
+      "language": "Python",
+      "topics": [
+        "automation",
+        "cli",
+        "json",
+        "money",
+        "outreach",
+        "python",
+        "twitter",
+        "youtube"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2024-02-12",
+      "first_date": "2026-12-17",
+      "last_date": "2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "summary": "解决什么：将随意编码的、看起来像 AI 生成的人机界面转换为专业设计的界面\n适合谁：前端开发者或设计师，用于快速提升非设计背景开发者的 UI 设计能力\n亮点：一个 Claude 技能，能将非专业的代码一键转换为精美的 UI 设计",
+      "stars": 30989,
+      "language": "JavaScript",
+      "topics": [],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-10-29",
+      "first_date": "2026-11-10",
+      "last_date": "2026-12-17",
+      "dates": [
+        "2026-12-17",
+        "2026-12-12",
+        "2026-12-08",
+        "2026-12-04",
+        "2026-11-30",
+        "2026-11-26",
+        "2026-11-22",
+        "2026-11-18",
+        "2026-11-14",
+        "2026-11-10"
+      ],
+      "times": 10
+    },
+    {
+      "full_name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "summary": "解决什么：为 AI 代理提供轻量级纯 Rust 3D 建模引擎，替代头less Blender 实现高效建模\n适合谁：AI 开发者和研究人员，用于构建 3D 模型和场景\n亮点：纯 Rust 实现、轻量级、支持 B-rep 建模和 MCP 服务器",
+      "stars": 30273,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-02",
+      "first_date": "2026-12-09",
+      "last_date": "2026-12-17",
+      "dates": [
+        "2026-12-17",
+        "2026-12-13",
+        "2026-12-09"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "moonlight-stream/moonlight-qt",
+      "url": "https://github.com/moonlight-stream/moonlight-qt",
+      "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
+      "summary": "解决什么：解决游戏串流需求，支持将 PC 游戏低延迟传输至 Windows、Mac、Linux 等多平台设备\n适合谁：适合拥有 NVIDIA 显卡、希望将游戏串流至电视或非 Steam 设备的玩家\n亮点：NVIDIA GameStream 官方开源客户端，支持多平台且以低延迟著称",
+      "stars": 20272,
+      "language": "C++",
+      "topics": [
+        "gamestream",
+        "linux-app",
+        "macos-app",
+        "moonlight",
+        "nvidia",
+        "qt",
+        "sdl2",
+        "steam-link",
+        "windows-app"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2018-04-28",
+      "first_date": "2026-12-17",
+      "last_date": "2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "skywind3000/kcp",
+      "url": "https://github.com/skywind3000/kcp",
+      "description": ":zap: KCP - A Fast and Reliable ARQ Protocol",
+      "summary": "理解 ARQ 协议原理，掌握 UDP 上的可靠传输实现及 C 语言网络编程技巧。\n适合想深入理解网络协议栈、提升 C 语言底层网络编程能力的开发者。\n先阅读 ikcp.h 理解核心数据结构，再深入 ikcp.c 的发送与接收逻辑。",
+      "stars": 16991,
+      "language": "C",
+      "topics": [
+        "accelerator",
+        "ack",
+        "arq",
+        "c",
+        "kcp",
+        "kcptun",
+        "low-latency",
+        "protocol",
+        "quic",
+        "rtc",
+        "rtt",
+        "socket",
+        "srt",
+        "tunnel",
+        "udp"
+      ],
+      "categories": [
+        "C"
+      ],
+      "platforms": [
+        "C"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2014-12-26",
+      "first_date": "2026-10-23",
+      "last_date": "2026-12-17",
+      "dates": [
+        "2026-12-17",
+        "2026-11-27",
+        "2026-11-09",
+        "2026-10-23"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "Koimsurai/Arke",
+      "url": "https://github.com/Koimsurai/Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "summary": "为 Windows 提供极速且美观的文件资源管理器，解决等待时间长的问题\nWindows 11 用户及追求高效文件管理体验的用户\n基于 Rust 和 GPUI 构建，近期涨星速度最快",
+      "stars": 16415,
+      "language": "Rust",
+      "topics": [
+        "file-explorer",
+        "file-manager",
+        "gpui",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-11-08",
+      "first_date": "2026-12-09",
+      "last_date": "2026-12-17",
+      "dates": [
+        "2026-12-17",
+        "2026-12-13",
+        "2026-12-09"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "Kludex/starlette",
+      "url": "https://github.com/Kludex/starlette",
+      "description": "The little ASGI framework that shines. 🌟",
+      "summary": "学什么：深入理解 ASGI 协议与异步编程模型，掌握中间件与依赖注入的设计精髓\n适合谁：适合希望掌握 Python 异步 Web 开发核心原理，或想学习 ASGI 框架架构的中高级开发者\n怎么读：建议从核心应用类和请求响应对象入手，再深入中间件与路由机制",
+      "stars": 12847,
+      "language": "Python",
+      "topics": [
+        "asgi",
+        "async",
+        "http",
+        "python",
+        "websockets"
+      ],
+      "categories": [
+        "Python"
+      ],
+      "platforms": [
+        "Python"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2018-06-25",
+      "first_date": "2026-10-23",
+      "last_date": "2026-12-17",
+      "dates": [
+        "2026-12-17",
+        "2026-12-14",
+        "2026-12-13",
+        "2026-12-12",
+        "2026-12-09",
+        "2026-12-08",
+        "2026-12-06",
+        "2026-12-05",
+        "2026-12-04",
+        "2026-12-02",
+        "2026-12-01",
+        "2026-11-30",
+        "2026-11-27",
+        "2026-11-25",
+        "2026-11-23",
+        "2026-11-22",
+        "2026-11-21",
+        "2026-11-18",
+        "2026-11-15",
+        "2026-11-14",
+        "2026-11-13",
+        "2026-11-12",
+        "2026-11-11",
+        "2026-11-08",
+        "2026-11-07",
+        "2026-11-06",
+        "2026-11-05",
+        "2026-11-03",
+        "2026-10-30",
+        "2026-10-26",
+        "2026-10-25",
+        "2026-10-24",
+        "2026-10-23"
+      ],
+      "times": 33
+    },
+    {
+      "full_name": "moonlight-stream/moonlight-android",
+      "url": "https://github.com/moonlight-stream/moonlight-android",
+      "description": "GameStream client for Android",
+      "summary": "解决什么：为安卓设备提供 NVIDIA GameStream 的客户端功能，允许用户在移动端流式传输游戏到电视\n适合谁：喜欢在电视上玩 PC 游戏，并拥有 NVIDIA 显卡和 GameStream 功能的用户\n亮点：安卓平台最流行的 NVIDIA GameStream 客户端",
+      "stars": 7831,
+      "language": "Java",
+      "topics": [
+        "android-app",
+        "android-tv-apps",
+        "gamestream",
+        "moonlight",
+        "nvidia"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2013-09-21",
+      "first_date": "2026-12-17",
+      "last_date": "2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "erkamyaman/unslop-anything",
+      "url": "https://github.com/erkamyaman/unslop-anything",
+      "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+      "summary": "解决什么：帮助开发者识别并修复移动应用、网页应用和网站中看起来像AI生成的UI和UX问题\n适合谁：移动和网页应用开发者，需要提升应用界面自然度和用户体验\n亮点：AI技能工具，专门针对移动和网页应用AI生成UI和UX问题进行修复",
+      "stars": 4254,
+      "language": "JavaScript",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "agent-skills-tools",
+        "agents",
+        "agentskills",
+        "ai-slop",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "expo",
+        "flutter",
+        "frontend",
+        "jetpack-compose",
+        "mobile",
+        "rea",
+        "react-native",
+        "swiftui",
+        "ui",
+        "ux",
+        "vibe-coding"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-09",
+      "first_date": "2026-12-01",
+      "last_date": "2026-12-17",
+      "dates": [
+        "2026-12-17",
+        "2026-12-12",
+        "2026-12-06",
+        "2026-12-01"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "nihui/opencv-mobile",
+      "url": "https://github.com/nihui/opencv-mobile",
+      "description": "The minimal opencv for Android, iOS, ARM Linux, Windows, Linux, MacOS, HarmonyOS, WebAssembly, watchOS, tvOS, visionOS",
+      "summary": "解决什么：为 Android、iOS、Linux、Windows、macOS、HarmonyOS 等平台提供轻量级 OpenCV 库\n适合谁：需要在移动端、桌面端或嵌入式系统上快速实现计算机视觉功能的开发者\n亮点：跨平台、轻量级的 OpenCV 库，支持多种操作系统和硬件架构",
+      "stars": 3391,
+      "language": "C++",
+      "topics": [
+        "android",
+        "arm-linux",
+        "harmonyos",
+        "ios",
+        "linux",
+        "macos",
+        "opencv",
+        "tvos",
+        "visionos",
+        "watchos",
+        "webassembly",
+        "windows"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2021-01-08",
+      "first_date": "2026-10-25",
+      "last_date": "2026-12-17",
+      "dates": [
+        "2026-12-17",
+        "2026-10-25"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "Pilipala9919/MarcoMovie",
+      "url": "https://github.com/Pilipala9919/MarcoMovie",
+      "description": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+      "summary": "提供跨平台视频播放工具，解决多设备适配与播放需求\n适合需要在鸿蒙、iOS、Windows 等多设备上播放视频的用户\n支持鸿蒙 NEXT 等多平台，近期涨星最快",
+      "stars": 2166,
+      "language": "Java",
+      "topics": [],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-10-26",
+      "first_date": "2026-11-19",
+      "last_date": "2026-12-17",
+      "dates": [
+        "2026-12-17",
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-05",
+        "2026-12-01",
+        "2026-11-27",
+        "2026-11-23",
+        "2026-11-19"
+      ],
+      "times": 8
+    },
+    {
+      "full_name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "summary": "解决什么：作为 OpenAI Skydive 的开源替代品，提供跨平台（Linux、Windows、macOS）的桌面级 AI 交互代理，支持多种 AI 模型\n适合谁：需要快速部署和高效交互的桌面 AI 应用开发者，以及希望在本地环境中集成 AI 功能的用户\n亮点：轻量级（16MB）、高性能（<6ms 捕获）且支持多种 AI 模型接入",
+      "stars": 1401,
+      "language": "Rust",
+      "topics": [
+        "codex",
+        "computer-use",
+        "computer-use-agent",
+        "deepseek",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "gui-agent",
+        "linux",
+        "macos",
+        "mcp",
+        "ollama",
+        "openai-skydive",
+        "rust",
+        "skydive",
+        "skydive-alternative",
+        "voice-control",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-12-15",
+      "first_date": "2026-12-17",
+      "last_date": "2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Gradiated/grad",
+      "url": "https://github.com/Gradiated/grad",
+      "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+      "summary": "解决什么：为开发者提供开源的模型后训练工具栈，用于训练、评估和部署特定任务的模型\n适合谁：需要对现有模型进行微调或定制化开发的 AI 研究人员和工程师\n亮点：集成多种技术栈支持高效模型后训练和部署流程",
+      "stars": 1346,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "fine-tuning",
+        "llm",
+        "lora",
+        "machine-learning",
+        "mlops",
+        "post-training",
+        "training"
+      ],
+      "categories": [
+        "AI"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-11-26",
+      "first_date": "2026-12-17",
+      "last_date": "2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "codeWithNitish01/OpenUltron",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
+      "summary": "基于斯坦福 OpenJarvis 的免费 PC 语音 AI 助手，支持本地语音识别与云端/本地混合推理\n需要个性化、隐私保护且无需付费的 Jarvis 式语音助手用户\n拥有离线唤醒词、神经球 HUD 可视化界面及本地/云端混合的大脑架构",
+      "stars": 962,
+      "language": "Python",
+      "topics": [
+        "ai-assistant",
+        "jarvis",
+        "llm",
+        "local-first",
+        "nemotron",
+        "ollama",
+        "openjarvis",
+        "openrouter",
+        "privacy",
+        "python",
+        "react",
+        "speech-recognition",
+        "ultron",
+        "voice-assistant",
+        "wake-word",
+        "whisper",
+        "windows"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-28",
+      "first_date": "2026-12-17",
+      "last_date": "2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "times": 1
+    },
     {
       "full_name": "ccch1mneyyy/dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
@@ -1439,68 +2053,6 @@
       "times": 2
     },
     {
-      "full_name": "Kludex/starlette",
-      "url": "https://github.com/Kludex/starlette",
-      "description": "The little ASGI framework that shines. 🌟",
-      "summary": "学什么：理解 ASGI 框架设计，学习异步编程中路由与中间件实现\n适合谁：有一定 Python 基础和异步编程经验的开发者，想学习轻量级框架设计\n怎么读：先阅读核心的星号路由和中间件处理模块，再扩展到请求处理流程",
-      "stars": 12927,
-      "language": "Python",
-      "topics": [
-        "asgi",
-        "async",
-        "http",
-        "python",
-        "websockets"
-      ],
-      "categories": [
-        "Python"
-      ],
-      "platforms": [
-        "Python"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2018-06-25",
-      "first_date": "2026-10-23",
-      "last_date": "2026-12-14",
-      "dates": [
-        "2026-12-14",
-        "2026-12-13",
-        "2026-12-12",
-        "2026-12-09",
-        "2026-12-08",
-        "2026-12-06",
-        "2026-12-05",
-        "2026-12-04",
-        "2026-12-02",
-        "2026-12-01",
-        "2026-11-30",
-        "2026-11-27",
-        "2026-11-25",
-        "2026-11-23",
-        "2026-11-22",
-        "2026-11-21",
-        "2026-11-18",
-        "2026-11-15",
-        "2026-11-14",
-        "2026-11-13",
-        "2026-11-12",
-        "2026-11-11",
-        "2026-11-08",
-        "2026-11-07",
-        "2026-11-06",
-        "2026-11-05",
-        "2026-11-03",
-        "2026-10-30",
-        "2026-10-26",
-        "2026-10-25",
-        "2026-10-24",
-        "2026-10-23"
-      ],
-      "times": 32
-    },
-    {
       "full_name": "CeuiLiSA/Pixiv-Shaft",
       "url": "https://github.com/CeuiLiSA/Pixiv-Shaft",
       "description": "Pixiv第三方Android客户端",
@@ -1826,61 +2378,6 @@
       "times": 1
     },
     {
-      "full_name": "Gathin23/cleanyourtv",
-      "url": "https://github.com/Gathin23/cleanyourtv",
-      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-      "summary": "解决什么：通过无线方式精简安卓或谷歌电视上的冗余软件，打造类似苹果电视风格的首页\n适合谁：安卓电视或谷歌电视用户，希望移除预装应用、提升系统流畅度和个性化桌面\n亮点：无需连接线即可移除冗余软件，快速打造简洁高效的电视界面",
-      "stars": 64561,
-      "language": "Python",
-      "topics": [
-        "adb",
-        "adblock",
-        "android-tv",
-        "android-tv-launcher",
-        "apple-tv",
-        "bloatware-removal",
-        "claude-code",
-        "debloat",
-        "fire-tv",
-        "google-tv",
-        "launcher",
-        "privacy",
-        "smart-tv",
-        "sony-bravia",
-        "tcl",
-        "vibe-coding",
-        "xiaomi"
-      ],
-      "categories": [
-        "安卓"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-10-17",
-      "first_date": "2026-10-22",
-      "last_date": "2026-12-13",
-      "dates": [
-        "2026-12-13",
-        "2026-12-09",
-        "2026-12-05",
-        "2026-11-29",
-        "2026-11-25",
-        "2026-11-21",
-        "2026-11-17",
-        "2026-11-13",
-        "2026-11-09",
-        "2026-11-04",
-        "2026-10-31",
-        "2026-10-27",
-        "2026-10-22"
-      ],
-      "times": 13
-    },
-    {
       "full_name": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
@@ -2047,43 +2544,6 @@
       "times": 1
     },
     {
-      "full_name": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "summary": "解决什么：为 AI 代理提供轻量级纯 Rust 3D 建模引擎，替代头 Blender 实现高效 B-rep 建模和场景交互\n适合谁：AI 开发者和研究人员，用于快速构建 3D 场景和模型，支持 CLI 和 MCP 服务器集成\n亮点：1.2MB 轻量级纯 Rust 实现，支持多种 3D 格式和 AI 交互功能",
-      "stars": 22042,
-      "language": "Rust",
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
-        "mcp",
-        "rust",
-        "step"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-02",
-      "first_date": "2026-12-09",
-      "last_date": "2026-12-13",
-      "dates": [
-        "2026-12-13",
-        "2026-12-09"
-      ],
-      "times": 2
-    },
-    {
       "full_name": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
@@ -2136,39 +2596,6 @@
         "2026-11-19"
       ],
       "times": 7
-    },
-    {
-      "full_name": "Koimsurai/Arke",
-      "url": "https://github.com/Koimsurai/Arke",
-      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-      "summary": "解决什么：为 Windows 用户提供一个快速、美观且响应迅速的文件管理器\n适合谁：Windows 用户寻找替代传统文件资源管理器的现代化解决方案\n亮点：使用 Rust 和 GPUI 打造的高性能文件浏览器",
-      "stars": 12009,
-      "language": "Rust",
-      "topics": [
-        "file-explorer",
-        "file-manager",
-        "gpui",
-        "rust",
-        "windows",
-        "windows-11"
-      ],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-11-08",
-      "first_date": "2026-12-09",
-      "last_date": "2026-12-13",
-      "dates": [
-        "2026-12-13",
-        "2026-12-09"
-      ],
-      "times": 2
     },
     {
       "full_name": "houzi3/StatusBarUtil",
@@ -2328,37 +2755,6 @@
       "times": 3
     },
     {
-      "full_name": "Pilipala9919/MarcoMovie",
-      "url": "https://github.com/Pilipala9919/MarcoMovie",
-      "description": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-      "summary": "提供跨平台视频播放工具，支持多端设备自适应播放\n适合需要在 Android、HarmonyOS、iOS 等多端设备上观看视频的用户\n支持多端自适应播放，近期涨星最快",
-      "stars": 2061,
-      "language": "Java",
-      "topics": [],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-10-26",
-      "first_date": "2026-11-19",
-      "last_date": "2026-12-13",
-      "dates": [
-        "2026-12-13",
-        "2026-12-09",
-        "2026-12-05",
-        "2026-12-01",
-        "2026-11-27",
-        "2026-11-23",
-        "2026-11-19"
-      ],
-      "times": 7
-    },
-    {
       "full_name": "siyuan-note/siyuan-harmony",
       "url": "https://github.com/siyuan-note/siyuan-harmony",
       "description": "SiYuan HarmonyOS NEXT APP",
@@ -2416,39 +2812,6 @@
         "2026-12-12"
       ],
       "times": 1
-    },
-    {
-      "full_name": "heydamir/unslop",
-      "url": "https://github.com/heydamir/unslop",
-      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "summary": "解决什么：将随意编码的、看起来像 AI 生成的人机界面转换为专业设计的界面\n适合谁：前端开发者或设计师，用于快速提升非设计背景人员编写的 UI 界面视觉效果\n亮点：基于 Claude 的技能，能自动将非结构化代码转化为美观的界面设计",
-      "stars": 29391,
-      "language": "JavaScript",
-      "topics": [],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-10-29",
-      "first_date": "2026-11-10",
-      "last_date": "2026-12-12",
-      "dates": [
-        "2026-12-12",
-        "2026-12-08",
-        "2026-12-04",
-        "2026-11-30",
-        "2026-11-26",
-        "2026-11-22",
-        "2026-11-18",
-        "2026-11-14",
-        "2026-11-10"
-      ],
-      "times": 9
     },
     {
       "full_name": "felixrieseberg/windows95",
@@ -2603,54 +2966,6 @@
         "2026-12-12"
       ],
       "times": 1
-    },
-    {
-      "full_name": "erkamyaman/unslop-anything",
-      "url": "https://github.com/erkamyaman/unslop-anything",
-      "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-      "summary": "检测并修复应用中看起来像 AI 生成的通用 UI 和 UX 设计\n使用 Claude 等工具开发移动应用和网站的开发者\n一个自动化检测和修复 AI 风格 UI 的 Claude agent skill",
-      "stars": 3656,
-      "language": "JavaScript",
-      "topics": [
-        "accessibility",
-        "agent-skills",
-        "agent-skills-tools",
-        "agents",
-        "agentskills",
-        "ai-slop",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "expo",
-        "flutter",
-        "frontend",
-        "jetpack-compose",
-        "mobile",
-        "rea",
-        "react-native",
-        "swiftui",
-        "ui",
-        "ux",
-        "vibe-coding"
-      ],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-09",
-      "first_date": "2026-12-01",
-      "last_date": "2026-12-12",
-      "dates": [
-        "2026-12-12",
-        "2026-12-06",
-        "2026-12-01"
-      ],
-      "times": 3
     },
     {
       "full_name": "anshpay/simbox",
@@ -7667,49 +7982,6 @@
         "2026-11-27"
       ],
       "times": 1
-    },
-    {
-      "full_name": "skywind3000/kcp",
-      "url": "https://github.com/skywind3000/kcp",
-      "description": ":zap: KCP - A Fast and Reliable ARQ Protocol",
-      "summary": "学什么：理解可靠 UDP 协议的实现原理，掌握 C 语言网络编程技巧\n适合谁：网络编程初学者，对 UDP 协议和可靠性机制感兴趣的开发者\n怎么读：先阅读核心的 ARQ 发送和接收模块，再逐步理解数据结构和状态机逻辑",
-      "stars": 16974,
-      "language": "C",
-      "topics": [
-        "accelerator",
-        "ack",
-        "arq",
-        "c",
-        "kcp",
-        "kcptun",
-        "low-latency",
-        "protocol",
-        "quic",
-        "rtc",
-        "rtt",
-        "socket",
-        "srt",
-        "tunnel",
-        "udp"
-      ],
-      "categories": [
-        "C"
-      ],
-      "platforms": [
-        "C"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2014-12-26",
-      "first_date": "2026-10-23",
-      "last_date": "2026-11-27",
-      "dates": [
-        "2026-11-27",
-        "2026-11-09",
-        "2026-10-23"
-      ],
-      "times": 3
     },
     {
       "full_name": "recloudstream/cloudstream",
@@ -14586,44 +14858,6 @@
       "slot": "安卓",
       "kind": "search",
       "created_at": "2021-02-10",
-      "first_date": "2026-10-25",
-      "last_date": "2026-10-25",
-      "dates": [
-        "2026-10-25"
-      ],
-      "times": 1
-    },
-    {
-      "full_name": "nihui/opencv-mobile",
-      "url": "https://github.com/nihui/opencv-mobile",
-      "description": "The minimal opencv for Android, iOS, ARM Linux, Windows, Linux, MacOS, HarmonyOS, WebAssembly, watchOS, tvOS, visionOS",
-      "summary": "为 Android、iOS、HarmonyOS 等多平台提供最小化的 OpenCV 库，解决跨平台部署体积大问题\n需要在移动端、嵌入式设备及 WebAssembly 环境下进行计算机视觉开发的开发者\n支持十余个主流平台，体积精简且功能完整",
-      "stars": 3374,
-      "language": "C++",
-      "topics": [
-        "android",
-        "arm-linux",
-        "harmonyos",
-        "ios",
-        "linux",
-        "macos",
-        "opencv",
-        "tvos",
-        "visionos",
-        "watchos",
-        "webassembly",
-        "windows"
-      ],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "top",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2021-01-08",
       "first_date": "2026-10-25",
       "last_date": "2026-10-25",
       "dates": [
