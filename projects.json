@@ -1,8 +1,594 @@
 {
-  "generated_at": "2026-12-17T05:40:57.783120+00:00",
-  "total": 406,
-  "occurrences": 787,
+  "generated_at": "2026-12-18T05:02:02.390375+00:00",
+  "total": 413,
+  "occurrences": 802,
   "projects": [
+    {
+      "full_name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "解决什么：逆向工程任何软件，从应用行为到原生二进制\n适合谁：开发者、安全研究员、逆向工程师等需要深入分析软件的人\n亮点：功能强大的逆向工程工具集，支持多种平台和语言",
+      "stars": 503119,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp",
+        "dsh-plugin",
+        "html",
+        "java",
+        "javascript",
+        "linux",
+        "mcp",
+        "nodejs",
+        "python",
+        "rea",
+        "react",
+        "rust",
+        "security",
+        "touhou",
+        "typescript"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-04-14",
+      "first_date": "2026-10-27",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18",
+        "2026-12-14",
+        "2026-12-09",
+        "2026-12-05",
+        "2026-11-30",
+        "2026-11-26",
+        "2026-11-22",
+        "2026-11-17",
+        "2026-11-13",
+        "2026-11-09",
+        "2026-11-04",
+        "2026-10-31",
+        "2026-10-27"
+      ],
+      "times": 13
+    },
+    {
+      "full_name": "termux/termux-app",
+      "url": "https://github.com/termux/termux-app",
+      "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+      "summary": "解决什么：为安卓用户提供一个可扩展的终端模拟器应用\n适合谁：安卓和 Linux 用户，需要使用终端进行命令行操作的开发者或爱好者\n亮点：基于 Termux 终端环境，提供丰富的安卓终端功能扩展",
+      "stars": 67292,
+      "language": "Java",
+      "topics": [
+        "android",
+        "hacktoberfest",
+        "linux",
+        "terminal",
+        "termux"
+      ],
+      "categories": [
+        "安卓",
+        "Linux"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2015-10-23",
+      "first_date": "2026-11-12",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18",
+        "2026-11-12"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "imthenachoman/How-To-Secure-A-Linux-Server",
+      "url": "https://github.com/imthenachoman/How-To-Secure-A-Linux-Server",
+      "description": "An evolving how-to guide for securing a Linux server.",
+      "summary": "解决什么：为 Linux 服务器提供逐步指南，帮助用户提升服务器安全性\n适合谁：Linux 服务器管理员或希望学习服务器安全加固的开发者\n亮点：GitHub 人气最高、内容全面且持续更新的 Linux 服务器安全加固教程",
+      "stars": 32144,
+      "language": "",
+      "topics": [
+        "cc-by-sa",
+        "hardening",
+        "hardening-steps",
+        "linux",
+        "linux-server",
+        "security",
+        "security-hardening",
+        "server"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2019-02-09",
+      "first_date": "2026-12-18",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "summary": "为 Windows 系统提供现代化的任务管理体验\n寻求现代化系统监控与进程管理工具的 Windows 用户\n基于 Rust 和 GPUI Kit 开发，是近期 Windows 任务管理器领域涨星最快的项目",
+      "stars": 24755,
+      "language": "Rust",
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-10-12",
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18",
+        "2026-12-14",
+        "2026-12-10",
+        "2026-12-06"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "xtool-org/xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "summary": "这是一个跨平台的 Xcode 替代品，支持在 Linux、Windows 和 macOS 上使用 SwiftPM 构建 iOS 应用。\n适合需要在非 macOS 环境下开发 iOS 应用的开发者。\n唯一能在 Linux 和 Windows 上使用 SwiftPM 构建 iOS 应用的跨平台工具。",
+      "stars": 18798,
+      "language": "Swift",
+      "topics": [
+        "ios",
+        "linux",
+        "swift",
+        "swift-package-manager",
+        "windows",
+        "xcode"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2024-11-17",
+      "first_date": "2026-12-18",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Kludex/starlette",
+      "url": "https://github.com/Kludex/starlette",
+      "description": "The little ASGI framework that shines. 🌟",
+      "summary": "学什么：理解 ASGI 框架设计，学习异步编程中路由与中间件实现\n适合谁：有一定 Python 基础和异步编程经验的开发者，想学习轻量级框架设计\n怎么读：先阅读核心的 router 和 middleware 模块，再逐步扩展到其他功能",
+      "stars": 12848,
+      "language": "Python",
+      "topics": [
+        "asgi",
+        "async",
+        "http",
+        "python",
+        "websockets"
+      ],
+      "categories": [
+        "Python"
+      ],
+      "platforms": [
+        "Python"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2018-06-25",
+      "first_date": "2026-10-23",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18",
+        "2026-12-17",
+        "2026-12-14",
+        "2026-12-13",
+        "2026-12-12",
+        "2026-12-09",
+        "2026-12-08",
+        "2026-12-06",
+        "2026-12-05",
+        "2026-12-04",
+        "2026-12-02",
+        "2026-12-01",
+        "2026-11-30",
+        "2026-11-27",
+        "2026-11-25",
+        "2026-11-23",
+        "2026-11-22",
+        "2026-11-21",
+        "2026-11-18",
+        "2026-11-15",
+        "2026-11-14",
+        "2026-11-13",
+        "2026-11-12",
+        "2026-11-11",
+        "2026-11-08",
+        "2026-11-07",
+        "2026-11-06",
+        "2026-11-05",
+        "2026-11-03",
+        "2026-10-30",
+        "2026-10-26",
+        "2026-10-25",
+        "2026-10-24",
+        "2026-10-23"
+      ],
+      "times": 34
+    },
+    {
+      "full_name": "aistra0528/Hail",
+      "url": "https://github.com/aistra0528/Hail",
+      "description": "Disable / Hide / Suspend / Uninstall Android apps without root.",
+      "summary": "解决安卓设备无需 root 权限即可禁用、隐藏、挂起或卸载应用的问题\n适合追求系统纯净、希望管理预装应用或保护隐私的安卓用户\n独特之处在于利用 Shizuku 技术实现了无需 root 的深度应用管理",
+      "stars": 7799,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-application",
+        "debloat",
+        "non-root",
+        "privacy",
+        "root",
+        "shizuku"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2021-08-12",
+      "first_date": "2026-12-18",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "doctest/doctest",
+      "url": "https://github.com/doctest/doctest",
+      "description": "The fastest feature-rich C++11/14/17/20/23 single-header testing framework",
+      "summary": "学什么：通过阅读 doctest 的源码可以深入理解 C++ 宏和模板的运用技巧，以及如何设计轻量级、功能丰富的单头库\n适合谁：适合有一定 C++ 基础，希望提升代码质量和测试效率的开发者阅读\n怎么读：从 main 函数和宏定义入手，逐步深入到模板元编程和测试用例的组织逻辑",
+      "stars": 7033,
+      "language": "C++",
+      "topics": [
+        "c-plus-plus",
+        "cpp",
+        "cpp11",
+        "cpp14",
+        "cpp17",
+        "cpp20",
+        "cpp23",
+        "doctest",
+        "header-only",
+        "single-file",
+        "tdd",
+        "testing",
+        "testing-framework",
+        "unit-testing"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2014-08-05",
+      "first_date": "2026-10-26",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18",
+        "2026-11-28",
+        "2026-11-09",
+        "2026-10-26"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "xiaobaigroup/ClashBox",
+      "url": "https://github.com/xiaobaigroup/ClashBox",
+      "description": "HarmonyOS NEXT的代理软件",
+      "summary": "为 HarmonyOS NEXT 系统提供网络代理服务，解决网络访问限制问题\n适合使用 HarmonyOS NEXT 系统的开发者及普通用户，用于网络代理和访问特定资源\n鸿蒙 NEXT 生态中人气最高的代理软件，基于 ArkTS 开发，支持多协议",
+      "stars": 5102,
+      "language": "",
+      "topics": [
+        "arkts",
+        "arkui",
+        "clash",
+        "flclash",
+        "harmonyos",
+        "harmonyos-next",
+        "proxy",
+        "vless",
+        "vpn",
+        "vpn-client"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2025-02-22",
+      "first_date": "2026-10-23",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18",
+        "2026-12-14",
+        "2026-11-29",
+        "2026-11-12",
+        "2026-10-23"
+      ],
+      "times": 5
+    },
+    {
+      "full_name": "t3dotgg/tstack",
+      "url": "https://github.com/t3dotgg/tstack",
+      "description": "The agent skills I use every day. Works with Claude Code and Codex.",
+      "summary": "提供开发者日常使用的 AI 代理技能，辅助提升编码效率。\n专为 Claude Code 和 Codex 打造，适合需要 AI 辅助编程的开发者。\n包含作者日常高频使用的技能集，专为 Claude Code 和 Codex 生态优化。",
+      "stars": 5028,
+      "language": "Python",
+      "topics": [],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-10-24",
+      "first_date": "2026-12-18",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
+      "summary": "解决什么：提供原生窗口整合 SSH、SFTP、端口转发、VNC/RDP 和 AI 助手功能\n适合谁：需要高效远程管理和自动化任务的 Windows 用户\n亮点：原生 Go 桌面应用，无 WebView，集成多种远程工具和 AI 功能",
+      "stars": 4721,
+      "language": "Go",
+      "topics": [
+        "ai-assistant",
+        "golang",
+        "native",
+        "port-forwarding",
+        "rdp",
+        "sftp",
+        "ssh",
+        "ssh-client",
+        "terminal",
+        "viva",
+        "vnc"
+      ],
+      "categories": [
+        "Windows",
+        "AI神器"
+      ],
+      "platforms": [
+        "Windows",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-10-22",
+      "first_date": "2026-11-19",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18",
+        "2026-12-13",
+        "2026-11-27",
+        "2026-11-19"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "Motionsites-AI/claude-skill",
+      "url": "https://github.com/Motionsites-AI/claude-skill",
+      "description": "Free Claude skill: make Claude build award-level, cinematic landing pages. By MotionSites.",
+      "summary": "解决什么：使用 Claude AI 创建具有电影级视觉效果的着陆页\n适合谁：网站开发者或营销人员需要快速制作专业级着陆页\n亮点：免费技能让 Claude 拥有制作高级着陆页的能力",
+      "stars": 3701,
+      "language": "Python",
+      "topics": [],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-10-26",
+      "first_date": "2026-12-18",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "summary": "将 Siri 的通用问答与画图功能替换为用户自定义的大模型\n想要自定义 Siri 问答与绘图功能的开发者或 AI 爱好者\n基于 JavaScript 开发的热门项目，允许用户完全自定义 Siri 的交互与绘图能力",
+      "stars": 1701,
+      "language": "JavaScript",
+      "topics": [],
+      "categories": [
+        "AI"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-16",
+      "first_date": "2026-12-18",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "metasequoiaime/msime",
+      "url": "https://github.com/metasequoiaime/msime",
+      "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
+      "summary": "解决多平台中文输入法开发与维护难题，提供统一的输入体验\n适合需要在 Android、iOS、macOS、Linux、Windows 及 HarmonyOS 等多平台进行中文输入的用户\n基于共享输入引擎与原生宿主，近期涨星最快的跨平台中文输入法",
+      "stars": 1666,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "chinese",
+        "cpp",
+        "harmonyos",
+        "ime",
+        "input-method",
+        "inputmethodkit",
+        "ios",
+        "linux",
+        "macos",
+        "pinyin",
+        "rust",
+        "windows"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-09-02",
+      "first_date": "2026-10-25",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18",
+        "2026-12-11",
+        "2026-12-02",
+        "2026-11-20",
+        "2026-11-16",
+        "2026-11-11",
+        "2026-11-03",
+        "2026-10-30",
+        "2026-10-25"
+      ],
+      "times": 9
+    },
+    {
+      "full_name": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "summary": "提供开源的短剧与动态漫画视频生成工具，内置200+可混音模板\n专为Claude Code等AI编码代理打造，适合低成本制作爆款短剧的创作者\n支持本地免费模型，能一键生成百万播放量的爆款短剧",
+      "stars": 1156,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dramabox",
+        "dsh",
+        "dsh-plugin",
+        "ffmpeg",
+        "higgsfield-alternative",
+        "libtv-alternative",
+        "local-first",
+        "mcp",
+        "minimax",
+        "motion-comic",
+        "reelshort",
+        "short-drama",
+        "video-generation"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-14",
+      "first_date": "2026-12-18",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18"
+      ],
+      "times": 1
+    },
     {
       "full_name": "Gathin23/cleanyourtv",
       "url": "https://github.com/Gathin23/cleanyourtv",
@@ -277,69 +863,6 @@
         "2026-12-09"
       ],
       "times": 3
-    },
-    {
-      "full_name": "Kludex/starlette",
-      "url": "https://github.com/Kludex/starlette",
-      "description": "The little ASGI framework that shines. 🌟",
-      "summary": "学什么：深入理解 ASGI 协议与异步编程模型，掌握中间件与依赖注入的设计精髓\n适合谁：适合希望掌握 Python 异步 Web 开发核心原理，或想学习 ASGI 框架架构的中高级开发者\n怎么读：建议从核心应用类和请求响应对象入手，再深入中间件与路由机制",
-      "stars": 12847,
-      "language": "Python",
-      "topics": [
-        "asgi",
-        "async",
-        "http",
-        "python",
-        "websockets"
-      ],
-      "categories": [
-        "Python"
-      ],
-      "platforms": [
-        "Python"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2018-06-25",
-      "first_date": "2026-10-23",
-      "last_date": "2026-12-17",
-      "dates": [
-        "2026-12-17",
-        "2026-12-14",
-        "2026-12-13",
-        "2026-12-12",
-        "2026-12-09",
-        "2026-12-08",
-        "2026-12-06",
-        "2026-12-05",
-        "2026-12-04",
-        "2026-12-02",
-        "2026-12-01",
-        "2026-11-30",
-        "2026-11-27",
-        "2026-11-25",
-        "2026-11-23",
-        "2026-11-22",
-        "2026-11-21",
-        "2026-11-18",
-        "2026-11-15",
-        "2026-11-14",
-        "2026-11-13",
-        "2026-11-12",
-        "2026-11-11",
-        "2026-11-08",
-        "2026-11-07",
-        "2026-11-06",
-        "2026-11-05",
-        "2026-11-03",
-        "2026-10-30",
-        "2026-10-26",
-        "2026-10-25",
-        "2026-10-24",
-        "2026-10-23"
-      ],
-      "times": 33
     },
     {
       "full_name": "moonlight-stream/moonlight-android",
@@ -1848,63 +2371,6 @@
       "times": 1
     },
     {
-      "full_name": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "summary": "解决什么：逆向工程任何软件，从应用行为到原生二进制\n适合谁：开发者、安全研究员、逆向工程师等需要深入分析软件的人\n亮点：功能强大且全面的逆向工程工具集",
-      "stars": 499076,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "android",
-        "claude-code",
-        "cli",
-        "cpp",
-        "dsh-plugin",
-        "html",
-        "java",
-        "javascript",
-        "linux",
-        "mcp",
-        "nodejs",
-        "python",
-        "rea",
-        "react",
-        "rust",
-        "security",
-        "touhou",
-        "typescript"
-      ],
-      "categories": [
-        "Linux"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-04-14",
-      "first_date": "2026-10-27",
-      "last_date": "2026-12-14",
-      "dates": [
-        "2026-12-14",
-        "2026-12-09",
-        "2026-12-05",
-        "2026-11-30",
-        "2026-11-26",
-        "2026-11-22",
-        "2026-11-17",
-        "2026-11-13",
-        "2026-11-09",
-        "2026-11-04",
-        "2026-10-31",
-        "2026-10-27"
-      ],
-      "times": 12
-    },
-    {
       "full_name": "t8y2/dbx",
       "url": "https://github.com/t8y2/dbx",
       "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
@@ -1980,41 +2446,6 @@
         "2026-12-14"
       ],
       "times": 1
-    },
-    {
-      "full_name": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "summary": "解决什么：为 Windows 用户打造一个现代化、高性能的任务管理器\n适合谁：需要更优任务管理体验的 Windows 用户\n亮点：基于 Rust 和 GPUI Kit 开发的现代 Windows 任务管理器",
-      "stars": 19299,
-      "language": "Rust",
-      "topics": [
-        "gpui",
-        "process-manager",
-        "rust",
-        "system-monitor",
-        "task-manager",
-        "windows",
-        "windows-11"
-      ],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-10-12",
-      "first_date": "2026-12-06",
-      "last_date": "2026-12-14",
-      "dates": [
-        "2026-12-14",
-        "2026-12-10",
-        "2026-12-06"
-      ],
-      "times": 3
     },
     {
       "full_name": "wolfpld/tracy",
@@ -2122,45 +2553,6 @@
         "2026-12-05",
         "2026-12-01",
         "2026-11-27"
-      ],
-      "times": 4
-    },
-    {
-      "full_name": "xiaobaigroup/ClashBox",
-      "url": "https://github.com/xiaobaigroup/ClashBox",
-      "description": "HarmonyOS NEXT的代理软件",
-      "summary": "解决什么：为鸿蒙 NEXT 系统提供代理服务，支持 Clash 和 VLESS 等协议\n适合谁：鸿蒙 NEXT 用户，需要使用代理工具进行网络访问\n亮点：专为 HarmonyOS NEXT 打造的 Clash 代理软件",
-      "stars": 5045,
-      "language": "",
-      "topics": [
-        "arkts",
-        "arkui",
-        "clash",
-        "flclash",
-        "harmonyos",
-        "harmonyos-next",
-        "proxy",
-        "vless",
-        "vpn",
-        "vpn-client"
-      ],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2025-02-22",
-      "first_date": "2026-10-23",
-      "last_date": "2026-12-14",
-      "dates": [
-        "2026-12-14",
-        "2026-11-29",
-        "2026-11-12",
-        "2026-10-23"
       ],
       "times": 4
     },
@@ -2712,47 +3104,6 @@
         "2026-11-29"
       ],
       "times": 4
-    },
-    {
-      "full_name": "t8y2/motty",
-      "url": "https://github.com/t8y2/motty",
-      "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
-      "summary": "将 SSH、SFTP、端口转发、VNC/RDP 和 AI 助手集成到一个原生窗口中\n需要 SSH、远程桌面和 AI 助手功能的开发者或系统管理员\n基于 Go 和 Viva 构建的原生桌面应用，无 webview 且功能全面",
-      "stars": 4054,
-      "language": "Go",
-      "topics": [
-        "ai-assistant",
-        "golang",
-        "native",
-        "port-forwarding",
-        "rdp",
-        "sftp",
-        "ssh",
-        "ssh-client",
-        "terminal",
-        "viva",
-        "vnc"
-      ],
-      "categories": [
-        "Windows",
-        "AI神器"
-      ],
-      "platforms": [
-        "Windows",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-10-22",
-      "first_date": "2026-11-19",
-      "last_date": "2026-12-13",
-      "dates": [
-        "2026-12-13",
-        "2026-11-27",
-        "2026-11-19"
-      ],
-      "times": 3
     },
     {
       "full_name": "siyuan-note/siyuan-harmony",
@@ -3376,52 +3727,6 @@
         "2026-12-11"
       ],
       "times": 1
-    },
-    {
-      "full_name": "metasequoiaime/msime",
-      "url": "https://github.com/metasequoiaime/msime",
-      "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
-      "summary": "解决多平台中文输入兼容性问题，提供统一的输入引擎\n适合需要在 Android、HarmonyOS 等多平台使用中文输入法的用户\n使用 Rust 开发，支持多平台，近期涨星最快",
-      "stars": 1627,
-      "language": "Rust",
-      "topics": [
-        "android",
-        "chinese",
-        "cpp",
-        "harmonyos",
-        "ime",
-        "input-method",
-        "inputmethodkit",
-        "ios",
-        "linux",
-        "macos",
-        "pinyin",
-        "rust",
-        "windows"
-      ],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-09-02",
-      "first_date": "2026-10-25",
-      "last_date": "2026-12-11",
-      "dates": [
-        "2026-12-11",
-        "2026-12-02",
-        "2026-11-20",
-        "2026-11-16",
-        "2026-11-11",
-        "2026-11-03",
-        "2026-10-30",
-        "2026-10-25"
-      ],
-      "times": 8
     },
     {
       "full_name": "mrnote-ai/MRNote",
@@ -7650,48 +7955,6 @@
         "2026-11-28",
         "2026-11-10",
         "2026-10-24"
-      ],
-      "times": 3
-    },
-    {
-      "full_name": "doctest/doctest",
-      "url": "https://github.com/doctest/doctest",
-      "description": "The fastest feature-rich C++11/14/17/20/23 single-header testing framework",
-      "summary": "掌握 C++ 宏与模板元编程的高级用法，理解单头库的编译优化与接口设计\n适合对 C++ 模板元编程、宏技巧感兴趣，或希望提升代码底层实现能力的进阶开发者\n从核心头文件 `doctest.h` 入手，重点分析断言宏与测试套件注册的实现逻辑",
-      "stars": 6985,
-      "language": "C++",
-      "topics": [
-        "c-plus-plus",
-        "cpp",
-        "cpp11",
-        "cpp14",
-        "cpp17",
-        "cpp20",
-        "cpp23",
-        "doctest",
-        "header-only",
-        "single-file",
-        "tdd",
-        "testing",
-        "testing-framework",
-        "unit-testing"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2014-08-05",
-      "first_date": "2026-10-26",
-      "last_date": "2026-11-28",
-      "dates": [
-        "2026-11-28",
-        "2026-11-09",
-        "2026-10-26"
       ],
       "times": 3
     },
@@ -12206,38 +12469,6 @@
         "2026-11-01"
       ],
       "times": 2
-    },
-    {
-      "full_name": "termux/termux-app",
-      "url": "https://github.com/termux/termux-app",
-      "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
-      "summary": "在 Android 手机上提供功能强大的终端模拟器，支持通过丰富的软件包进行功能扩展\n适合希望在安卓设备上使用 Linux 终端、进行开发或进行黑客活动的用户\n近期涨星最快的安卓终端模拟器，支持丰富的软件包扩展",
-      "stars": 64658,
-      "language": "Java",
-      "topics": [
-        "android",
-        "hacktoberfest",
-        "linux",
-        "terminal",
-        "termux"
-      ],
-      "categories": [
-        "安卓",
-        "Linux"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2015-10-23",
-      "first_date": "2026-11-12",
-      "last_date": "2026-11-12",
-      "dates": [
-        "2026-11-12"
-      ],
-      "times": 1
     },
     {
       "full_name": "FiloSottile/mkcert",
