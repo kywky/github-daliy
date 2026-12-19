@@ -1,8 +1,638 @@
 {
-  "generated_at": "2026-12-18T05:02:02.390375+00:00",
-  "total": 413,
-  "occurrences": 802,
+  "generated_at": "2026-12-19T04:52:40.766051+00:00",
+  "total": 420,
+  "occurrences": 817,
   "projects": [
+    {
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "description": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop.",
+      "summary": "统一接入 DeepSeek、Kimi 等多个免费及自有 AI 模型渠道，解决多账号管理和接口不统一的问题\n适合需要统一调用多个免费 AI 模型、开发 AI 应用或搭建本地网关的开发者及个人用户\n提供统一 OpenAI 兼容接口、多账号负载均衡及 Windows 桌面端，近期涨星最快",
+      "stars": 99720,
+      "language": "JavaScript",
+      "topics": [
+        "account-pool",
+        "ai-agents",
+        "ai-gateway",
+        "api-gateway",
+        "deepseek",
+        "deepseek-harness",
+        "desktop-app",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin",
+        "free-model",
+        "llm",
+        "llm-gateway",
+        "local-ai",
+        "model-provider",
+        "model-router",
+        "openai-compatible",
+        "qoder",
+        "self-hosted",
+        "trae"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-09-24",
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-19",
+      "dates": [
+        "2026-12-19"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "summary": "解决什么：一个自托管的人工智能自动渗透测试系统，支持多种模型，提供有证据支持的测试结果\n适合谁：网络安全专业人员、渗透测试团队、需要自动化安全测试的开发者\n亮点：模型无关的通用渗透测试平台，社区驱动，快速发展的热门项目",
+      "stars": 46272,
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-10-08",
+      "first_date": "2026-11-21",
+      "last_date": "2026-12-19",
+      "dates": [
+        "2026-12-19",
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-04",
+        "2026-11-29",
+        "2026-11-25",
+        "2026-11-21"
+      ],
+      "times": 7
+    },
+    {
+      "full_name": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "description": "Find secrets with Gitleaks 🔑",
+      "summary": "自动扫描 Git 仓库，防止敏感信息（如密钥、密码）意外泄露。\n适用于开发团队、DevOps 工程师及 CI/CD 流程中的安全审计。\n基于 Go 语言开发，支持 AI 模式，是目前最流行的开源密钥扫描工具。",
+      "stars": 31933,
+      "language": "Go",
+      "topics": [
+        "ai-powered",
+        "ci-cd",
+        "cicd",
+        "cli",
+        "data-loss-prevention",
+        "devsecops",
+        "dlp",
+        "git",
+        "gitleaks",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "llm",
+        "llm-inference",
+        "llm-training",
+        "nhi",
+        "open-source",
+        "secret",
+        "security",
+        "security-tools"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2018-01-27",
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-19",
+      "dates": [
+        "2026-12-19"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "DuarteSantos8/openGym",
+      "url": "https://github.com/DuarteSantos8/openGym",
+      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+      "summary": "提供开源的健身房与自重训练追踪功能，支持制定计划、记录训练及分析肌肉训练情况\n适合健身爱好者、自重训练者以及需要自托管健身数据追踪工具的用户\n支持从 Strong/Hevy 等主流应用导入数据，支持 Apple Watch，且近期涨星迅速",
+      "stars": 27015,
+      "language": "JavaScript",
+      "topics": [
+        "apple-watch",
+        "bodyweight",
+        "docker",
+        "fitness",
+        "fitness-tracker",
+        "gym",
+        "health",
+        "ios",
+        "mcp",
+        "nodejs",
+        "passkeys",
+        "progressive-web-applications",
+        "pwa",
+        "react",
+        "self-hosted",
+        "self-hosting",
+        "vite",
+        "webauthn",
+        "weightlifting",
+        "workout-tracker"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-07-18",
+      "first_date": "2026-10-24",
+      "last_date": "2026-12-19",
+      "dates": [
+        "2026-12-19",
+        "2026-12-15",
+        "2026-12-07",
+        "2026-12-02",
+        "2026-11-28",
+        "2026-11-24",
+        "2026-11-20",
+        "2026-11-14",
+        "2026-11-10",
+        "2026-11-01",
+        "2026-10-28",
+        "2026-10-24"
+      ],
+      "times": 12
+    },
+    {
+      "full_name": "catchorg/Catch2",
+      "url": "https://github.com/catchorg/Catch2",
+      "description": "A modern, C++-native, test framework for unit-tests, TDD and BDD - using C++14, C++17 and later (C++11 support is in v2.x branch, and C++03 on the Catch1.x branch)",
+      "summary": "学什么：学习 C++14/17 特性在元编程中的实战应用，掌握优雅的声明式 API 设计模式\n适合谁：适合希望深入理解 C++ 模板元编程与宏技巧的中高级开发者，以及测试框架爱好者\n怎么读：建议从主头文件入手理解整体架构，再对照测试用例文件学习声明式 API 的具体实现",
+      "stars": 21653,
+      "language": "C++",
+      "topics": [
+        "bdd",
+        "cpp",
+        "cpp14",
+        "framework",
+        "no-dependencies",
+        "tdd",
+        "test-framework",
+        "testing"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2010-11-08",
+      "first_date": "2026-10-27",
+      "last_date": "2026-12-19",
+      "dates": [
+        "2026-12-19",
+        "2026-11-29",
+        "2026-11-10",
+        "2026-10-27"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "MetrolistGroup/Metrolist",
+      "url": "https://github.com/MetrolistGroup/Metrolist",
+      "description": "Material Design YouTube Music client for Android, iOS and desktop",
+      "summary": "解决什么：为 Android、iOS 和桌面平台提供基于 Material Design 的 YouTube Music 客户端\n适合谁：喜欢 Material Design 风格且需要在多平台使用 YouTube Music 的用户\n亮点：跨平台 Material Design YouTube Music 播放器",
+      "stars": 16378,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "ios-app",
+        "kotlin",
+        "kotlin-multiplatform",
+        "linux-app",
+        "macos-app",
+        "material-design",
+        "material-ui",
+        "music",
+        "music-player",
+        "windows-app",
+        "youtube-player"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2023-08-11",
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-19",
+      "dates": [
+        "2026-12-19"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Tencent/libco",
+      "url": "https://github.com/Tencent/libco",
+      "description": "libco is a coroutine library which is widely used in wechat  back-end service. It has been running on tens of thousands of machines since 2013.",
+      "summary": "深入理解用户态线程与内核态线程的区别，掌握轻量级协程的上下文切换原理\n适合有一定 C++ 基础，想深入理解协程底层实现或从事后端高并发开发的工程师\n先阅读 coctx_swap 等核心切换函数，再结合 co_routine_init 理解协程的创建与调度",
+      "stars": 8706,
+      "language": "C++",
+      "topics": [],
+      "categories": [
+        "C"
+      ],
+      "platforms": [
+        "C"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2016-10-12",
+      "first_date": "2026-10-24",
+      "last_date": "2026-12-19",
+      "dates": [
+        "2026-12-19",
+        "2026-11-28",
+        "2026-11-10",
+        "2026-10-24"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "summary": "解决在本地设备上运行无审查 AI 模型的需求，提供一键安装配置方案\n适合需要隐私保护、离线运行且追求无审查 AI 体验的个人用户\n亮点是支持一键自动检测设备、选择最佳模型并使用 Ollama 进行安装调优",
+      "stars": 7981,
+      "language": "Python",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ],
+      "categories": [
+        "Linux",
+        "AI"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-10",
+      "first_date": "2026-12-11",
+      "last_date": "2026-12-19",
+      "dates": [
+        "2026-12-19",
+        "2026-12-11"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "ReadYouApp/ReadYou",
+      "url": "https://github.com/ReadYouApp/ReadYou",
+      "description": "An Android RSS reader presented in Material You style.",
+      "summary": "提供基于 Material You 设计风格的 Android RSS 阅读体验\n适合追求 Material You 设计美学与 RSS 订阅体验的 Android 用户\n采用 Material You 设计语言与 Jetpack Compose 构建，人气极高",
+      "stars": 7797,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "compose",
+        "f-droid",
+        "kotlin",
+        "material-design",
+        "material-design-3",
+        "material-ui",
+        "material-you",
+        "rss-reader"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2022-03-01",
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-19",
+      "dates": [
+        "2026-12-19"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "PopostAI/popost",
+      "url": "https://github.com/PopostAI/popost",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "summary": "解决什么：使用AI工具重新制作热门视频和图片帖子，将来自TikTok、Instagram等平台的链接转换为可编辑项目\n适合谁：社交媒体创作者、营销人员等希望利用AI自动化内容创作和再利用的用户\n亮点：提供200多种模板和20多种AI代理支持，可本地免费运行",
+      "stars": 5009,
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "carousel-generator",
+        "claude-code",
+        "codex",
+        "content-creation",
+        "content-repurposing",
+        "image-editing",
+        "image-generation",
+        "instagram",
+        "post-to-code",
+        "social-media",
+        "tiktok",
+        "video-automation",
+        "video-clone",
+        "video-editing",
+        "video-generation",
+        "xiaohongshu",
+        "youtube"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-19",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-19",
+      "dates": [
+        "2026-12-19",
+        "2026-12-15"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "DeadInternetStudios/unslop-godot",
+      "url": "https://github.com/DeadInternetStudios/unslop-godot",
+      "description": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
+      "summary": "用于发现 Godot 4 游戏中损坏的 GDScript 和场景连接\nGodot 4 游戏开发者，用于调试和测试\n结合静态分析与 AI 代理测试，自动验证修复方案",
+      "stars": 1342,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agent-skills",
+        "ai-code-review",
+        "claude-code-skill",
+        "code-review",
+        "codex-skill",
+        "cursor-ai",
+        "debugging",
+        "game-testing",
+        "gamedev",
+        "gamedev-tools",
+        "gdscript",
+        "github-actions",
+        "godot",
+        "godot-4",
+        "godot-engine",
+        "godot4",
+        "linter",
+        "mcp-server",
+        "static-analysis"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-03",
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-19",
+      "dates": [
+        "2026-12-19"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "nsgo-dev/nsgo",
+      "url": "https://github.com/nsgo-dev/nsgo",
+      "description": "A cross-platform native UI engine with a Go backend: write apps in Go with signals, memos and flexbox layout, and each platform draws with its own native views — iOS and its App Clips, tvOS, watchOS, macOS, Windows, Android, Linux and the web, and experimentally HarmonyOS, WeChat, QQ, Alipay and Douyin mini programs and WeChat and Douyin mini games",
+      "summary": "原始描述：A cross-platform native UI engine with a Go backend: write apps in Go with signals, memos and flexbox layout, and each platform draws with its own native views — iOS and its App Clips, tvOS, watchOS, macOS, Windows, Android, Linux and the web, and experimentally HarmonyOS, WeChat, QQ, Alipay and Douyin mini programs and WeChat and Douyin mini games\n\n（摘要生成失败，本次展示原文）",
+      "stars": 1113,
+      "language": "Go",
+      "topics": [
+        "android",
+        "app-clips",
+        "cross-platform",
+        "desktop",
+        "flexbox",
+        "go",
+        "harmonyos",
+        "ios",
+        "linux",
+        "macos",
+        "miniprogram",
+        "native",
+        "nsh",
+        "reactive",
+        "tvos",
+        "ui-framework",
+        "watchos",
+        "webassembly",
+        "wechat-miniprogram",
+        "windows"
+      ],
+      "categories": [
+        "鸿蒙",
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-10-21",
+      "first_date": "2026-12-05",
+      "last_date": "2026-12-19",
+      "dates": [
+        "2026-12-19",
+        "2026-12-10",
+        "2026-12-05"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "web-casa/divemakeup",
+      "url": "https://github.com/web-casa/divemakeup",
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "summary": "提供跨平台的桌面自动化能力，支持实时语音交互、屏幕点击与标注，默认只读模式\n适合需要通过语音或 MCP 协议控制桌面应用的开发者及高级用户\n轻量级 Go 实现，支持 BYOK 和多种模型，是 OpenAI Skydive 的开源替代品",
+      "stars": 800,
+      "language": "Go",
+      "topics": [
+        "ai-agent",
+        "byok",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "linux",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "mygo",
+        "ollama",
+        "openai-skydive",
+        "realtime-ai",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-17",
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-19",
+      "dates": [
+        "2026-12-19"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "jd-opensource/AnyDive",
+      "url": "https://github.com/jd-opensource/AnyDive",
+      "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+      "summary": "解决实时、可中断的跨设备语音控制问题，提供统一的 Anything-Use Agent 框架\n适合希望利用语音实时控制电脑、手机和机器人的用户\n亮点是 Joy Future Academy 开发的统一 Anything-Use Agent (AUA) 框架",
+      "stars": 640,
+      "language": "JavaScript",
+      "topics": [],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-17",
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-19",
+      "dates": [
+        "2026-12-19"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "VOD-Studio/ArkClash",
+      "url": "https://github.com/VOD-Studio/ArkClash",
+      "description": "原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/ArkUI 界面，交互参考 FlClash",
+      "summary": "解决什么：为 HarmonyOS NEXT 平台提供基于 mihomo 内核的原生代理客户端，使用 ArkTS 和 ArkUI 开发界面\n适合谁：需要在 HarmonyOS NEXT 设备上使用代理或 VPN 的用户，特别是熟悉 ArkTS 和 ArkUI 开发者\n亮点：原生 HarmonyOS NEXT 代理客户端，结合 mihomo 内核与 ArkTS/ArkUI 界面",
+      "stars": 149,
+      "language": "ArkTS",
+      "topics": [
+        "arkts",
+        "arkui",
+        "clash",
+        "harmonyos",
+        "harmonyos-next",
+        "mihomo",
+        "openharmony",
+        "proxy",
+        "vpn"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-11-06",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-19",
+      "dates": [
+        "2026-12-19",
+        "2026-12-15"
+      ],
+      "times": 2
+    },
     {
       "full_name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
@@ -1869,62 +2499,6 @@
       "times": 1
     },
     {
-      "full_name": "DuarteSantos8/openGym",
-      "url": "https://github.com/DuarteSantos8/openGym",
-      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
-      "summary": "解决健身爱好者记录训练计划、追踪肌肉训练情况以及从其他应用导入数据的问题\n适合使用 iPhone/Apple Watch 或 Android 的健身爱好者，也适合需要自托管方案的用户\n支持自托管、Apple Watch 以及从主流健身 App 导入数据",
-      "stars": 26756,
-      "language": "JavaScript",
-      "topics": [
-        "apple-watch",
-        "bodyweight",
-        "docker",
-        "fitness",
-        "fitness-tracker",
-        "gym",
-        "health",
-        "ios",
-        "mcp",
-        "nodejs",
-        "passkeys",
-        "progressive-web-applications",
-        "pwa",
-        "react",
-        "self-hosted",
-        "self-hosting",
-        "vite",
-        "webauthn",
-        "weightlifting",
-        "workout-tracker"
-      ],
-      "categories": [
-        "安卓"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-07-18",
-      "first_date": "2026-10-24",
-      "last_date": "2026-12-15",
-      "dates": [
-        "2026-12-15",
-        "2026-12-07",
-        "2026-12-02",
-        "2026-11-28",
-        "2026-11-24",
-        "2026-11-20",
-        "2026-11-14",
-        "2026-11-10",
-        "2026-11-01",
-        "2026-10-28",
-        "2026-10-24"
-      ],
-      "times": 11
-    },
-    {
       "full_name": "ntdevlabs/tiny11builder",
       "url": "https://github.com/ntdevlabs/tiny11builder",
       "description": "WinUI app for building smaller, customized Windows 11 images.",
@@ -2252,54 +2826,6 @@
       "times": 1
     },
     {
-      "full_name": "PopostAI/popost",
-      "url": "https://github.com/PopostAI/popost",
-      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-      "summary": "解决什么：利用AI代理将病毒视频和图片帖子重制为可编辑项目\n适合谁：适合需要自动化视频生成和内容重制的社交媒体创作者\n亮点：支持20多种AI代理（如Claude Code和Codex），提供200+模板，支持本地免费运行",
-      "stars": 1074,
-      "language": "HTML",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-video",
-        "carousel-generator",
-        "claude-code",
-        "codex",
-        "content-creation",
-        "content-repurposing",
-        "image-editing",
-        "image-generation",
-        "instagram",
-        "post-to-code",
-        "social-media",
-        "tiktok",
-        "video-automation",
-        "video-clone",
-        "video-editing",
-        "video-generation",
-        "xiaohongshu",
-        "youtube"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-19",
-      "first_date": "2026-12-15",
-      "last_date": "2026-12-15",
-      "dates": [
-        "2026-12-15"
-      ],
-      "times": 1
-    },
-    {
       "full_name": "future-agi/omega",
       "url": "https://github.com/future-agi/omega",
       "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
@@ -2328,41 +2854,6 @@
       "slot": "AI神器",
       "kind": "search",
       "created_at": "2026-12-10",
-      "first_date": "2026-12-15",
-      "last_date": "2026-12-15",
-      "dates": [
-        "2026-12-15"
-      ],
-      "times": 1
-    },
-    {
-      "full_name": "VOD-Studio/ArkClash",
-      "url": "https://github.com/VOD-Studio/ArkClash",
-      "description": "原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/ArkUI 界面，交互参考 FlClash",
-      "summary": "为 HarmonyOS NEXT 系统提供基于 mihomo 内核的代理服务\n鸿蒙 NEXT 系统用户及开发者，用于网络代理加速\n原生 HarmonyOS NEXT 开发，交互参考 FlClash，近期涨星最快",
-      "stars": 133,
-      "language": "ArkTS",
-      "topics": [
-        "arkts",
-        "arkui",
-        "clash",
-        "harmonyos",
-        "harmonyos-next",
-        "mihomo",
-        "openharmony",
-        "proxy",
-        "vpn"
-      ],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-11-06",
       "first_date": "2026-12-15",
       "last_date": "2026-12-15",
       "dates": [
@@ -2768,57 +3259,6 @@
         "2026-12-14"
       ],
       "times": 1
-    },
-    {
-      "full_name": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "summary": "解决 AI 自主渗透测试难题，提供自托管、模型无关的漏洞发现与验证\n适合安全研究人员、红队及渗透测试人员，用于自动化安全测试\nAutumn-27/ARTEX 的社区延续版，近期涨星最快，支持多技术栈与 AGPL-3.0 协议",
-      "stars": 39799,
-      "language": "Go",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "artex",
-        "autonomous-agents",
-        "bug-bounty",
-        "docker",
-        "golang",
-        "linux",
-        "llm",
-        "mcp",
-        "nextjs",
-        "penetration-testing",
-        "pentest",
-        "postgresql",
-        "rea",
-        "red-team",
-        "security",
-        "security-automation",
-        "sqlite",
-        "typescript"
-      ],
-      "categories": [
-        "Linux"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-10-08",
-      "first_date": "2026-11-21",
-      "last_date": "2026-12-13",
-      "dates": [
-        "2026-12-13",
-        "2026-12-09",
-        "2026-12-04",
-        "2026-11-29",
-        "2026-11-25",
-        "2026-11-21"
-      ],
-      "times": 6
     },
     {
       "full_name": "nothings/stb",
@@ -3607,46 +4047,6 @@
       "times": 2
     },
     {
-      "full_name": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "summary": "解决在本地设备上部署无审查 AI 模型复杂繁琐的问题\n需要在本地运行无审查大模型且注重隐私的用户\n支持一键自动检测硬件并安装调优最佳模型",
-      "stars": 3676,
-      "language": "Python",
-      "topics": [
-        "abliterated",
-        "cli",
-        "gguf",
-        "llm",
-        "local-ai",
-        "local-llm",
-        "offline-ai",
-        "ollama",
-        "privacy",
-        "python",
-        "self-hosted",
-        "uncensored",
-        "uncensored-ai"
-      ],
-      "categories": [
-        "Linux",
-        "AI"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-12-10",
-      "first_date": "2026-12-11",
-      "last_date": "2026-12-11",
-      "dates": [
-        "2026-12-11"
-      ],
-      "times": 1
-    },
-    {
       "full_name": "ybblab/Jiumi",
       "url": "https://github.com/ybblab/Jiumi",
       "description": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.",
@@ -4185,55 +4585,6 @@
         "2026-12-10"
       ],
       "times": 1
-    },
-    {
-      "full_name": "nsgo-dev/nsgo",
-      "url": "https://github.com/nsgo-dev/nsgo",
-      "description": "A cross-platform native UI engine with a Go backend: write apps in Go with signals, memos and flexbox layout, and each platform draws with its own native views — iOS and its App Clips, tvOS, watchOS, macOS, Windows, Android, Linux and the web, and experimentally HarmonyOS, WeChat, QQ, Alipay and Douyin mini programs and WeChat and Douyin mini games",
-      "summary": "解决什么：一个基于 Go 后端的跨平台原生 UI 引擎，支持 iOS、Android、Web 等多端绘制\n适合谁：适合希望使用 Go 语言开发跨平台原生应用的开发者\n亮点：每个平台使用原生视图绘制，支持包括小程序和游戏在内的广泛平台",
-      "stars": 1035,
-      "language": "Go",
-      "topics": [
-        "android",
-        "app-clips",
-        "cross-platform",
-        "desktop",
-        "flexbox",
-        "go",
-        "harmonyos",
-        "ios",
-        "linux",
-        "macos",
-        "miniprogram",
-        "native",
-        "nsh",
-        "reactive",
-        "tvos",
-        "ui-framework",
-        "watchos",
-        "webassembly",
-        "wechat-miniprogram",
-        "windows"
-      ],
-      "categories": [
-        "鸿蒙",
-        "Linux",
-        "Windows"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-10-21",
-      "first_date": "2026-12-05",
-      "last_date": "2026-12-10",
-      "dates": [
-        "2026-12-10",
-        "2026-12-05"
-      ],
-      "times": 2
     },
     {
       "full_name": "komako-workshop/stringers",
@@ -7523,42 +7874,6 @@
       "times": 1
     },
     {
-      "full_name": "catchorg/Catch2",
-      "url": "https://github.com/catchorg/Catch2",
-      "description": "A modern, C++-native, test framework for unit-tests, TDD and BDD - using C++14, C++17 and later (C++11 support is in v2.x branch, and C++03 on the Catch1.x branch)",
-      "summary": "学什么：掌握 C++ 宏的巧妙运用、模板元编程技巧以及声明式测试框架的设计模式\n适合谁：适合希望深入理解 C++ 模板元编程、宏技巧及框架设计模式的进阶开发者\n怎么读：建议从 `Catch2` 目录下的核心实现入手，重点理解宏展开机制与测试注册流程",
-      "stars": 21631,
-      "language": "C++",
-      "topics": [
-        "bdd",
-        "cpp",
-        "cpp14",
-        "framework",
-        "no-dependencies",
-        "tdd",
-        "test-framework",
-        "testing"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2010-11-08",
-      "first_date": "2026-10-27",
-      "last_date": "2026-11-29",
-      "dates": [
-        "2026-11-29",
-        "2026-11-10",
-        "2026-10-27"
-      ],
-      "times": 3
-    },
-    {
       "full_name": "asLody/VirtualApp",
       "url": "https://github.com/asLody/VirtualApp",
       "description": "Virtual Engine for Android(Support 14.0 in business version)",
@@ -7930,33 +8245,6 @@
         "2026-11-12"
       ],
       "times": 5
-    },
-    {
-      "full_name": "Tencent/libco",
-      "url": "https://github.com/Tencent/libco",
-      "description": "libco is a coroutine library which is widely used in wechat  back-end service. It has been running on tens of thousands of machines since 2013.",
-      "summary": "学什么：深入理解协程的上下文切换机制与栈管理，掌握轻量级并发编程的核心技巧\n适合谁：适合有一定 C++ 基础并希望深入理解协程底层实现或提升后端并发能力的开发者\n怎么读：从核心的上下文切换汇编函数入手，逐步分析协程调度与栈管理逻辑",
-      "stars": 8701,
-      "language": "C++",
-      "topics": [],
-      "categories": [
-        "C"
-      ],
-      "platforms": [
-        "C"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2016-10-12",
-      "first_date": "2026-10-24",
-      "last_date": "2026-11-28",
-      "dates": [
-        "2026-11-28",
-        "2026-11-10",
-        "2026-10-24"
-      ],
-      "times": 3
     },
     {
       "full_name": "XinaTian/MROffice",
