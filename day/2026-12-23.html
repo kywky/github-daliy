@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://github.com">
+<link rel="dns-prefetch" href="https://github.com">
+<title>GitHub 每日精选 · 2026-12-23</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --ink: #0b1220;
+  --muted: #64748b;
+  --line: #e6e8ee;
+  --accent: #4f46e5;
+  --bg: #f5f6fa;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+               "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+/* hero */
+.hero {
+  background:
+    radial-gradient(1200px 400px at 15% -20%, rgba(139,92,246,.55), transparent 60%),
+    radial-gradient(900px 300px at 110% 10%, rgba(236,72,153,.45), transparent 55%),
+    linear-gradient(135deg, #0f172a 0%, #1e1b4b 60%, #312e81 100%);
+  color: #fff;
+  padding: 52px 0 76px;
+}
+.hero .eyebrow {
+  font-size: 12px; letter-spacing: .16em; text-transform: uppercase;
+  color: #a5b4fc; font-weight: 600; margin-bottom: 14px;
+}
+.hero h1 { font-size: 40px; font-weight: 800; letter-spacing: -1px; line-height: 1.1; }
+.hero h1 .grad {
+  background: linear-gradient(90deg, #c4b5fd, #f0abfc, #fda4af);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.hero .lead { color: #c7d2fe; font-size: 15px; margin-top: 14px; max-width: 620px; line-height: 1.7; }
+.hero .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.pill {
+  font-size: 12px; padding: 6px 12px; border-radius: 999px;
+  background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14);
+  color: #e0e7ff; backdrop-filter: blur(6px);
+}
+a.pill { text-decoration: none; transition: background .15s ease, border-color .15s ease; }
+a.pill:hover { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.28); }
+
+/* tabs */
+.tabbar-wrap { position: relative; margin-top: -34px; z-index: 2; }
+.tabbar {
+  display: flex; gap: 6px; padding: 6px; background: #fff; border-radius: 14px;
+  border: 1px solid var(--line); overflow-x: auto; scrollbar-width: none;
+  box-shadow: 0 10px 30px -18px rgba(15,23,42,.35);
+}
+.tabbar::-webkit-scrollbar { display: none; }
+.tab {
+  flex: 0 0 auto; border: 0; background: transparent; color: #475569;
+  font: inherit; font-size: 13.5px; font-weight: 600; padding: 9px 16px;
+  border-radius: 10px; cursor: pointer; display: inline-flex; align-items: center; gap: 7px;
+  white-space: nowrap;
+  transition: background .15s ease, color .15s ease;
+}
+.tab:hover { background: #f1f5f9; color: var(--ink); }
+.tab.active { background: #0f172a; color: #fff; }
+.tab .count {
+  font-size: 11px; padding: 1px 7px; border-radius: 999px;
+  background: rgba(148,163,184,.22); color: inherit;
+}
+.tab.active .count { background: rgba(255,255,255,.18); }
+.dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+
+/* cards */
+main { padding: 30px 0 10px; }
+.grid { display: grid; gap: 18px; grid-template-columns: 1fr; }
+@media (min-width: 820px) { .grid { grid-template-columns: 1fr 1fr; } }
+.card {
+  background: #fff; border: 1px solid var(--line); border-radius: 16px;
+  padding: 20px 20px 16px; display: flex; flex-direction: column;
+  box-shadow: 0 1px 2px rgba(15,23,42,.03), 0 12px 28px -22px rgba(15,23,42,.22);
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.card:hover {
+  transform: translateY(-3px); border-color: #d8dbf0;
+  box-shadow: 0 2px 4px rgba(15,23,42,.04), 0 22px 40px -24px rgba(49,46,129,.35);
+}
+.card-head { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.rank {
+  flex: 0 0 auto; width: 30px; height: 30px; border-radius: 9px;
+  display: grid; place-items: center; font-size: 13px; font-weight: 800;
+  background: #f1f5f9; color: #64748b;
+}
+.rank.r1 { background: linear-gradient(140deg, #fbbf24, #f59e0b); color: #fff; }
+.rank.r2 { background: linear-gradient(140deg, #cbd5e1, #94a3b8); color: #fff; }
+.rank.r3 { background: linear-gradient(140deg, #fdba74, #ea580c); color: #fff; }
+.cats { display: flex; flex-wrap: wrap; gap: 5px; flex: 1; min-width: 0; }
+.cat {
+  font-size: 10.5px; font-weight: 700; letter-spacing: .02em;
+  padding: 3px 9px; border-radius: 999px; color: #fff; white-space: nowrap;
+}
+.speed {
+  font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px;
+  background: #ecfdf5; color: #047857; white-space: nowrap;
+}
+.speed.neutral { background: #f1f5f9; color: #64748b; }
+.speed.top { background: #fffbeb; color: #b45309; }
+.title { font-size: 18px; font-weight: 700; line-height: 1.35; margin-bottom: 6px; word-break: break-word; }
+.title a { color: var(--ink); text-decoration: none; }
+.title a:hover { color: var(--accent); }
+.title .owner { color: #94a3b8; font-weight: 500; }
+.desc { font-size: 13px; line-height: 1.6; color: var(--muted); margin-bottom: 12px; }
+
+.summary {
+  background: #f8fafc; border: 1px solid #eef2f7; border-left: 3px solid var(--accent);
+  border-radius: 10px; padding: 12px 14px; font-size: 13px; line-height: 1.75;
+  color: #334155; flex: 1;
+}
+.summary ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.summary li { position: relative; padding-left: 18px; }
+.summary li::before {
+  content: ''; position: absolute; left: 3px; top: .62em; width: 5px; height: 5px;
+  border-radius: 50%; background: #c7d2fe;
+}
+.summary strong { color: var(--ink); font-weight: 700; }
+.summary p { margin: 0; }
+
+.card-foot {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 14px; padding-top: 12px; border-top: 1px solid #f1f5f9;
+  font-size: 12px; color: var(--muted);
+}
+.lang { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
+.lang-dot { width: 9px; height: 9px; border-radius: 50%; flex: 0 0 auto; }
+.foot-right { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+.stars { font-weight: 700; color: #475569; white-space: nowrap; }
+.gh-link {
+  color: var(--accent); text-decoration: none; font-weight: 700; font-size: 12.5px;
+  padding: 5px 10px; border-radius: 8px; background: #eef2ff; white-space: nowrap;
+  transition: background .15s ease;
+}
+.gh-link:hover { background: #e0e7ff; }
+
+.topics { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 10px; }
+.topic {
+  font-size: 10.5px; color: #64748b; background: #f8fafc; border: 1px solid #eef2f7;
+  padding: 2px 7px; border-radius: 6px;
+}
+
+.empty { text-align: center; padding: 70px 20px; color: var(--muted); font-size: 14px; }
+footer { padding: 34px 20px 40px; text-align: center; color: #94a3b8; font-size: 12px; }
+footer .sep { margin: 0 8px; }
+</style>
+</head>
+<body>
+<!-- archive-banner -->
+<div style="background:#0f172a;color:#cbd5e1;font-size:13px;text-align:center;padding:10px 16px;line-height:1.6">2026-12-23 存档 · <a href="../index.html" style="color:#c7d2fe;font-weight:600">回到今天</a><span style="color:#475569;margin:0 8px">/</span><a href="../projects.html" style="color:#c7d2fe;font-weight:600">项目总表</a><span style="color:#475569;margin:0 8px">/</span><a href="../archive.html" style="color:#c7d2fe;font-weight:600">全部存档</a></div>
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Daily Digest</div>
+    <h1>GitHub <span class="grad">每日精选</span></h1>
+    <p class="lead">每天安卓 / 鸿蒙 / Linux / Windows 各 2 个好玩或实用的应用；再加 4-5 个 AI 热门项目和好用的 AI 工具/技能/插件/Agent；以及 2 个 C / C++ / Python 经典小项目。</p>
+    <div class="meta">
+      <span class="pill">人气榜全时段按总 star 逐日轮换 · 新秀 90–365 天内新建 · AI 30 天内新建 · AI神器 60–90 天内新建</span>
+      <span class="pill">15 个项目</span>
+      <span class="pill">对比 2026-12-22 快照计算日增</span>
+      <a class="pill" href="../archive.html">历史存档 →</a>
+      <a class="pill" href="projects.html">项目总表 →</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap tabbar-wrap">
+  <div class="tabbar"><button class="tab active" data-cat="all">全部 <span class="count">15</span></button><button class="tab" data-cat="安卓"><span class="dot" style="background:#3ddc84"></span>安卓 <span class="count">2</span></button><button class="tab" data-cat="鸿蒙"><span class="dot" style="background:#e33e31"></span>鸿蒙 <span class="count">2</span></button><button class="tab" data-cat="Linux"><span class="dot" style="background:#f59e0b"></span>Linux <span class="count">2</span></button><button class="tab" data-cat="Windows"><span class="dot" style="background:#0ea5e9"></span>Windows <span class="count">2</span></button><button class="tab" data-cat="AI"><span class="dot" style="background:#8b5cf6"></span>AI <span class="count">1</span></button><button class="tab" data-cat="AI神器"><span class="dot" style="background:#ec4899"></span>AI神器 <span class="count">4</span></button><button class="tab" data-cat="C"><span class="dot" style="background:#5b6ee1"></span>C <span class="count">1</span></button><button class="tab" data-cat="C++"><span class="dot" style="background:#f34b7d"></span>C++ <span class="count">1</span></button></div>
+</div>
+
+<main class="wrap">
+<div class="grid">
+<article class="card" data-cats="安卓">
+  <div class="card-head">
+    <span class="rank r1">1</span>
+    <div class="cats"><span class="cat" style="background:#3ddc84">安卓</span></div>
+    <span class="speed top">人气榜</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/tiann/iDroid" target="_blank" rel="noopener noreferrer"><span class="owner">tiann/</span>iDroid</a></h3>
+  <div class="desc">Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：在安卓设备上原生运行未修改的 iOS 系统（含 iPadOS、macOS 等）</li><li><strong>适合谁</strong>：适合希望在安卓设备上体验 iOS 系统的用户</li><li><strong>亮点</strong>：无需 root 权限或模拟器，直接原生运行</li></ul></div>
+  <div class="topics"><span class="topic">#android</span><span class="topic">#homeview</span><span class="topic">#ios</span><span class="topic">#ios-on-android</span><span class="topic">#ipados</span><span class="topic">#macos</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#f34b7d"></span>C++ · 成立于 2026-12-09</span>
+    <span class="foot-right">
+      <span class="stars">★ 19.2k</span>
+      <a class="gh-link" href="https://github.com/tiann/iDroid" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="安卓">
+  <div class="card-head">
+    <span class="rank r2">2</span>
+    <div class="cats"><span class="cat" style="background:#3ddc84">安卓</span></div>
+    <span class="speed">↑ 184★/天</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/DuarteSantos8/openGym" target="_blank" rel="noopener noreferrer"><span class="owner">DuarteSantos8/</span>openGym</a></h3>
+  <div class="desc">Open-source gym &amp; body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：提供开源的健身房与自重训练追踪功能，支持计划、记录及数据导入。</li><li><strong>适合谁</strong>：适合需要健身追踪、自托管或跨平台（iOS/Android）使用的健身爱好者。</li><li><strong>亮点</strong>：支持自托管，拥有 iPhone/Apple Watch/Android 原生应用，且近期涨星迅速。</li></ul></div>
+  <div class="topics"><span class="topic">#apple-watch</span><span class="topic">#bodyweight</span><span class="topic">#docker</span><span class="topic">#fitness</span><span class="topic">#fitness-tracker</span><span class="topic">#gym</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#f1e05a"></span>JavaScript · 成立于 2026-07-18</span>
+    <span class="foot-right">
+      <span class="stars">★ 27.4k</span>
+      <a class="gh-link" href="https://github.com/DuarteSantos8/openGym" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="鸿蒙">
+  <div class="card-head">
+    <span class="rank r3">3</span>
+    <div class="cats"><span class="cat" style="background:#e33e31">鸿蒙</span></div>
+    <span class="speed top">人气榜</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/fenwii/OpenHarmony" target="_blank" rel="noopener noreferrer"><span class="owner">fenwii/</span>OpenHarmony</a></h3>
+  <div class="desc">华为鸿蒙分布式操作系统（Huawei HarmonyOS，纯血鸿蒙Harmony Next ），开源鸿蒙分布式操作系统（ OpenHarmony）开发技术交流，最全鸿蒙技术资料库，手册，指南，共建国产操作系统万物互联新生态。</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：提供华为鸿蒙分布式操作系统（OpenHarmony）的开源代码和开发技术交流平台</li><li><strong>适合谁</strong>：面向开发者、研究人员和爱好者，用于学习和开发基于鸿蒙操作系统的应用和系统</li><li><strong>亮点</strong>：最全的鸿蒙技术资料库和开发社区</li></ul></div>
+  <div class="topics"><span class="topic">#5g</span><span class="topic">#ai</span><span class="topic">#architecture</span><span class="topic">#development-tools</span><span class="topic">#harmony</span><span class="topic">#harmonyos</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#555555"></span>C · 成立于 2020-09-16</span>
+    <span class="foot-right">
+      <span class="stars">★ 1.4k</span>
+      <a class="gh-link" href="https://github.com/fenwii/OpenHarmony" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="鸿蒙">
+  <div class="card-head">
+    <span class="rank">4</span>
+    <div class="cats"><span class="cat" style="background:#e33e31">鸿蒙</span></div>
+    <span class="speed">↑ 18★/天</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/oboard/Harmonios" target="_blank" rel="noopener noreferrer"><span class="owner">oboard/</span>Harmonios</a></h3>
+  <div class="desc">Open an app. You&#x27;re in iOS too.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：解决鸿蒙应用在 iOS 环境下无法运行的问题，提供 iOS 模拟体验</li><li><strong>适合谁</strong>：适合想要在 iOS 设备上体验鸿蒙应用的开发者或极客用户</li><li><strong>亮点</strong>：基于 Rust 开发，近期涨星最快，支持 AOT 编译实现鸿蒙转 iOS 模拟</li></ul></div>
+  <div class="topics"><span class="topic">#aot</span><span class="topic">#harmonyos</span><span class="topic">#ios</span><span class="topic">#ohos</span><span class="topic">#simulator</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#dea584"></span>Rust · 成立于 2026-10-24</span>
+    <span class="foot-right">
+      <span class="stars">★ 88</span>
+      <a class="gh-link" href="https://github.com/oboard/Harmonios" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="Linux">
+  <div class="card-head">
+    <span class="rank">5</span>
+    <div class="cats"><span class="cat" style="background:#f59e0b">Linux</span><span class="cat" style="background:#0ea5e9">Windows</span></div>
+    <span class="speed top">人气榜</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/infinitered/reactotron" target="_blank" rel="noopener noreferrer"><span class="owner">infinitered/</span>reactotron</a></h3>
+  <div class="desc">A desktop app for inspecting your React JS and React Native projects. macOS, Linux, and Windows.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：专为 React JS 和 React Native 项目设计的桌面调试工具</li><li><strong>适合谁</strong>：React/React Native 开发者用于检查应用状态和性能</li><li><strong>亮点</strong>：跨平台支持，支持 Redux 和 Redux-Saga 状态管理调试</li></ul></div>
+  <div class="topics"><span class="topic">#debugging</span><span class="topic">#desktop</span><span class="topic">#react-native</span><span class="topic">#reactjs</span><span class="topic">#reactnative</span><span class="topic">#reactotron</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#3178c6"></span>TypeScript · 成立于 2016-04-15</span>
+    <span class="foot-right">
+      <span class="stars">★ 15.6k</span>
+      <a class="gh-link" href="https://github.com/infinitered/reactotron" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="Linux">
+  <div class="card-head">
+    <span class="rank">6</span>
+    <div class="cats"><span class="cat" style="background:#f59e0b">Linux</span></div>
+    <span class="speed">↑ 1761★/天</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/anomalyco/blood" target="_blank" rel="noopener noreferrer"><span class="owner">anomalyco/</span>blood</a></h3>
+  <div class="desc">A stupidly fast language for building anything.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：它是一种用于构建任何事物的快速系统编程语言</li><li><strong>适合谁</strong>：适合需要高性能系统编程或构建 CLI 工具的开发者</li><li><strong>亮点</strong>：结合代数效应与细化类型，提供极致的系统编程性能</li></ul></div>
+  <div class="topics"><span class="topic">#algebraic-effects</span><span class="topic">#blood</span><span class="topic">#cli</span><span class="topic">#compiler</span><span class="topic">#programming-language</span><span class="topic">#refinement-types</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#555555"></span>C · 成立于 2026-12-12</span>
+    <span class="foot-right">
+      <span class="stars">★ 4.6k</span>
+      <a class="gh-link" href="https://github.com/anomalyco/blood" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="Windows">
+  <div class="card-head">
+    <span class="rank">7</span>
+    <div class="cats"><span class="cat" style="background:#0ea5e9">Windows</span></div>
+    <span class="speed top">人气榜</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/l0ng-ai/openidea" target="_blank" rel="noopener noreferrer"><span class="owner">l0ng-ai/</span>openidea</a></h3>
+  <div class="desc">The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：为 60+ 语言提供类似 IntelliJ IDEA 的开发体验，通过 Rust 重构实现极速运行</li><li><strong>适合谁</strong>：适合需要代码编辑、调试、Git 和数据库客户端的开发者，追求原生应用的流畅性能</li><li><strong>亮点</strong>：基于 Rust/Tauri 构建的原生应用，完美复刻 IntelliJ IDEA 的界面与快捷键</li></ul></div>
+  <div class="topics"><span class="topic">#code-editor</span><span class="topic">#cross-platform</span><span class="topic">#dap</span><span class="topic">#database-client</span><span class="topic">#debugger</span><span class="topic">#desktop-app</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#3178c6"></span>TypeScript · 成立于 2026-10-21</span>
+    <span class="foot-right">
+      <span class="stars">★ 16.5k</span>
+      <a class="gh-link" href="https://github.com/l0ng-ai/openidea" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="Windows">
+  <div class="card-head">
+    <span class="rank">8</span>
+    <div class="cats"><span class="cat" style="background:#f59e0b">Linux</span><span class="cat" style="background:#0ea5e9">Windows</span></div>
+    <span class="speed">↑ 329★/天</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/KnifeLemon/Filee" target="_blank" rel="noopener noreferrer"><span class="owner">KnifeLemon/</span>Filee</a></h3>
+  <div class="desc">Free, open-source file converter. Convert 300+ formats offline by drag &amp; drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：一个免费开源的文件转换工具，支持离线转换300多种格式，包括图片、PDF、文档、视频、音频、电子书和压缩文件，无需上传云端或安装Office</li><li><strong>适合谁</strong>：需要跨平台进行多种文件格式转换的用户，尤其适合开发者、设计师和普通办公人员</li><li><strong>亮点</strong>：支持拖放操作，无需安装Office，跨平台运行</li></ul></div>
+  <div class="topics"><span class="topic">#audio-converter</span><span class="topic">#avalonia</span><span class="topic">#batch-conversion</span><span class="topic">#converter</span><span class="topic">#csharp</span><span class="topic">#document-converter</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#178600"></span>C# · 成立于 2026-09-29</span>
+    <span class="foot-right">
+      <span class="stars">★ 38.7k</span>
+      <a class="gh-link" href="https://github.com/KnifeLemon/Filee" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="AI神器">
+  <div class="card-head">
+    <span class="rank">9</span>
+    <div class="cats"><span class="cat" style="background:#ec4899">AI神器</span></div>
+    <span class="speed" style="background:#fdf2f8;color:#be185d">AI神器</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/cloudspannerecosystem/spannercg" target="_blank" rel="noopener noreferrer"><span class="owner">cloudspannerecosystem/</span>spannercg</a></h3>
+  <div class="desc">Spanner Code Graph empowers coding agents with enterprise codebase context.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：为编码代理提供企业级代码库上下文，解决代码理解与导航难题</li><li><strong>适合谁</strong>：适合需要处理大型企业代码库的 AI 编码助手及开发者</li><li><strong>亮点</strong>：将企业代码库转化为结构化图谱，提升 AI 编码代理的上下文理解能力</li></ul></div>
+  <div class="topics"><span class="topic">#code-graph</span><span class="topic">#code-graphs</span><span class="topic">#spanner-graph</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#3178c6"></span>TypeScript · 成立于 2026-11-30</span>
+    <span class="foot-right">
+      <span class="stars">★ 2.6k</span>
+      <a class="gh-link" href="https://github.com/cloudspannerecosystem/spannercg" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="AI神器">
+  <div class="card-head">
+    <span class="rank">10</span>
+    <div class="cats"><span class="cat" style="background:#ec4899">AI神器</span></div>
+    <span class="speed" style="background:#fdf2f8;color:#be185d">AI神器</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/PopostAI/popost" target="_blank" rel="noopener noreferrer"><span class="owner">PopostAI/</span>popost</a></h3>
+  <div class="desc">Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：将社交媒体视频和图片链接转换为可编辑项目</li><li><strong>适合谁</strong>：适合需要自动化社交媒体内容创作和视频编辑的用户</li><li><strong>亮点</strong>：支持本地免费运行，集成 Claude 和 Codex 等多种 AI 代理</li></ul></div>
+  <div class="topics"><span class="topic">#agent-skills</span><span class="topic">#ai-agents</span><span class="topic">#ai-video</span><span class="topic">#carousel-generator</span><span class="topic">#claude-code</span><span class="topic">#codex</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#3178c6"></span>TypeScript · 成立于 2026-11-19</span>
+    <span class="foot-right">
+      <span class="stars">★ 9.1k</span>
+      <a class="gh-link" href="https://github.com/PopostAI/popost" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="AI神器">
+  <div class="card-head">
+    <span class="rank">11</span>
+    <div class="cats"><span class="cat" style="background:#ec4899">AI神器</span></div>
+    <span class="speed" style="background:#fdf2f8;color:#be185d">AI神器</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/aglose/apksim" target="_blank" rel="noopener noreferrer"><span class="owner">aglose/</span>apksim</a></h3>
+  <div class="desc">Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：解决在 Apple Silicon Mac 上运行 Android APK 及 UI 测试无需模拟器、虚拟机或 KVM 的问题</li><li><strong>适合谁</strong>：适合在 Apple Silicon Mac 上进行 Android 开发及 CI/CD 自动化测试的开发者</li><li><strong>亮点</strong>：亮点是无需模拟器或虚拟机，可在 Docker CI 中单进程运行 APK 和 UI 测试</li></ul></div>
+  <div class="topics"><span class="topic">#android</span><span class="topic">#android-emulator</span><span class="topic">#android-simulator</span><span class="topic">#android-testing</span><span class="topic">#apk</span><span class="topic">#apple-silicon</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#b07219"></span>Java · 成立于 2026-11-03</span>
+    <span class="foot-right">
+      <span class="stars">★ 1.2k</span>
+      <a class="gh-link" href="https://github.com/aglose/apksim" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="AI神器">
+  <div class="card-head">
+    <span class="rank">12</span>
+    <div class="cats"><span class="cat" style="background:#8b5cf6">AI</span><span class="cat" style="background:#ec4899">AI神器</span></div>
+    <span class="speed" style="background:#fdf2f8;color:#be185d">AI神器</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/NVlabs/nanolize" target="_blank" rel="noopener noreferrer"><span class="owner">NVlabs/</span>nanolize</a></h3>
+  <div class="desc">Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：解决大模型代码生成中token消耗过高的问题，通过压缩代码上下文来提升效率</li><li><strong>适合谁</strong>：适合需要频繁使用大模型进行代码开发的开发者，特别是关注token成本和效率的场景</li><li><strong>亮点</strong>：亮点在于通过纳米级代码压缩技术，显著降低LLM交互的token消耗</li></ul></div>
+  <div class="topics"><span class="topic">#ai-agents</span><span class="topic">#claude-code</span><span class="topic">#codex</span><span class="topic">#coding-agents</span><span class="topic">#llm</span><span class="topic">#mcp</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#3572A5"></span>Python · 成立于 2026-12-04</span>
+    <span class="foot-right">
+      <span class="stars">★ 1.8k</span>
+      <a class="gh-link" href="https://github.com/NVlabs/nanolize" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="AI">
+  <div class="card-head">
+    <span class="rank">13</span>
+    <div class="cats"><span class="cat" style="background:#8b5cf6">AI</span><span class="cat" style="background:#ec4899">AI神器</span></div>
+    <span class="speed" style="background:#f5f3ff;color:#6d28d9">AI 热门</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/nexu-io/opentv" target="_blank" rel="noopener noreferrer"><span class="owner">nexu-io/</span>opentv</a></h3>
+  <div class="desc">🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok.</div>
+  <div class="summary"><ul><li><strong>解决什么</strong>：解决短剧和动态漫画视频生成的成本与效率问题，提供200+可复用模板和一键混剪工作流</li><li><strong>适合谁</strong>：适合使用Claude Code、DeepSeek等AI编码代理的用户，以及需要批量制作爆款短剧和动态漫画的内容创作者</li><li><strong>亮点</strong>：支持本地免费运行，兼容20+种AI编码代理，能以极低成本生成百万播放量视频</li></ul></div>
+  <div class="topics"><span class="topic">#agent-skills</span><span class="topic">#ai-agents</span><span class="topic">#ai-video</span><span class="topic">#claude-code</span><span class="topic">#codex</span><span class="topic">#deepseek</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#3178c6"></span>TypeScript · 成立于 2026-12-14</span>
+    <span class="foot-right">
+      <span class="stars">★ 2.2k</span>
+      <a class="gh-link" href="https://github.com/nexu-io/opentv" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="C">
+  <div class="card-head">
+    <span class="rank">14</span>
+    <div class="cats"><span class="cat" style="background:#5b6ee1">C</span></div>
+    <span class="speed neutral">经典可读</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/raysan5/raylib" target="_blank" rel="noopener noreferrer"><span class="owner">raysan5/</span>raylib</a></h3>
+  <div class="desc">A simple and easy-to-use library to enjoy videogames programming</div>
+  <div class="summary"><ul><li><strong>学什么</strong>：学习 C 语言图形编程，掌握窗口管理、输入处理及渲染管线实现。</li><li><strong>适合谁</strong>：适合 C 语言初学者或希望深入理解图形渲染主循环与游戏引擎架构的开发者。</li><li><strong>怎么读</strong>：建议从 core 模块的窗口管理与输入处理入手，重点阅读 graphics 模块的渲染主循环。</li></ul></div>
+  <div class="topics"><span class="topic">#android</span><span class="topic">#c</span><span class="topic">#embedded</span><span class="topic">#esp32</span><span class="topic">#game-development</span><span class="topic">#game-engine</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#555555"></span>C · 成立于 2013-10-24</span>
+    <span class="foot-right">
+      <span class="stars">★ 36.1k</span>
+      <a class="gh-link" href="https://github.com/raysan5/raylib" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article>
+<article class="card" data-cats="C++">
+  <div class="card-head">
+    <span class="rank">15</span>
+    <div class="cats"><span class="cat" style="background:#f34b7d">C++</span></div>
+    <span class="speed neutral">经典可读</span>
+  </div>
+  <h3 class="title"><a href="https://github.com/fmtlib/fmt" target="_blank" rel="noopener noreferrer"><span class="owner">fmtlib/</span>fmt</a></h3>
+  <div class="desc">A modern formatting library</div>
+  <div class="summary"><ul><li><strong>学什么</strong>：掌握 C++ 模板元编程在字符串处理中的应用，理解如何通过编译期计算实现零开销的格式化输出</li><li><strong>适合谁</strong>：适合有一定 C++ 基础，希望深入理解模板元编程、编译期计算以及追求极致性能优化的中高级开发者</li><li><strong>怎么读</strong>：建议从核心的 format 函数和 formatter 模板特化机制入手，逐步理解其类型推导与格式化逻辑</li></ul></div>
+  <div class="topics"><span class="topic">#c-plus-plus</span><span class="topic">#chrono</span><span class="topic">#cpp</span><span class="topic">#cross-platform</span><span class="topic">#floating-point</span><span class="topic">#formatting</span></div>
+  <div class="card-foot">
+    <span class="lang"><span class="lang-dot" style="background:#f34b7d"></span>C++ · 成立于 2012-12-07</span>
+    <span class="foot-right">
+      <span class="stars">★ 26.0k</span>
+      <a class="gh-link" href="https://github.com/fmtlib/fmt" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </span>
+  </div>
+</article></div>
+</main>
+
+<footer>
+  github-daily · 每天自动整理<span class="sep">·</span>数据来源 GitHub API<span class="sep">·</span>摘要由 AI 生成
+</footer>
+
+<script>
+document.querySelectorAll('.tab').forEach(function (tab) {
+  tab.addEventListener('click', function () {
+    document.querySelectorAll('.tab').forEach(function (t) { t.classList.remove('active'); });
+    tab.classList.add('active');
+    var cat = tab.getAttribute('data-cat');
+    document.querySelectorAll('.card').forEach(function (card) {
+      var cats = (card.getAttribute('data-cats') || '').split(',');
+      card.style.display = (cat === 'all' || cats.indexOf(cat) !== -1) ? '' : 'none';
+    });
+  });
+});
+</script>
+</body>
+</html>

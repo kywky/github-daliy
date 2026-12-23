@@ -1,8 +1,635 @@
 {
-  "generated_at": "2026-12-22T06:29:27.364079+00:00",
-  "total": 438,
-  "occurrences": 862,
+  "generated_at": "2026-12-23T05:46:05.365551+00:00",
+  "total": 445,
+  "occurrences": 877,
   "projects": [
+    {
+      "full_name": "KnifeLemon/Filee",
+      "url": "https://github.com/KnifeLemon/Filee",
+      "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
+      "summary": "解决什么：一个免费开源的文件转换工具，支持离线转换300多种格式，包括图片、PDF、文档、视频、音频、电子书和压缩文件，无需上传云端或安装Office\n适合谁：需要跨平台进行多种文件格式转换的用户，尤其适合开发者、设计师和普通办公人员\n亮点：支持拖放操作，无需安装Office，跨平台运行",
+      "stars": 38659,
+      "language": "C#",
+      "topics": [
+        "audio-converter",
+        "avalonia",
+        "batch-conversion",
+        "converter",
+        "csharp",
+        "document-converter",
+        "docx-to-pdf",
+        "dotnet",
+        "drag-and-drop",
+        "file-conversion",
+        "file-converter",
+        "heic-converter",
+        "hwp",
+        "hwpx",
+        "image-converter",
+        "linux",
+        "macos",
+        "pdf-converter",
+        "video-converter",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-09-29",
+      "first_date": "2026-10-21",
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23",
+        "2026-12-02",
+        "2026-11-11",
+        "2026-11-06",
+        "2026-11-04",
+        "2026-10-30",
+        "2026-10-26",
+        "2026-10-21"
+      ],
+      "times": 8
+    },
+    {
+      "full_name": "raysan5/raylib",
+      "url": "https://github.com/raysan5/raylib",
+      "description": "A simple and easy-to-use library to enjoy videogames programming",
+      "summary": "学什么：学习 C 语言图形编程，掌握窗口管理、输入处理及渲染管线实现。\n适合谁：适合 C 语言初学者或希望深入理解图形渲染主循环与游戏引擎架构的开发者。\n怎么读：建议从 core 模块的窗口管理与输入处理入手，重点阅读 graphics 模块的渲染主循环。",
+      "stars": 36079,
+      "language": "C",
+      "topics": [
+        "android",
+        "c",
+        "embedded",
+        "esp32",
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "graphics",
+        "iot",
+        "linux",
+        "macos",
+        "opengl",
+        "programming",
+        "raspberry-pi",
+        "raylib",
+        "riscv",
+        "wasm",
+        "webassembly",
+        "win32"
+      ],
+      "categories": [
+        "C"
+      ],
+      "platforms": [
+        "C"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2013-10-24",
+      "first_date": "2026-10-31",
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23",
+        "2026-12-07",
+        "2026-11-17",
+        "2026-10-31"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "DuarteSantos8/openGym",
+      "url": "https://github.com/DuarteSantos8/openGym",
+      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+      "summary": "提供开源的健身房与自重训练追踪功能，支持计划、记录及数据导入。\n适合需要健身追踪、自托管或跨平台（iOS/Android）使用的健身爱好者。\n支持自托管，拥有 iPhone/Apple Watch/Android 原生应用，且近期涨星迅速。",
+      "stars": 27440,
+      "language": "JavaScript",
+      "topics": [
+        "apple-watch",
+        "bodyweight",
+        "docker",
+        "fitness",
+        "fitness-tracker",
+        "gym",
+        "health",
+        "ios",
+        "mcp",
+        "nodejs",
+        "passkeys",
+        "progressive-web-applications",
+        "pwa",
+        "react",
+        "self-hosted",
+        "self-hosting",
+        "vite",
+        "webauthn",
+        "weightlifting",
+        "workout-tracker"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-07-18",
+      "first_date": "2026-10-24",
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23",
+        "2026-12-19",
+        "2026-12-15",
+        "2026-12-07",
+        "2026-12-02",
+        "2026-11-28",
+        "2026-11-24",
+        "2026-11-20",
+        "2026-11-14",
+        "2026-11-10",
+        "2026-11-01",
+        "2026-10-28",
+        "2026-10-24"
+      ],
+      "times": 13
+    },
+    {
+      "full_name": "fmtlib/fmt",
+      "url": "https://github.com/fmtlib/fmt",
+      "description": "A modern formatting library",
+      "summary": "掌握 C++ 模板元编程在字符串处理中的应用，理解如何通过编译期计算实现零开销的格式化输出\n适合有一定 C++ 基础，希望深入理解模板元编程、编译期计算以及追求极致性能优化的中高级开发者\n建议从核心的 format 函数和 formatter 模板特化机制入手，逐步理解其类型推导与格式化逻辑",
+      "stars": 26025,
+      "language": "C++",
+      "topics": [
+        "c-plus-plus",
+        "chrono",
+        "cpp",
+        "cross-platform",
+        "floating-point",
+        "formatting",
+        "multiplatform",
+        "output",
+        "performance",
+        "printf",
+        "ranges",
+        "unicode"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2012-12-07",
+      "first_date": "2026-10-28",
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23",
+        "2026-12-01",
+        "2026-11-11",
+        "2026-10-28"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+      "summary": "在安卓设备上原生运行未修改的 iOS 系统（含 iPadOS、macOS 等）\n适合希望在安卓设备上体验 iOS 系统的用户\n无需 root 权限或模拟器，直接原生运行",
+      "stars": 19225,
+      "language": "C++",
+      "topics": [
+        "android",
+        "homeview",
+        "ios",
+        "ios-on-android",
+        "ipados",
+        "macos",
+        "tvos",
+        "watchos"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-12-09",
+      "first_date": "2026-12-23",
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "l0ng-ai/openidea",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+      "summary": "解决什么：为 60+ 语言提供类似 IntelliJ IDEA 的开发体验，通过 Rust 重构实现极速运行\n适合谁：适合需要代码编辑、调试、Git 和数据库客户端的开发者，追求原生应用的流畅性能\n亮点：基于 Rust/Tauri 构建的原生应用，完美复刻 IntelliJ IDEA 的界面与快捷键",
+      "stars": 16463,
+      "language": "TypeScript",
+      "topics": [
+        "code-editor",
+        "cross-platform",
+        "dap",
+        "database-client",
+        "debugger",
+        "desktop-app",
+        "developer-tools",
+        "git",
+        "http-client",
+        "ide",
+        "intellij",
+        "lsp",
+        "rust",
+        "tauri",
+        "terminal"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-10-21",
+      "first_date": "2026-10-30",
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23",
+        "2026-12-02",
+        "2026-11-03",
+        "2026-10-30"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "infinitered/reactotron",
+      "url": "https://github.com/infinitered/reactotron",
+      "description": "A desktop app for inspecting your React JS and React Native projects. macOS, Linux, and Windows.",
+      "summary": "专为 React JS 和 React Native 项目设计的桌面调试工具\nReact/React Native 开发者用于检查应用状态和性能\n跨平台支持，支持 Redux 和 Redux-Saga 状态管理调试",
+      "stars": 15607,
+      "language": "TypeScript",
+      "topics": [
+        "debugging",
+        "desktop",
+        "react-native",
+        "reactjs",
+        "reactnative",
+        "reactotron",
+        "redux",
+        "redux-saga"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2016-04-15",
+      "first_date": "2026-12-23",
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "PopostAI/popost",
+      "url": "https://github.com/PopostAI/popost",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "summary": "将社交媒体视频和图片链接转换为可编辑项目\n适合需要自动化社交媒体内容创作和视频编辑的用户\n支持本地免费运行，集成 Claude 和 Codex 等多种 AI 代理",
+      "stars": 9089,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "carousel-generator",
+        "claude-code",
+        "codex",
+        "content-creation",
+        "content-repurposing",
+        "image-editing",
+        "image-generation",
+        "instagram",
+        "post-to-code",
+        "social-media",
+        "tiktok",
+        "video-automation",
+        "video-clone",
+        "video-editing",
+        "video-generation",
+        "xiaohongshu",
+        "youtube"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-19",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23",
+        "2026-12-19",
+        "2026-12-15"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "description": "A stupidly fast language for building anything.",
+      "summary": "它是一种用于构建任何事物的快速系统编程语言\n适合需要高性能系统编程或构建 CLI 工具的开发者\n结合代数效应与细化类型，提供极致的系统编程性能",
+      "stars": 4564,
+      "language": "C",
+      "topics": [
+        "algebraic-effects",
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-12-12",
+      "first_date": "2026-12-23",
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "cloudspannerecosystem/spannercg",
+      "url": "https://github.com/cloudspannerecosystem/spannercg",
+      "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+      "summary": "解决什么：为编码代理提供企业级代码库上下文，解决代码理解与导航难题\n适合谁：适合需要处理大型企业代码库的 AI 编码助手及开发者\n亮点：将企业代码库转化为结构化图谱，提升 AI 编码代理的上下文理解能力",
+      "stars": 2565,
+      "language": "TypeScript",
+      "topics": [
+        "code-graph",
+        "code-graphs",
+        "spanner-graph"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-30",
+      "first_date": "2026-12-23",
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "summary": "解决短剧和动态漫画视频生成的成本与效率问题，提供200+可复用模板和一键混剪工作流\n适合使用Claude Code、DeepSeek等AI编码代理的用户，以及需要批量制作爆款短剧和动态漫画的内容创作者\n支持本地免费运行，兼容20+种AI编码代理，能以极低成本生成百万播放量视频",
+      "stars": 2246,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dramabox",
+        "dsh",
+        "dsh-plugin",
+        "ffmpeg",
+        "higgsfield-alternative",
+        "libtv-alternative",
+        "local-first",
+        "mcp",
+        "minimax",
+        "motion-comic",
+        "reelshort",
+        "short-drama",
+        "video-generation"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-14",
+      "first_date": "2026-12-18",
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23",
+        "2026-12-18"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+      "summary": "解决什么：解决大模型代码生成中token消耗过高的问题，通过压缩代码上下文来提升效率\n适合谁：适合需要频繁使用大模型进行代码开发的开发者，特别是关注token成本和效率的场景\n亮点：亮点在于通过纳米级代码压缩技术，显著降低LLM交互的token消耗",
+      "stars": 1839,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "llm",
+        "mcp",
+        "token-efficiency"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-04",
+      "first_date": "2026-12-23",
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "fenwii/OpenHarmony",
+      "url": "https://github.com/fenwii/OpenHarmony",
+      "description": "华为鸿蒙分布式操作系统（Huawei HarmonyOS，纯血鸿蒙Harmony Next ），开源鸿蒙分布式操作系统（ OpenHarmony）开发技术交流，最全鸿蒙技术资料库，手册，指南，共建国产操作系统万物互联新生态。",
+      "summary": "解决什么：提供华为鸿蒙分布式操作系统（OpenHarmony）的开源代码和开发技术交流平台\n适合谁：面向开发者、研究人员和爱好者，用于学习和开发基于鸿蒙操作系统的应用和系统\n亮点：最全的鸿蒙技术资料库和开发社区",
+      "stars": 1413,
+      "language": "C",
+      "topics": [
+        "5g",
+        "ai",
+        "architecture",
+        "development-tools",
+        "harmony",
+        "harmonyos",
+        "harmonyos-next",
+        "hisilicon",
+        "huawei",
+        "iot",
+        "kernel",
+        "linux",
+        "maps",
+        "microkernel",
+        "openharmony",
+        "operating-system",
+        "os",
+        "sensor",
+        "v2x",
+        "wearabledevice"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2020-09-16",
+      "first_date": "2026-10-29",
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23",
+        "2026-11-06",
+        "2026-10-29"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "aglose/apksim",
+      "url": "https://github.com/aglose/apksim",
+      "description": "Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.",
+      "summary": "解决在 Apple Silicon Mac 上运行 Android APK 及 UI 测试无需模拟器、虚拟机或 KVM 的问题\n适合在 Apple Silicon Mac 上进行 Android 开发及 CI/CD 自动化测试的开发者\n亮点是无需模拟器或虚拟机，可在 Docker CI 中单进程运行 APK 和 UI 测试",
+      "stars": 1168,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-emulator",
+        "android-simulator",
+        "android-testing",
+        "apk",
+        "apple-silicon",
+        "ci",
+        "docker",
+        "espresso",
+        "instrumented-tests",
+        "jetpack-compose",
+        "macos",
+        "mcp-server",
+        "robolectric",
+        "screenshot-testing"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-03",
+      "first_date": "2026-12-23",
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "oboard/Harmonios",
+      "url": "https://github.com/oboard/Harmonios",
+      "description": "Open an app. You're in iOS too.",
+      "summary": "解决什么：解决鸿蒙应用在 iOS 环境下无法运行的问题，提供 iOS 模拟体验\n适合谁：适合想要在 iOS 设备上体验鸿蒙应用的开发者或极客用户\n亮点：基于 Rust 开发，近期涨星最快，支持 AOT 编译实现鸿蒙转 iOS 模拟",
+      "stars": 88,
+      "language": "Rust",
+      "topics": [
+        "aot",
+        "harmonyos",
+        "ios",
+        "ohos",
+        "simulator"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-10-24",
+      "first_date": "2026-12-23",
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23"
+      ],
+      "times": 1
+    },
     {
       "full_name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
@@ -1967,63 +2594,6 @@
       "times": 1
     },
     {
-      "full_name": "DuarteSantos8/openGym",
-      "url": "https://github.com/DuarteSantos8/openGym",
-      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
-      "summary": "提供开源的健身房与自重训练追踪功能，支持制定计划、记录训练及分析肌肉训练情况\n适合健身爱好者、自重训练者以及需要自托管健身数据追踪工具的用户\n支持从 Strong/Hevy 等主流应用导入数据，支持 Apple Watch，且近期涨星迅速",
-      "stars": 27015,
-      "language": "JavaScript",
-      "topics": [
-        "apple-watch",
-        "bodyweight",
-        "docker",
-        "fitness",
-        "fitness-tracker",
-        "gym",
-        "health",
-        "ios",
-        "mcp",
-        "nodejs",
-        "passkeys",
-        "progressive-web-applications",
-        "pwa",
-        "react",
-        "self-hosted",
-        "self-hosting",
-        "vite",
-        "webauthn",
-        "weightlifting",
-        "workout-tracker"
-      ],
-      "categories": [
-        "安卓"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-07-18",
-      "first_date": "2026-10-24",
-      "last_date": "2026-12-19",
-      "dates": [
-        "2026-12-19",
-        "2026-12-15",
-        "2026-12-07",
-        "2026-12-02",
-        "2026-11-28",
-        "2026-11-24",
-        "2026-11-20",
-        "2026-11-14",
-        "2026-11-10",
-        "2026-11-01",
-        "2026-10-28",
-        "2026-10-24"
-      ],
-      "times": 12
-    },
-    {
       "full_name": "catchorg/Catch2",
       "url": "https://github.com/catchorg/Catch2",
       "description": "A modern, C++-native, test framework for unit-tests, TDD and BDD - using C++14, C++17 and later (C++11 support is in v2.x branch, and C++03 on the Catch1.x branch)",
@@ -2201,53 +2771,6 @@
         "2026-12-19"
       ],
       "times": 1
-    },
-    {
-      "full_name": "PopostAI/popost",
-      "url": "https://github.com/PopostAI/popost",
-      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-      "summary": "解决什么：使用AI工具重新制作热门视频和图片帖子，将来自TikTok、Instagram等平台的链接转换为可编辑项目\n适合谁：社交媒体创作者、营销人员等希望利用AI自动化内容创作和再利用的用户\n亮点：提供200多种模板和20多种AI代理支持，可本地免费运行",
-      "stars": 5009,
-      "language": "HTML",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-video",
-        "carousel-generator",
-        "claude-code",
-        "codex",
-        "content-creation",
-        "content-repurposing",
-        "image-editing",
-        "image-generation",
-        "instagram",
-        "post-to-code",
-        "social-media",
-        "tiktok",
-        "video-automation",
-        "video-clone",
-        "video-editing",
-        "video-generation",
-        "xiaohongshu",
-        "youtube"
-      ],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-19",
-      "first_date": "2026-12-15",
-      "last_date": "2026-12-19",
-      "dates": [
-        "2026-12-19",
-        "2026-12-15"
-      ],
-      "times": 2
     },
     {
       "full_name": "DeadInternetStudios/unslop-godot",
@@ -2831,54 +3354,6 @@
         "2026-10-25"
       ],
       "times": 9
-    },
-    {
-      "full_name": "nexu-io/opentv",
-      "url": "https://github.com/nexu-io/opentv",
-      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-      "summary": "提供开源的短剧与动态漫画视频生成工具，内置200+可混音模板\n专为Claude Code等AI编码代理打造，适合低成本制作爆款短剧的创作者\n支持本地免费模型，能一键生成百万播放量的爆款短剧",
-      "stars": 1156,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-video",
-        "claude-code",
-        "codex",
-        "deepseek",
-        "deepseek-harness",
-        "dramabox",
-        "dsh",
-        "dsh-plugin",
-        "ffmpeg",
-        "higgsfield-alternative",
-        "libtv-alternative",
-        "local-first",
-        "mcp",
-        "minimax",
-        "motion-comic",
-        "reelshort",
-        "short-drama",
-        "video-generation"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-14",
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-18",
-      "dates": [
-        "2026-12-18"
-      ],
-      "times": 1
     },
     {
       "full_name": "FujiwaraChoki/MoneyPrinterV2",
@@ -6265,53 +6740,6 @@
       "times": 1
     },
     {
-      "full_name": "raysan5/raylib",
-      "url": "https://github.com/raysan5/raylib",
-      "description": "A simple and easy-to-use library to enjoy videogames programming",
-      "summary": "深入理解 C 语言图形渲染管线、跨平台底层实现以及简洁的 API 设计模式\n适合 C 语言初学者进阶、游戏开发爱好者或希望深入理解图形渲染循环的程序员\n建议从 `rcore.c` 中的主循环和 `raudio.c` 入手，逐步理解各模块的初始化与调用逻辑",
-      "stars": 35916,
-      "language": "C",
-      "topics": [
-        "android",
-        "c",
-        "embedded",
-        "esp32",
-        "game-development",
-        "game-engine",
-        "gamedev",
-        "graphics",
-        "iot",
-        "linux",
-        "macos",
-        "opengl",
-        "programming",
-        "raspberry-pi",
-        "raylib",
-        "riscv",
-        "wasm",
-        "webassembly",
-        "win32"
-      ],
-      "categories": [
-        "C"
-      ],
-      "platforms": [
-        "C"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2013-10-24",
-      "first_date": "2026-10-31",
-      "last_date": "2026-12-07",
-      "dates": [
-        "2026-12-07",
-        "2026-11-17",
-        "2026-10-31"
-      ],
-      "times": 3
-    },
-    {
       "full_name": "AvaloniaUI/Avalonia",
       "url": "https://github.com/AvaloniaUI/Avalonia",
       "description": "Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI",
@@ -7785,102 +8213,6 @@
       "times": 3
     },
     {
-      "full_name": "KnifeLemon/Filee",
-      "url": "https://github.com/KnifeLemon/Filee",
-      "description": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
-      "summary": "解决文件格式转换问题，支持263种格式（图片、文档、音视频等）的离线批量转换\n适合需要处理多种格式文件且注重隐私、无需安装Office软件的用户\n支持拖拽操作，完全离线运行且无需Office软件",
-      "stars": 33335,
-      "language": "C#",
-      "topics": [
-        "audio-converter",
-        "avalonia",
-        "batch-conversion",
-        "converter",
-        "csharp",
-        "document-converter",
-        "docx-to-pdf",
-        "dotnet",
-        "drag-and-drop",
-        "file-conversion",
-        "file-converter",
-        "heic-converter",
-        "hwp",
-        "hwpx",
-        "image-converter",
-        "linux",
-        "macos",
-        "pdf-converter",
-        "video-converter",
-        "windows"
-      ],
-      "categories": [
-        "Linux",
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "top",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-09-29",
-      "first_date": "2026-10-21",
-      "last_date": "2026-12-02",
-      "dates": [
-        "2026-12-02",
-        "2026-11-11",
-        "2026-11-06",
-        "2026-11-04",
-        "2026-10-30",
-        "2026-10-26",
-        "2026-10-21"
-      ],
-      "times": 7
-    },
-    {
-      "full_name": "l0ng-ai/openidea",
-      "url": "https://github.com/l0ng-ai/openidea",
-      "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
-      "summary": "解决什么：将 IntelliJ IDEA 风格的 IDE 功能移植到 Rust 构建的高性能原生应用中。\n适合谁：需要 IntelliJ 风格界面和丰富功能的 Windows 开发者。\n亮点：采用 Rust 和 Tauri 技术栈，完美复刻 IntelliJ IDEA 界面与功能，提供极速体验。",
-      "stars": 11801,
-      "language": "TypeScript",
-      "topics": [
-        "code-editor",
-        "cross-platform",
-        "dap",
-        "database-client",
-        "debugger",
-        "desktop-app",
-        "developer-tools",
-        "git",
-        "http-client",
-        "ide",
-        "intellij",
-        "lsp",
-        "rust",
-        "tauri",
-        "terminal"
-      ],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-10-21",
-      "first_date": "2026-10-30",
-      "last_date": "2026-12-02",
-      "dates": [
-        "2026-12-02",
-        "2026-11-03",
-        "2026-10-30"
-      ],
-      "times": 3
-    },
-    {
       "full_name": "niedev/RTranslator",
       "url": "https://github.com/niedev/RTranslator",
       "description": "Open source real-time translation app for Android that runs locally",
@@ -8171,46 +8503,6 @@
         "2026-12-01"
       ],
       "times": 1
-    },
-    {
-      "full_name": "fmtlib/fmt",
-      "url": "https://github.com/fmtlib/fmt",
-      "description": "A modern formatting library",
-      "summary": "学什么：掌握 C++ 模板元编程在字符串处理中的应用，理解编译期计算与零开销抽象的设计思想\n适合谁：适合有一定 C++ 基础，希望深入理解模板编程、编译期优化及高性能库设计的开发者\n怎么读：从 `fmt/core.h` 入手理解核心模板逻辑，再逐步阅读 `format.h` 和 `ostream.h`",
-      "stars": 25998,
-      "language": "C++",
-      "topics": [
-        "c-plus-plus",
-        "chrono",
-        "cpp",
-        "cross-platform",
-        "floating-point",
-        "formatting",
-        "multiplatform",
-        "output",
-        "performance",
-        "printf",
-        "ranges",
-        "unicode"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2012-12-07",
-      "first_date": "2026-10-28",
-      "last_date": "2026-12-01",
-      "dates": [
-        "2026-12-01",
-        "2026-11-11",
-        "2026-10-28"
-      ],
-      "times": 3
     },
     {
       "full_name": "tangency-labs/solidcraft",
@@ -15267,53 +15559,6 @@
         "2026-11-06"
       ],
       "times": 1
-    },
-    {
-      "full_name": "fenwii/OpenHarmony",
-      "url": "https://github.com/fenwii/OpenHarmony",
-      "description": "华为鸿蒙分布式操作系统（Huawei HarmonyOS，纯血鸿蒙Harmony Next ），开源鸿蒙分布式操作系统（ OpenHarmony）开发技术交流，最全鸿蒙技术资料库，手册，指南，共建国产操作系统万物互联新生态。",
-      "summary": "解决什么：提供华为鸿蒙及开源鸿蒙的开发技术交流与最全资料库\n适合谁：适合鸿蒙开发者、物联网设备开发者及国产操作系统共建者\n亮点：拥有最全的鸿蒙技术资料库，涵盖开发指南与生态共建",
-      "stars": 1401,
-      "language": "C",
-      "topics": [
-        "5g",
-        "ai",
-        "architecture",
-        "development-tools",
-        "harmony",
-        "harmonyos",
-        "harmonyos-next",
-        "hisilicon",
-        "huawei",
-        "iot",
-        "kernel",
-        "linux",
-        "maps",
-        "microkernel",
-        "openharmony",
-        "operating-system",
-        "os",
-        "sensor",
-        "v2x",
-        "wearabledevice"
-      ],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "top",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2020-09-16",
-      "first_date": "2026-10-29",
-      "last_date": "2026-11-06",
-      "dates": [
-        "2026-11-06",
-        "2026-10-29"
-      ],
-      "times": 2
     },
     {
       "full_name": "yjid/kensaku",
