@@ -1,8 +1,623 @@
 {
-  "generated_at": "2026-12-23T05:46:05.365551+00:00",
-  "total": 445,
-  "occurrences": 877,
+  "generated_at": "2026-12-24T05:47:40.511496+00:00",
+  "total": 450,
+  "occurrences": 892,
   "projects": [
+    {
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "将多种 AI Agent 装入口袋，实现手机本机运行及远程控制电脑\n适合 Android 用户，特别是需要随时随地运行 AI Agent 或远程操作电脑的开发者\n基于 Flutter 开发，近期涨星极快，支持 DeepSeek 等多种 Agent",
+      "stars": 72999,
+      "language": "Dart",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-10-25",
+      "first_date": "2026-10-30",
+      "last_date": "2026-12-24",
+      "dates": [
+        "2026-12-24",
+        "2026-12-20",
+        "2026-12-16",
+        "2026-12-12",
+        "2026-12-08",
+        "2026-12-04",
+        "2026-11-30",
+        "2026-11-26",
+        "2026-11-22",
+        "2026-11-18",
+        "2026-11-14",
+        "2026-11-10",
+        "2026-11-05",
+        "2026-11-01",
+        "2026-10-30"
+      ],
+      "times": 15
+    },
+    {
+      "full_name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "summary": "解决什么：提供一个开源的 AI 代理工具，可以像 OpenAI Skydive 一样通过语音和屏幕交互与各种 AI 模型进行对话\n适合谁：需要使用 AI 模型进行语音和屏幕交互的 macOS 用户，特别是开发者和技术爱好者\n亮点：目前增长最快的开源 AI 代理工具，支持与任何 AI 模型进行交互",
+      "stars": 41887,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows",
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-12-15",
+      "first_date": "2026-12-16",
+      "last_date": "2026-12-24",
+      "dates": [
+        "2026-12-24",
+        "2026-12-20",
+        "2026-12-16"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "google/googletest",
+      "url": "https://github.com/google/googletest",
+      "description": "GoogleTest - Google Testing and Mocking Framework",
+      "summary": "掌握C++模板元编程与宏的高级用法，理解测试框架的底层设计与依赖注入机制\n适合有一定C++基础，希望深入理解测试框架底层实现原理及工程架构设计的开发者\n建议从 `gtest_main.cc` 入口开始，顺藤摸瓜阅读核心断言与测试运行器模块",
+      "stars": 39927,
+      "language": "C++",
+      "topics": [],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2015-07-28",
+      "first_date": "2026-10-29",
+      "last_date": "2026-12-24",
+      "dates": [
+        "2026-12-24",
+        "2026-12-02",
+        "2026-11-13",
+        "2026-10-29"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "summary": "解决什么：提供极速低延迟的远程桌面连接，支持 Tailscale 和局域网传输\n适合谁：需要高效远程工作或游戏，对延迟敏感的用户\n亮点：极轻量级原生主机程序，实现超低延迟流畅体验",
+      "stars": 15432,
+      "language": "C",
+      "topics": [
+        "hevc",
+        "hyprland",
+        "linux",
+        "low-latency",
+        "macos",
+        "omarchy",
+        "remote-desktop",
+        "screen-sharing",
+        "self-hosted",
+        "tailscale",
+        "virtual-display",
+        "webrtc",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-12-02",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-24",
+      "dates": [
+        "2026-12-24",
+        "2026-12-20",
+        "2026-12-15"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "ptmt/react-native-macos",
+      "url": "https://github.com/ptmt/react-native-macos",
+      "description": "[deprecated in favor of https://microsoft.github.io/react-native-windows/] React Native for macOS is an experimental fork for writing desktop apps using Cocoa",
+      "summary": "解决什么：为 macOS 平台提供 React Native 框架支持以便开发桌面应用程序\n适合谁：需要使用 React Native 技术栈开发 macOS 桌面应用的开发者\n亮点：实验性分支项目，提供在 macOS 上使用 React Native 开发桌面应用的能力",
+      "stars": 11176,
+      "language": "JavaScript",
+      "topics": [],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2015-10-04",
+      "first_date": "2026-12-24",
+      "last_date": "2026-12-24",
+      "dates": [
+        "2026-12-24"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "WebKit/WebKit",
+      "url": "https://github.com/WebKit/WebKit",
+      "description": "Home of the WebKit project, the browser engine used by Safari, Mail, App Store and many other applications on macOS, iOS and Linux.",
+      "summary": "为 macOS、iOS 和 Linux 上的浏览器及其他应用提供网页渲染引擎\n适合浏览器开发者、操作系统开发者及网页渲染技术爱好者\n作为 Safari 的底层引擎，支持多平台且在开源社区中人气极高",
+      "stars": 10469,
+      "language": "JavaScript",
+      "topics": [
+        "browser",
+        "gtk",
+        "ios",
+        "javascript",
+        "macos",
+        "web",
+        "webkit"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2020-12-11",
+      "first_date": "2026-12-24",
+      "last_date": "2026-12-24",
+      "dates": [
+        "2026-12-24"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "summary": "解决什么：将用户提示转化为经过形式化验证的、可直接投入生产的代码\n适合谁：程序员、开发者、需要高质量代码生成和验证的 AI 工具用户\n亮点：将提示转化为形式化验证代码的独特技能库",
+      "stars": 9388,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skill",
+        "agent-tools",
+        "agentic-engineering",
+        "ai-agent-skills",
+        "ai-code-review",
+        "ai-coding-agent",
+        "ai-skills",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex-cli",
+        "codex-skill",
+        "cursor-ai",
+        "formal-methods",
+        "formal-verification",
+        "model-checking",
+        "openai-codex",
+        "property-based-testing",
+        "skill-library",
+        "verification",
+        "windsurf"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-23",
+      "first_date": "2026-11-29",
+      "last_date": "2026-12-24",
+      "dates": [
+        "2026-12-24",
+        "2026-12-20",
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-04",
+        "2026-11-29"
+      ],
+      "times": 6
+    },
+    {
+      "full_name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "summary": "解决什么：提供一个开源的桌面代理工具，通过语音或文本控制桌面，支持 ChatGPT、Gemini Live 等模型，也可离线使用 Ollama 和 Whisper\n适合谁：需要语音或文本控制桌面的用户，特别是开发者和科技爱好者\n亮点：最佳的 OpenAI Skydive 开源替代品，支持多平台和多种 AI 模型",
+      "stars": 7917,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "electron",
+        "gemini-live",
+        "hyprland",
+        "linux",
+        "macos",
+        "ollama",
+        "omarchy",
+        "openai-skydive",
+        "openrouter",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux",
+        "Windows",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-14",
+      "first_date": "2026-12-16",
+      "last_date": "2026-12-24",
+      "dates": [
+        "2026-12-24",
+        "2026-12-20",
+        "2026-12-16"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "mishakorzik/AllHackingTools",
+      "url": "https://github.com/mishakorzik/AllHackingTools",
+      "description": "All-in-One Hacking Tools For Hackers! And more hacking tools! For termux.",
+      "summary": "集成多种黑客工具，解决在安卓 Termux 环境下快速部署和调用各类渗透测试工具的需求\n适合在安卓 Termux 环境下进行渗透测试、CTF 竞赛及网络安全学习的用户\n集成数百种黑客工具，支持一键安装，是 Termux 环境下最全的黑客工具集合",
+      "stars": 6713,
+      "language": "Shell",
+      "topics": [
+        "all-in-one",
+        "bruteforce",
+        "cibersecurity",
+        "ctf-tools",
+        "ddos-attacks",
+        "hacking",
+        "hacking-tool",
+        "packages",
+        "password-attack",
+        "penetration-testing",
+        "programming",
+        "sms-bomber",
+        "termux",
+        "termux-hacking",
+        "termux-tool",
+        "tools",
+        "web-hacking",
+        "wireless-attacks",
+        "xss-attacks",
+        "xss-detection"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2021-05-09",
+      "first_date": "2026-12-24",
+      "last_date": "2026-12-24",
+      "dates": [
+        "2026-12-24"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "summary": "解决什么：利用 Three.js 和 Canvas 复刻 100+ 个病毒式 YouTube 3D 动画风格，实现零成本 AI 视频生成\n适合谁：适合使用 Claude Code、Cursor 等工具的 AI 开发者，以及需要制作无脸 YouTube 视频或产品发布视频的创作者\n亮点：纯代码生成动画，无需昂贵的 AI 视频成本，且可作为 Skill 集成到多种 AI 编程工具中",
+      "stars": 5902,
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex",
+        "codex-skill",
+        "cursor",
+        "data-visualization",
+        "explainer-video",
+        "faceless-youtube",
+        "google-antigravity",
+        "manim",
+        "mcp-server",
+        "motion-graphics",
+        "product-launch",
+        "remotion",
+        "threejs",
+        "video-generation",
+        "webgl",
+        "youtube-automation"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-06",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-24",
+      "dates": [
+        "2026-12-24",
+        "2026-12-20",
+        "2026-12-15"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "richgel999/miniz",
+      "url": "https://github.com/richgel999/miniz",
+      "description": "miniz: Single C source file zlib-replacement library, originally from code.google.com/p/miniz",
+      "summary": "掌握 DEFLATE 压缩算法的核心逻辑及位流处理技巧\n适合希望理解 DEFLATE 压缩标准或需要轻量级压缩库的 C/C++ 开发者\n先阅读公共 API 入口，再深入追踪 DEFLATE 压缩核心逻辑",
+      "stars": 2947,
+      "language": "C++",
+      "topics": [],
+      "categories": [
+        "C"
+      ],
+      "platforms": [
+        "C"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2015-05-21",
+      "first_date": "2026-11-01",
+      "last_date": "2026-12-24",
+      "dates": [
+        "2026-12-24",
+        "2026-12-09",
+        "2026-11-19",
+        "2026-11-01"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "react-native-update/react-native-update",
+      "url": "https://github.com/react-native-update/react-native-update",
+      "description": "🚀 Blazing fast hot updates (OTA) for React Native — Hermes-optimized diff patches, crash rollback, staged rollout. A CodePush alternative for iOS / Android / HarmonyOS.",
+      "summary": "为 React Native 应用提供极速 OTA 热更新及崩溃回滚能力\n适用于 React Native、Expo 及 HarmonyOS 开发者，作为 CodePush 的替代方案\n支持 Hermes 优化的差异补丁、崩溃回滚及分阶段发布",
+      "stars": 1984,
+      "language": "TypeScript",
+      "topics": [
+        "codepush",
+        "codepush-alternative",
+        "expo",
+        "harmonyos",
+        "hermes",
+        "hot-update",
+        "hotfix",
+        "ota",
+        "over-the-air",
+        "react-native"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2016-02-06",
+      "first_date": "2026-12-24",
+      "last_date": "2026-12-24",
+      "dates": [
+        "2026-12-24"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "rustyardorg/rustyard",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "summary": "为 Rust 应用提供免费开源的应用商店与包管理器，并内置 MCP 服务器\nRust 开发者及 AI 代理开发者，用于跨平台管理和安装 Rust 应用\n集成了 MCP 服务器与 REST API，将 AI 代理能力与 Rust 应用生态无缝连接",
+      "stars": 1402,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "app-store",
+        "cli",
+        "cross-platform",
+        "desktop-app",
+        "developer-tools",
+        "iced",
+        "linux",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "openapi",
+        "package-manager",
+        "registry",
+        "rest-api",
+        "rust",
+        "rust-alternatives",
+        "rust-apps",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-14",
+      "first_date": "2026-12-20",
+      "last_date": "2026-12-24",
+      "dates": [
+        "2026-12-24",
+        "2026-12-20"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "thom-heinrich/piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
+      "summary": "该项目旨在通过链接连接 LLM 与任何事物，无需插件、SDK 或供应商批准\n适合希望在不依赖特定供应商的情况下，将 LLM 连接到任何事物的 AI 开发者及自托管用户\n利用 GET 请求作为通用接口，通过链接实现无依赖的 LLM 连接",
+      "stars": 562,
+      "language": "Python",
+      "topics": [
+        "agent-to-agent",
+        "ai-agents",
+        "capability-urls",
+        "hypermedia",
+        "llm",
+        "mcp",
+        "model-context-protocol",
+        "multi-agent",
+        "pcp",
+        "pirate-context-protocol",
+        "python",
+        "self-hosted"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-20",
+      "first_date": "2026-12-24",
+      "last_date": "2026-12-24",
+      "dates": [
+        "2026-12-24"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "lucaslus/LinDo",
+      "url": "https://github.com/lucaslus/LinDo",
+      "description": "LINUX DO 社区多端客户端（直连少折腾）：Android / macOS / Windows / Linux 正式发布，鸿蒙 NEXT 原生版 AppTest 陆续邀请中 | Multi-platform LINUX DO client (Android, Desktop & HarmonyOS NEXT)",
+      "summary": "解决 LINUX DO 社区用户跨平台访问难的问题，提供直连少折腾的客户端\n适合 LINUX DO 社区成员，特别是需要在 Android、桌面端及鸿蒙 NEXT 上使用的用户\n亮点是支持多平台且原生支持鸿蒙 NEXT，近期涨星迅速",
+      "stars": 515,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "compose-multiplatform",
+        "discourse",
+        "harmonyos",
+        "kotlin-multiplatform",
+        "linux",
+        "linuxdo",
+        "macos",
+        "tauri",
+        "windows"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-11-05",
+      "first_date": "2026-12-20",
+      "last_date": "2026-12-24",
+      "dates": [
+        "2026-12-24",
+        "2026-12-20"
+      ],
+      "times": 2
+    },
     {
       "full_name": "KnifeLemon/Filee",
       "url": "https://github.com/KnifeLemon/Filee",
@@ -1833,103 +2448,6 @@
       "times": 1
     },
     {
-      "full_name": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "summary": "解决在手机端运行 DeepSeek 并远程控制电脑的问题\n适合安卓用户及需要在移动设备上使用 AI 并远程操控电脑的开发者\n近期涨星最快，基于 Flutter 实现的 DeepSeek Harness",
-      "stars": 65858,
-      "language": "Dart",
-      "topics": [
-        "ai-agent",
-        "android",
-        "android-app",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-tui",
-        "flutter",
-        "llm"
-      ],
-      "categories": [
-        "安卓",
-        "AI神器"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-10-25",
-      "first_date": "2026-10-30",
-      "last_date": "2026-12-20",
-      "dates": [
-        "2026-12-20",
-        "2026-12-16",
-        "2026-12-12",
-        "2026-12-08",
-        "2026-12-04",
-        "2026-11-30",
-        "2026-11-26",
-        "2026-11-22",
-        "2026-11-18",
-        "2026-11-14",
-        "2026-11-10",
-        "2026-11-05",
-        "2026-11-01",
-        "2026-10-30"
-      ],
-      "times": 14
-    },
-    {
-      "full_name": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "summary": "解决通过语音和屏幕感知控制电脑的问题，是 OpenAI Skydive 的开源替代品\n适合需要在 macOS 上使用语音控制电脑，且支持多种 AI 模型的用户\n作为 OpenAI Skydive 的首选开源替代，支持语音与屏幕交互，适配任意模型",
-      "stars": 34176,
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "desktop-agent",
-        "gemini",
-        "linux",
-        "llm",
-        "macos",
-        "mcp",
-        "open-source",
-        "openai",
-        "screen-agent",
-        "skydive-alternative",
-        "swift",
-        "swiftui",
-        "voice-assistant",
-        "voice-control",
-        "windows"
-      ],
-      "categories": [
-        "Linux",
-        "Windows"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "top",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-12-15",
-      "first_date": "2026-12-16",
-      "last_date": "2026-12-20",
-      "dates": [
-        "2026-12-20",
-        "2026-12-16"
-      ],
-      "times": 2
-    },
-    {
       "full_name": "Flow-Launcher/Flow.Launcher",
       "url": "https://github.com/Flow-Launcher/Flow.Launcher",
       "description": ":mag: Quick file search & app launcher for Windows with community-made plugins",
@@ -2023,47 +2541,6 @@
       "times": 3
     },
     {
-      "full_name": "LewisOrton/tailremote",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-      "summary": "解决什么：提供极速低延迟的远程桌面连接，支持本地部署和通过 Tailscale 及局域网传输\n适合谁：需要高效远程工作或游戏，对延迟敏感的用户，尤其适合使用 Tailscale 的用户\n亮点：极轻量级原生主机程序，实现超低延迟流畅体验",
-      "stars": 11840,
-      "language": "C",
-      "topics": [
-        "hevc",
-        "hyprland",
-        "linux",
-        "low-latency",
-        "macos",
-        "omarchy",
-        "remote-desktop",
-        "screen-sharing",
-        "self-hosted",
-        "tailscale",
-        "virtual-display",
-        "webrtc",
-        "windows"
-      ],
-      "categories": [
-        "Linux",
-        "Windows"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-12-02",
-      "first_date": "2026-12-15",
-      "last_date": "2026-12-20",
-      "dates": [
-        "2026-12-20",
-        "2026-12-15"
-      ],
-      "times": 2
-    },
-    {
       "full_name": "cstack/db_tutorial",
       "url": "https://github.com/cstack/db_tutorial",
       "description": "Writing a sqlite clone from scratch in C",
@@ -2094,56 +2571,6 @@
       "times": 4
     },
     {
-      "full_name": "DeadInternetStudios/100x-engineer-skill",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "summary": "将自然语言提示转化为经过形式验证的生产级代码\n追求代码质量和安全性的开发者，特别是使用 Cursor、Claude Code 等工具的用户\n结合形式化方法与属性测试，确保 AI 生成的代码具备高可靠性与安全性",
-      "stars": 8115,
-      "language": "JavaScript",
-      "topics": [
-        "agent-skill",
-        "agent-tools",
-        "agentic-engineering",
-        "ai-agent-skills",
-        "ai-code-review",
-        "ai-coding-agent",
-        "ai-skills",
-        "claude-code-plugins",
-        "claude-code-skill",
-        "codex-cli",
-        "codex-skill",
-        "cursor-ai",
-        "formal-methods",
-        "formal-verification",
-        "model-checking",
-        "openai-codex",
-        "property-based-testing",
-        "skill-library",
-        "verification",
-        "windsurf"
-      ],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-23",
-      "first_date": "2026-11-29",
-      "last_date": "2026-12-20",
-      "dates": [
-        "2026-12-20",
-        "2026-12-13",
-        "2026-12-09",
-        "2026-12-04",
-        "2026-11-29"
-      ],
-      "times": 5
-    },
-    {
       "full_name": "LibChecker/LibChecker",
       "url": "https://github.com/LibChecker/LibChecker",
       "description": "An app to view libraries used in apps in your device.",
@@ -2172,57 +2599,6 @@
         "2026-12-20"
       ],
       "times": 1
-    },
-    {
-      "full_name": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "summary": "提供跨平台的桌面自动化方案，支持通过语音或文本指令控制电脑\n适合需要桌面自动化、语音控制或寻找 OpenAI Skydive 开源替代品的用户\n支持 ChatGPT 和 Gemini，支持离线运行，是 OpenAI Skydive 的跨平台开源替代品",
-      "stars": 6250,
-      "language": "JavaScript",
-      "topics": [
-        "ai-agent",
-        "chatgpt",
-        "codex",
-        "computer-use",
-        "desktop-agent",
-        "desktop-automation",
-        "electron",
-        "gemini-live",
-        "hyprland",
-        "linux",
-        "macos",
-        "ollama",
-        "omarchy",
-        "openai-skydive",
-        "openrouter",
-        "skydive",
-        "skydive-alternative",
-        "voice-assistant",
-        "voice-control",
-        "windows"
-      ],
-      "categories": [
-        "Linux",
-        "Windows",
-        "AI神器"
-      ],
-      "platforms": [
-        "Linux",
-        "Windows",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-14",
-      "first_date": "2026-12-16",
-      "last_date": "2026-12-20",
-      "dates": [
-        "2026-12-20",
-        "2026-12-16"
-      ],
-      "times": 2
     },
     {
       "full_name": "Chevey339/kelivo",
@@ -2273,103 +2649,6 @@
       "times": 12
     },
     {
-      "full_name": "doorlessai/explainer-video",
-      "url": "https://github.com/doorlessai/explainer-video",
-      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "summary": "解决什么：通过纯 Three.js 和 Canvas 代码重现 100 多个热门 YouTube 3D 动画频道的视觉风格，实现零成本的 AI 视频生成\n适合谁：适合使用 Claude Code、Codex、Antigravity 和 Cursor 等工具进行代码创作的开发者，用于生成高质量动画视频\n亮点：使用纯代码方式模仿知名频道风格，无需额外 AI 成本",
-      "stars": 3999,
-      "language": "HTML",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "code-animation",
-        "codex",
-        "codex-skill",
-        "cursor",
-        "data-visualization",
-        "explainer-video",
-        "faceless-youtube",
-        "google-antigravity",
-        "manim",
-        "mcp-server",
-        "motion-graphics",
-        "product-launch",
-        "remotion",
-        "threejs",
-        "video-generation",
-        "webgl",
-        "youtube-automation"
-      ],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-06",
-      "first_date": "2026-12-15",
-      "last_date": "2026-12-20",
-      "dates": [
-        "2026-12-20",
-        "2026-12-15"
-      ],
-      "times": 2
-    },
-    {
-      "full_name": "rustyardorg/rustyard",
-      "url": "https://github.com/rustyardorg/rustyard",
-      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-      "summary": "解决什么:提供开源的 Rust 应用商店与包管理器，集成 MCP 服务器、REST API 及开放注册表。\n适合谁:适合需要安装、管理和分发 Rust 桌面应用的开发者，以及集成 AI 代理的开发者。\n亮点:将应用商店与 MCP 服务器和 REST API 结合，为 AI 代理提供 Rust 应用管理能力。",
-      "stars": 695,
-      "language": "Rust",
-      "topics": [
-        "ai-agents",
-        "app-store",
-        "cli",
-        "cross-platform",
-        "desktop-app",
-        "developer-tools",
-        "iced",
-        "linux",
-        "macos",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "openapi",
-        "package-manager",
-        "registry",
-        "rest-api",
-        "rust",
-        "rust-alternatives",
-        "rust-apps",
-        "windows"
-      ],
-      "categories": [
-        "Linux",
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "Linux",
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-14",
-      "first_date": "2026-12-20",
-      "last_date": "2026-12-20",
-      "dates": [
-        "2026-12-20"
-      ],
-      "times": 1
-    },
-    {
       "full_name": "hg552/magpie-armor",
       "url": "https://github.com/hg552/magpie-armor",
       "description": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
@@ -2406,42 +2685,6 @@
       "slot": "AI",
       "kind": "search",
       "created_at": "2026-12-10",
-      "first_date": "2026-12-20",
-      "last_date": "2026-12-20",
-      "dates": [
-        "2026-12-20"
-      ],
-      "times": 1
-    },
-    {
-      "full_name": "lucaslus/LinDo",
-      "url": "https://github.com/lucaslus/LinDo",
-      "description": "LINUX DO 社区多端客户端（直连少折腾）：Android / macOS / Windows / Linux 正式发布，鸿蒙 NEXT 原生版 AppTest 陆续邀请中 | Multi-platform LINUX DO client (Android, Desktop & HarmonyOS NEXT)",
-      "summary": "为 LINUX DO 社区提供多端直连客户端，解决跨平台访问问题\n适合 LINUX DO 社区成员及使用 Android、macOS、Windows、Linux 或鸿蒙 NEXT 的用户\n亮点是支持多平台直连且配置简单，并已推出鸿蒙 NEXT 原生版",
-      "stars": 436,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "compose-multiplatform",
-        "discourse",
-        "harmonyos",
-        "kotlin-multiplatform",
-        "linux",
-        "linuxdo",
-        "macos",
-        "tauri",
-        "windows"
-      ],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "top",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-11-05",
       "first_date": "2026-12-20",
       "last_date": "2026-12-20",
       "dates": [
@@ -6253,33 +6496,6 @@
       "times": 5
     },
     {
-      "full_name": "richgel999/miniz",
-      "url": "https://github.com/richgel999/miniz",
-      "description": "miniz: Single C source file zlib-replacement library, originally from code.google.com/p/miniz",
-      "summary": "学什么：学习 deflate 压缩算法的具体实现细节，掌握单文件 C/C++ 库的高效架构设计。\n适合谁：适合想要深入理解 deflate 压缩算法底层原理的 C/C++ 开发者，是入门压缩库源码的绝佳选择。\n怎么读：建议从 `mz_compress` 和 `mz_uncompress` 入手，逐步追踪 `mz_deflate` 和 `mz_inflate` 的实现逻辑。",
-      "stars": 2941,
-      "language": "C++",
-      "topics": [],
-      "categories": [
-        "C"
-      ],
-      "platforms": [
-        "C"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2015-05-21",
-      "first_date": "2026-11-01",
-      "last_date": "2026-12-09",
-      "dates": [
-        "2026-12-09",
-        "2026-11-19",
-        "2026-11-01"
-      ],
-      "times": 3
-    },
-    {
       "full_name": "andrew-babo/muse4ai",
       "url": "https://github.com/andrew-babo/muse4ai",
       "description": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.",
@@ -8184,33 +8400,6 @@
         "2026-12-02"
       ],
       "times": 1
-    },
-    {
-      "full_name": "google/googletest",
-      "url": "https://github.com/google/googletest",
-      "description": "GoogleTest - Google Testing and Mocking Framework",
-      "summary": "学什么：学习 C++ 测试框架的设计与实现，掌握宏定义、断言机制及 Mock 框架的底层原理\n适合谁：适合 C++ 开发者及测试工程师，特别是希望深入了解测试框架底层实现与工程架构的读者\n怎么读：建议先阅读核心断言机制与测试用例结构，再深入 Mock 框架的实现细节",
-      "stars": 39816,
-      "language": "C++",
-      "topics": [],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2015-07-28",
-      "first_date": "2026-10-29",
-      "last_date": "2026-12-02",
-      "dates": [
-        "2026-12-02",
-        "2026-11-13",
-        "2026-10-29"
-      ],
-      "times": 3
     },
     {
       "full_name": "niedev/RTranslator",
