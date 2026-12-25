@@ -1,8 +1,648 @@
 {
-  "generated_at": "2026-12-24T05:47:40.511496+00:00",
-  "total": 450,
-  "occurrences": 892,
+  "generated_at": "2026-12-25T05:38:52.894274+00:00",
+  "total": 454,
+  "occurrences": 907,
   "projects": [
+    {
+      "full_name": "ocornut/imgui",
+      "url": "https://github.com/ocornut/imgui",
+      "description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies",
+      "summary": "深入理解即时模式 GUI 的设计哲学，掌握高性能渲染循环与状态管理的 C++ 实现技巧\n适合希望掌握 GUI 框架架构的 C++ 开发者，尤其是游戏引擎或编辑器工具开发者\n从 imgui.h 接口定义入手，结合 imgui_demo.cpp 的演示代码逐步追踪 imgui.cpp 的核心逻辑",
+      "stars": 77613,
+      "language": "C++",
+      "topics": [
+        "api",
+        "cplusplus",
+        "framework",
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "gui",
+        "imgui",
+        "immediate-gui",
+        "library",
+        "multi-platform",
+        "native",
+        "toolkit",
+        "tools",
+        "ui"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2014-07-21",
+      "first_date": "2026-10-30",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25",
+        "2026-12-05",
+        "2026-11-15",
+        "2026-10-30"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "summary": "利用 AI 实现自主渗透测试与漏洞挖掘\n适合漏洞赏金猎人、渗透测试人员及安全研究人员\n自托管、模型无关，提供基于证据的漏洞报告",
+      "stars": 51843,
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-10-08",
+      "first_date": "2026-11-21",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25",
+        "2026-12-19",
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-04",
+        "2026-11-29",
+        "2026-11-25",
+        "2026-11-21"
+      ],
+      "times": 8
+    },
+    {
+      "full_name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "summary": "为 AI 代理提供轻量级 3D 建模引擎，作为无头 Blender 的独立替代品，支持 B-rep 建模与 MCP 服务器\n适合需要自动化 3D 建模或 CAD 处理的 AI 开发者及机器人项目\n超轻量级纯 Rust 实现，仅 1.2MB，独立于 Blender 的强大 B-rep 建模引擎",
+      "stars": 37711,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-02",
+      "first_date": "2026-12-09",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25",
+        "2026-12-21",
+        "2026-12-17",
+        "2026-12-13",
+        "2026-12-09"
+      ],
+      "times": 5
+    },
+    {
+      "full_name": "Kludex/starlette",
+      "url": "https://github.com/Kludex/starlette",
+      "description": "The little ASGI framework that shines. 🌟",
+      "summary": "学什么：深入理解 ASGI 协议与异步 I/O 模型，掌握中间件链式调用与路由分发的设计精髓\n适合谁：适合希望掌握现代 Python 异步 Web 开发范式，并想深入了解 ASGI 标准落地的进阶开发者\n怎么读：建议先阅读 app.py 和 routing.py，再深入 middleware.py 理解请求处理流程",
+      "stars": 12858,
+      "language": "Python",
+      "topics": [
+        "asgi",
+        "async",
+        "http",
+        "python",
+        "websockets"
+      ],
+      "categories": [
+        "Python"
+      ],
+      "platforms": [
+        "Python"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2018-06-25",
+      "first_date": "2026-10-23",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25",
+        "2026-12-22",
+        "2026-12-21",
+        "2026-12-20",
+        "2026-12-18",
+        "2026-12-17",
+        "2026-12-14",
+        "2026-12-13",
+        "2026-12-12",
+        "2026-12-09",
+        "2026-12-08",
+        "2026-12-06",
+        "2026-12-05",
+        "2026-12-04",
+        "2026-12-02",
+        "2026-12-01",
+        "2026-11-30",
+        "2026-11-27",
+        "2026-11-25",
+        "2026-11-23",
+        "2026-11-22",
+        "2026-11-21",
+        "2026-11-18",
+        "2026-11-15",
+        "2026-11-14",
+        "2026-11-13",
+        "2026-11-12",
+        "2026-11-11",
+        "2026-11-08",
+        "2026-11-07",
+        "2026-11-06",
+        "2026-11-05",
+        "2026-11-03",
+        "2026-10-30",
+        "2026-10-26",
+        "2026-10-25",
+        "2026-10-24",
+        "2026-10-23"
+      ],
+      "times": 38
+    },
+    {
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "summary": "提供无需云端和终端的一站式本地 AI 工作室，支持聊天、图像视频生成及代码编写\n适合追求隐私保护、需要自托管 AI 模型以及使用无限制 AI 内容的用户\n免费开源的桌面端一体化 AI 工作室，支持 Windows 和 Linux，无需 Docker 或终端",
+      "stars": 10311,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai-chat",
+        "ai-studio",
+        "all-in-one",
+        "coding-agent",
+        "desktop-app",
+        "flux",
+        "image-generation",
+        "linux",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "open-source",
+        "privacy",
+        "self-hosted",
+        "stable-diffusion",
+        "uncensored",
+        "uncensored-ai",
+        "video-generation",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-03-24",
+      "first_date": "2026-12-10",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25",
+        "2026-12-10"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "Fmstrat/winapps",
+      "url": "https://github.com/Fmstrat/winapps",
+      "description": "Run Windows apps such as Microsoft Office/Adobe in Linux (Ubuntu/Fedora) and GNOME/KDE as if they were a part of the native OS, including Nautilus integration.",
+      "summary": "在 Linux 系统中无缝运行 Windows 应用程序，解决跨平台兼容难题\n需要在 Linux 下使用 Office 或 Adobe 等专业软件的用户\n提供原生级体验，支持文件管理器集成，让 Windows 应用在 Linux 中如原生般流畅",
+      "stars": 10261,
+      "language": "Shell",
+      "topics": [],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2020-11-07",
+      "first_date": "2026-12-25",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "gsantner/markor",
+      "url": "https://github.com/gsantner/markor",
+      "description": "Text editor - Notes, ToDo & Filemanager (for Android) - Markdown, todo.txt, plaintext, math, ..",
+      "summary": "解决什么：为安卓用户提供轻量级文本编辑与文件管理工具，支持 Markdown、Org-mode 等多种格式\n适合谁：适合需要离线记录笔记、管理任务清单及进行文本编辑的用户\n亮点：支持多种文本格式，界面简洁，完全开源且无广告",
+      "stars": 6630,
+      "language": "Java",
+      "topics": [
+        "android-app",
+        "asciidoc",
+        "clipboard",
+        "csv-reader",
+        "editor",
+        "education",
+        "filemanager",
+        "markdown",
+        "markdown-editor",
+        "org-mode",
+        "org-mode-notes",
+        "orgmode",
+        "plaintext",
+        "school",
+        "syncthing",
+        "task-list",
+        "todo",
+        "todotxt",
+        "university",
+        "zim-wiki"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2017-08-26",
+      "first_date": "2026-12-25",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "summary": "提供构建长期运行、自我改进的自主 AI 代理及代理团队的下一代开源框架\n适合开发者与研究人员构建复杂的多智能体系统及长期自主工作流\n支持自我改进机制，采用 Apache-2.0 协议的下一代开源框架",
+      "stars": 4800,
+      "language": "TypeScript",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-10",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25",
+        "2026-12-15"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "codeWithNitish01/OpenUltron",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+      "summary": "解决什么：为 Windows 和 Android 用户打造免费的语音 AI 助手，可进行对话或通过 Pilot 自动执行任务，注重隐私保护\n适合谁：希望使用本地运行的 AI 助手进行日常任务自动化或语音交互的个人用户\n亮点：基于 OpenJarvis 开源项目，提供免费且离线的 AI 功能，同时确保用户隐私安全",
+      "stars": 3952,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "computer-use",
+        "jarvis",
+        "llm",
+        "local-first",
+        "nemotron",
+        "ollama",
+        "openjarvis",
+        "openrouter",
+        "privacy",
+        "python",
+        "react",
+        "speech-recognition",
+        "ultron",
+        "voice-assistant",
+        "wake-word",
+        "whisper",
+        "windows"
+      ],
+      "categories": [
+        "Windows",
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "Windows",
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-28",
+      "first_date": "2026-12-17",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25",
+        "2026-12-21",
+        "2026-12-17"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+      "summary": "为 AI 代理提供 3D 建模、光照和渲染功能，支持路径追踪\n适合需要 3D 可视化、CAD 建模或路径追踪功能的 AI Agent 开发者\n单文件轻量级设计，无任何外部依赖",
+      "stars": 3894,
+      "language": "Python",
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle",
+        "render",
+        "rendering"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-18",
+      "first_date": "2026-12-21",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25",
+        "2026-12-21"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "Pilipala9919/MarcoMovie",
+      "url": "https://github.com/Pilipala9919/MarcoMovie",
+      "description": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+      "summary": "提供一个跨平台的多端自适应播放器工具，解决用户在不同设备上播放影视资源的统一需求。\n适合需要在鸿蒙 NEXT、iOS、Windows 等多平台播放影视资源的用户。\n支持鸿蒙 NEXT、Apple TV 等众多平台，近期涨星最快，且仅提供工具不含资源。",
+      "stars": 2369,
+      "language": "Java",
+      "topics": [],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-10-26",
+      "first_date": "2026-11-19",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25",
+        "2026-12-21",
+        "2026-12-17",
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-05",
+        "2026-12-01",
+        "2026-11-27",
+        "2026-11-23",
+        "2026-11-19"
+      ],
+      "times": 10
+    },
+    {
+      "full_name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "summary": "提供 Herdr AI Agent 的跨平台 GUI 客户端及框架\n适合需要跨平台 AI Agent 管理工具的开发者及用户\n近期涨星最快的跨平台 GUI 客户端",
+      "stars": 2303,
+      "language": "Go",
+      "topics": [],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-12-24",
+      "first_date": "2026-12-25",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Elaine-Lynn/GenTV",
+      "url": "https://github.com/Elaine-Lynn/GenTV",
+      "description": "给电视换一块没广告的桌面，用手机就能安装、清理预装应用和遥控。Free, open-source ad-free Android TV / Google TV launcher with a phone companion — install, debloat & control your TV from your phone. No PC, no root, no account.",
+      "summary": "解决安卓电视和谷歌电视广告多、预装软件臃肿的问题，提供无广告桌面\n适合拥有安卓电视或谷歌电视，希望通过手机远程管理、清理臃肿软件且无需 Root 的用户\n开源免费，无需电脑或 Root，通过手机即可安装、卸载应用和远程控制电视",
+      "stars": 1618,
+      "language": "Java",
+      "topics": [
+        "ad-free",
+        "adb",
+        "adblock",
+        "android-tv",
+        "android-tv-launcher",
+        "bloatware-removal",
+        "debloat",
+        "google-tv",
+        "launcher",
+        "no-root",
+        "phone-remote",
+        "privacy",
+        "private-dns",
+        "remote-control",
+        "smart-tv",
+        "sony-bravia",
+        "tcl",
+        "tv-box",
+        "tv-launcher",
+        "xiaomi"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-10-28",
+      "first_date": "2026-12-25",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "sherwinvishesh/clara",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "summary": "解决什么：为使用编码代理的软件开发团队提供项目管理工具，通过 Markdown 在仓库中创建看板，用户使用 CLI 和网页版进行交互，代理使用 MCP 协议\n适合谁：需要与 AI 编码代理协作的软件开发团队，适合进行敏捷开发、代码管理和项目规划\n亮点：将 Markdown 与 AI 代理结合的项目管理工具，实现开发流程自动化和协作",
+      "stars": 1418,
+      "language": "TypeScript",
+      "topics": [
+        "agile",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "git-worktree",
+        "kanban",
+        "markdown",
+        "mcp",
+        "model-context-protocol",
+        "project-management",
+        "typescript"
+      ],
+      "categories": [
+        "Linux",
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux",
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-26",
+      "first_date": "2026-12-02",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25",
+        "2026-12-02"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "alibaba/GaiaX",
+      "url": "https://github.com/alibaba/GaiaX",
+      "description": "动态模板引擎是一套轻量化、跨平台、高性能的纯原生移动端卡片渲染动态化解决方案",
+      "summary": "解决移动端卡片渲染动态化问题，提供轻量化、跨平台的高性能原生方案\n适合鸿蒙、Android、iOS 等多平台的移动端开发者\n纯原生渲染结合 CSS/Flexbox，兼顾轻量与高性能",
+      "stars": 1282,
+      "language": "C",
+      "topics": [
+        "android",
+        "cross-platform",
+        "css",
+        "flexbox",
+        "harmony",
+        "harmonyos",
+        "ios",
+        "kotlin",
+        "rust",
+        "swift"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2022-02-08",
+      "first_date": "2026-10-30",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25",
+        "2026-11-07",
+        "2026-10-30"
+      ],
+      "times": 3
+    },
     {
       "full_name": "ccch1mneyyy/dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
@@ -1412,73 +2052,6 @@
       "times": 4
     },
     {
-      "full_name": "Kludex/starlette",
-      "url": "https://github.com/Kludex/starlette",
-      "description": "The little ASGI framework that shines. 🌟",
-      "summary": "学什么：掌握 ASGI 协议底层原理、异步路由匹配机制及中间件链式处理模式\n适合谁：适合熟悉 Python 异步编程，希望理解 ASGI 标准及高性能 Web 框架核心架构的进阶开发者\n怎么读：建议从 `app.py` 入手理解 ASGI 应用启动，再依次阅读 `routing.py` 和 `middleware.py`",
-      "stars": 12853,
-      "language": "Python",
-      "topics": [
-        "asgi",
-        "async",
-        "http",
-        "python",
-        "websockets"
-      ],
-      "categories": [
-        "Python"
-      ],
-      "platforms": [
-        "Python"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2018-06-25",
-      "first_date": "2026-10-23",
-      "last_date": "2026-12-22",
-      "dates": [
-        "2026-12-22",
-        "2026-12-21",
-        "2026-12-20",
-        "2026-12-18",
-        "2026-12-17",
-        "2026-12-14",
-        "2026-12-13",
-        "2026-12-12",
-        "2026-12-09",
-        "2026-12-08",
-        "2026-12-06",
-        "2026-12-05",
-        "2026-12-04",
-        "2026-12-02",
-        "2026-12-01",
-        "2026-11-30",
-        "2026-11-27",
-        "2026-11-25",
-        "2026-11-23",
-        "2026-11-22",
-        "2026-11-21",
-        "2026-11-18",
-        "2026-11-15",
-        "2026-11-14",
-        "2026-11-13",
-        "2026-11-12",
-        "2026-11-11",
-        "2026-11-08",
-        "2026-11-07",
-        "2026-11-06",
-        "2026-11-05",
-        "2026-11-03",
-        "2026-10-30",
-        "2026-10-26",
-        "2026-10-25",
-        "2026-10-24",
-        "2026-10-23"
-      ],
-      "times": 37
-    },
-    {
       "full_name": "reqable/reqable-app",
       "url": "https://github.com/reqable/reqable-app",
       "description": "Reqable issue track repo",
@@ -1958,45 +2531,6 @@
       "times": 15
     },
     {
-      "full_name": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "summary": "为 AI 代理提供轻量级 3D 建模引擎，作为无头 Blender 的独立替代方案\n适合需要为 AI 代理提供 3D 建模能力的开发者或 CLI 工具用户\n超轻量 1.2MB 纯 Rust 实现，支持 B-rep 建模与 MCP 服务器",
-      "stars": 34329,
-      "language": "Rust",
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
-        "mcp",
-        "rust",
-        "step"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-02",
-      "first_date": "2026-12-09",
-      "last_date": "2026-12-21",
-      "dates": [
-        "2026-12-21",
-        "2026-12-17",
-        "2026-12-13",
-        "2026-12-09"
-      ],
-      "times": 4
-    },
-    {
       "full_name": "heydamir/unslop",
       "url": "https://github.com/heydamir/unslop",
       "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
@@ -2277,125 +2811,6 @@
         "2026-12-17"
       ],
       "times": 2
-    },
-    {
-      "full_name": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.",
-      "summary": "为 AI 代理提供轻量级的 3D 建模、光照及路径追踪功能\n面向需要处理 3D 场景和渲染的 AI Agent 开发者\n单文件无依赖，支持快速布尔运算且无内存泄漏",
-      "stars": 2484,
-      "language": "Python",
-      "topics": [
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools",
-        "mcp",
-        "path-tracing",
-        "rattle",
-        "render",
-        "rendering"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-18",
-      "first_date": "2026-12-21",
-      "last_date": "2026-12-21",
-      "dates": [
-        "2026-12-21"
-      ],
-      "times": 1
-    },
-    {
-      "full_name": "codeWithNitish01/OpenUltron",
-      "url": "https://github.com/codeWithNitish01/OpenUltron",
-      "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
-      "summary": "解决什么：为 PC 打造个人语音 AI 助手，支持本地唤醒词和隐私保护\n适合谁：适合希望在 Windows 上拥有本地、隐私友好型 AI 助手的个人用户\n亮点：结合免费云端大脑与本地 Ollama 回退，拥有独特的神经球 HUD 界面",
-      "stars": 2383,
-      "language": "Python",
-      "topics": [
-        "ai-assistant",
-        "jarvis",
-        "llm",
-        "local-first",
-        "nemotron",
-        "ollama",
-        "openjarvis",
-        "openrouter",
-        "privacy",
-        "python",
-        "react",
-        "speech-recognition",
-        "ultron",
-        "voice-assistant",
-        "wake-word",
-        "whisper",
-        "windows"
-      ],
-      "categories": [
-        "Windows",
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "Windows",
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-28",
-      "first_date": "2026-12-17",
-      "last_date": "2026-12-21",
-      "dates": [
-        "2026-12-21",
-        "2026-12-17"
-      ],
-      "times": 2
-    },
-    {
-      "full_name": "Pilipala9919/MarcoMovie",
-      "url": "https://github.com/Pilipala9919/MarcoMovie",
-      "description": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-      "summary": "提供一个跨平台的多端自适应视频播放工具\n适合需要在 Android、iOS、鸿蒙 NEXT 等多设备上统一播放视频的用户\n支持鸿蒙 NEXT 等多平台，近期涨星最快",
-      "stars": 2272,
-      "language": "Java",
-      "topics": [],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-10-26",
-      "first_date": "2026-11-19",
-      "last_date": "2026-12-21",
-      "dates": [
-        "2026-12-21",
-        "2026-12-17",
-        "2026-12-13",
-        "2026-12-09",
-        "2026-12-05",
-        "2026-12-01",
-        "2026-11-27",
-        "2026-11-23",
-        "2026-11-19"
-      ],
-      "times": 9
     },
     {
       "full_name": "KrisWuli006/k-graph-saas",
@@ -2737,58 +3152,6 @@
         "2026-12-19"
       ],
       "times": 1
-    },
-    {
-      "full_name": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "summary": "解决什么：一个自托管的人工智能自动渗透测试系统，支持多种模型，提供有证据支持的测试结果\n适合谁：网络安全专业人员、渗透测试团队、需要自动化安全测试的开发者\n亮点：模型无关的通用渗透测试平台，社区驱动，快速发展的热门项目",
-      "stars": 46272,
-      "language": "Go",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "artex",
-        "autonomous-agents",
-        "bug-bounty",
-        "docker",
-        "golang",
-        "linux",
-        "llm",
-        "mcp",
-        "nextjs",
-        "penetration-testing",
-        "pentest",
-        "postgresql",
-        "rea",
-        "red-team",
-        "security",
-        "security-automation",
-        "sqlite",
-        "typescript"
-      ],
-      "categories": [
-        "Linux"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-10-08",
-      "first_date": "2026-11-21",
-      "last_date": "2026-12-19",
-      "dates": [
-        "2026-12-19",
-        "2026-12-13",
-        "2026-12-09",
-        "2026-12-04",
-        "2026-11-29",
-        "2026-11-25",
-        "2026-11-21"
-      ],
-      "times": 7
     },
     {
       "full_name": "gitleaks/gitleaks",
@@ -4503,42 +4866,6 @@
       "times": 1
     },
     {
-      "full_name": "future-agi/omega",
-      "url": "https://github.com/future-agi/omega",
-      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "summary": "解决什么：构建长生存期、自我改进的自主AI代理和代理团队的开源框架\n适合谁：AI开发者或研究人员，用于创建复杂的、协作的智能代理系统\n亮点：下一代开源框架，支持长期运行和自我改进的AI代理团队",
-      "stars": 814,
-      "language": "TypeScript",
-      "topics": [
-        "agent-framework",
-        "ai-agents",
-        "autonomous-agents",
-        "mcp",
-        "multi-agent",
-        "open-source",
-        "python",
-        "typescript"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-10",
-      "first_date": "2026-12-15",
-      "last_date": "2026-12-15",
-      "dates": [
-        "2026-12-15"
-      ],
-      "times": 1
-    },
-    {
       "full_name": "t8y2/dbx",
       "url": "https://github.com/t8y2/dbx",
       "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
@@ -5996,53 +6323,6 @@
       "slot": "安卓",
       "kind": "search",
       "created_at": "2025-03-11",
-      "first_date": "2026-12-10",
-      "last_date": "2026-12-10",
-      "dates": [
-        "2026-12-10"
-      ],
-      "times": 1
-    },
-    {
-      "full_name": "PurpleDoubleD/locally-uncensored",
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "summary": "解决本地 AI 工作室配置繁琐的问题，提供集聊天、绘图、视频生成及代码辅助于一体的桌面端一站式解决方案\n适合需要在 Windows 或 Linux 桌面端本地部署各类 AI 功能（如聊天、绘图、编程）且注重隐私和易用性的用户\n无需 Docker 或终端，完全本地运行且免费开源，近期涨星迅速，是集成多种 AI 能力的无限制桌面应用",
-      "stars": 6915,
-      "language": "TypeScript",
-      "topics": [
-        "agent",
-        "ai-chat",
-        "ai-studio",
-        "all-in-one",
-        "coding-agent",
-        "desktop-app",
-        "flux",
-        "image-generation",
-        "linux",
-        "llm",
-        "local-ai",
-        "local-llm",
-        "open-source",
-        "privacy",
-        "self-hosted",
-        "stable-diffusion",
-        "uncensored",
-        "uncensored-ai",
-        "video-generation",
-        "windows"
-      ],
-      "categories": [
-        "Linux",
-        "Windows"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-03-24",
       "first_date": "2026-12-10",
       "last_date": "2026-12-10",
       "dates": [
@@ -7875,49 +8155,6 @@
       "times": 1
     },
     {
-      "full_name": "ocornut/imgui",
-      "url": "https://github.com/ocornut/imgui",
-      "description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies",
-      "summary": "学什么：理解即时模式GUI渲染循环和状态管理的实现方式，学习C++中高性能GUI框架的设计技巧\n适合谁：有一定C++基础，对GUI编程和渲染循环感兴趣的开发者，适合想深入理解底层实现的读者\n怎么读：从ImGui::NewFrame到ImGui::Render的核心函数入手，逐步分析事件处理和绘制逻辑",
-      "stars": 77373,
-      "language": "C++",
-      "topics": [
-        "api",
-        "cplusplus",
-        "framework",
-        "game-development",
-        "game-engine",
-        "gamedev",
-        "gui",
-        "imgui",
-        "immediate-gui",
-        "library",
-        "multi-platform",
-        "native",
-        "toolkit",
-        "tools",
-        "ui"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2014-07-21",
-      "first_date": "2026-10-30",
-      "last_date": "2026-12-05",
-      "dates": [
-        "2026-12-05",
-        "2026-11-15",
-        "2026-10-30"
-      ],
-      "times": 3
-    },
-    {
       "full_name": "httpie/cli",
       "url": "https://github.com/httpie/cli",
       "description": "🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.",
@@ -8523,50 +8760,6 @@
       "slot": "Linux",
       "kind": "search",
       "created_at": "2026-09-05",
-      "first_date": "2026-12-02",
-      "last_date": "2026-12-02",
-      "dates": [
-        "2026-12-02"
-      ],
-      "times": 1
-    },
-    {
-      "full_name": "sherwinvishesh/clara",
-      "url": "https://github.com/sherwinvishesh/clara",
-      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-      "summary": "解决什么：为使用编码代理的软件开发团队提供项目管理工具，通过 Markdown 在仓库中创建看板，用户使用 CLI 和网页版进行交互，代理使用 MCP 协议\n适合谁：需要与 AI 编码代理协同工作的软件开发团队，特别是采用敏捷开发流程和 Git 工作树的项目\n亮点：将项目管理与 AI 代理无缝集成，通过 Markdown 和 MCP 协议实现高效协作",
-      "stars": 741,
-      "language": "TypeScript",
-      "topics": [
-        "agile",
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "git-worktree",
-        "kanban",
-        "markdown",
-        "mcp",
-        "model-context-protocol",
-        "project-management",
-        "typescript"
-      ],
-      "categories": [
-        "Linux",
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "Linux",
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-26",
       "first_date": "2026-12-02",
       "last_date": "2026-12-02",
       "dates": [
@@ -15387,43 +15580,6 @@
         "2026-11-07"
       ],
       "times": 1
-    },
-    {
-      "full_name": "alibaba/GaiaX",
-      "url": "https://github.com/alibaba/GaiaX",
-      "description": "动态模板引擎是一套轻量化、跨平台、高性能的纯原生移动端卡片渲染动态化解决方案",
-      "summary": "解决移动端卡片渲染的动态化需求，提供轻量级、高性能的跨平台原生渲染方案\n适合需要跨平台动态化开发、追求原生性能的移动端开发者\n纯原生渲染结合CSS/Flexbox，支持Android、iOS及鸿蒙生态",
-      "stars": 1284,
-      "language": "C",
-      "topics": [
-        "android",
-        "cross-platform",
-        "css",
-        "flexbox",
-        "harmony",
-        "harmonyos",
-        "ios",
-        "kotlin",
-        "rust",
-        "swift"
-      ],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "top",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2022-02-08",
-      "first_date": "2026-10-30",
-      "last_date": "2026-11-07",
-      "dates": [
-        "2026-11-07",
-        "2026-10-30"
-      ],
-      "times": 2
     },
     {
       "full_name": "d2r-mobile/d2r-mobile",
