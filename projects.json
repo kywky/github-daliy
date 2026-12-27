@@ -1,8 +1,597 @@
 {
-  "generated_at": "2026-12-26T05:36:41.902244+00:00",
-  "total": 460,
-  "occurrences": 922,
+  "generated_at": "2026-12-27T05:21:33.046351+00:00",
+  "total": 465,
+  "occurrences": 937,
   "projects": [
+    {
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "summary": "解决传统 Windows 任务管理器界面陈旧的问题，提供现代化的进程监控与管理体验。\n适合追求高效系统监控与管理的 Windows 用户，特别是对 Rust 和现代化界面有要求的开发者。\n采用 Rust 和 GPUI Kit 打造，是近期涨星最快的 Windows 任务管理器项目。",
+      "stars": 38910,
+      "language": "Rust",
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-10-12",
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-27",
+      "dates": [
+        "2026-12-27",
+        "2026-12-22",
+        "2026-12-18",
+        "2026-12-14",
+        "2026-12-10",
+        "2026-12-06"
+      ],
+      "times": 6
+    },
+    {
+      "full_name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+      "summary": "在 Android 设备上原生运行未修改的 iOS 系统，支持 iPadOS、macOS、watchOS 和 tvOS\n适合想要在 Android 设备上体验 iOS 系统或运行 iOS 应用的用户\n无需 root 或模拟器，直接在 Android 上原生运行 iOS",
+      "stars": 21695,
+      "language": "C++",
+      "topics": [
+        "android",
+        "homeview",
+        "ios",
+        "ios-on-android",
+        "ipados",
+        "macos",
+        "tvos",
+        "watchos"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-12-09",
+      "first_date": "2026-12-23",
+      "last_date": "2026-12-27",
+      "dates": [
+        "2026-12-27",
+        "2026-12-23"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "description": "A stupidly fast language for building anything.",
+      "summary": "提供一种极其快速且通用的编程语言，用于构建各类应用。\n适合追求极致性能和类型安全的开发者，用于构建系统工具或应用。\n采用 C 语言实现，支持精炼类型，性能极其出色且近期涨星最快。",
+      "stars": 14104,
+      "language": "C",
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-12-12",
+      "first_date": "2026-12-23",
+      "last_date": "2026-12-27",
+      "dates": [
+        "2026-12-27",
+        "2026-12-23"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "PopostAI/popost",
+      "url": "https://github.com/PopostAI/popost",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "summary": "利用 AI 代理将多平台链接重制为可编辑的视频或图片项目\n适合需要快速重制或生成社交媒体内容（如小红书、TikTok）的用户\n本地免费运行，内置 200+ 模板和 20+ AI 代理",
+      "stars": 11825,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "carousel-generator",
+        "claude-code",
+        "codex",
+        "content-creation",
+        "content-repurposing",
+        "image-editing",
+        "image-generation",
+        "instagram",
+        "post-to-code",
+        "social-media",
+        "tiktok",
+        "video-automation",
+        "video-clone",
+        "video-editing",
+        "video-generation",
+        "xiaohongshu",
+        "youtube"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-19",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-27",
+      "dates": [
+        "2026-12-27",
+        "2026-12-23",
+        "2026-12-19",
+        "2026-12-15"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "Vencord/Vesktop",
+      "url": "https://github.com/Vencord/Vesktop",
+      "description": "Vesktop is a custom Discord App aiming to give you better performance and improve linux support",
+      "summary": "解决 Discord 在 Linux 平台性能不佳及兼容性差的问题，提供更流畅的体验\n适合 Linux 用户使用 Discord，特别是追求更好性能和体验的用户\n专为 Linux 优化的 Discord 客户端，显著提升性能与兼容性",
+      "stars": 8739,
+      "language": "TypeScript",
+      "topics": [],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2023-03-29",
+      "first_date": "2026-12-27",
+      "last_date": "2026-12-27",
+      "dates": [
+        "2026-12-27"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+      "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+      "summary": "在 Windows 任务栏实时显示无线外设（鼠标、键盘等）的电池电量，无需安装厂商软件\n适合拥有多种无线外设（如罗技、雷蛇等）并希望在不安装冗余软件的情况下监控电量的 Windows 用户\n轻量级托盘应用，支持主流品牌设备，无需厂商驱动",
+      "stars": 8712,
+      "language": "C++",
+      "topics": [
+        "krispy-tools"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-11-16",
+      "first_date": "2026-11-18",
+      "last_date": "2026-12-27",
+      "dates": [
+        "2026-12-27",
+        "2026-11-18"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "InukaAsith/TwinDesk",
+      "url": "https://github.com/InukaAsith/TwinDesk",
+      "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "summary": "解决多操作系统设备间屏幕、文件、剪贴板及输入设备的无缝共享问题\n适合拥有多台电脑和手机，希望实现统一桌面管理、提升跨平台工作效率的用户\n免费开源，无需账号或云端，支持多平台 P2P 直连",
+      "stars": 7957,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "apple-ecosystem",
+        "connect",
+        "electron",
+        "file-sharing",
+        "intel-unison-alternative",
+        "ios",
+        "ios-windows",
+        "kde-connect-alternative",
+        "kvm",
+        "linux",
+        "macbook",
+        "macos",
+        "mouse-sharing",
+        "phone-link-alternative",
+        "productivity",
+        "screen-sharing",
+        "sidecar-alternative",
+        "synergy-alternative",
+        "windows"
+      ],
+      "categories": [
+        "安卓",
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-10-14",
+      "first_date": "2026-11-01",
+      "last_date": "2026-12-27",
+      "dates": [
+        "2026-12-27",
+        "2026-11-01"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "Neargye/magic_enum",
+      "url": "https://github.com/Neargye/magic_enum",
+      "description": "Static reflection for enums (to string, from string, iteration) for modern C++, work with any enum type without any macro or boilerplate code",
+      "summary": "学什么：掌握 C++ 模板元编程与编译期计算，深入理解 SFINAE 技术在库开发中的应用\n适合谁：适合有一定 C++ 基础，想进阶学习模板元编程和编译期反射的开发者\n怎么读：建议从核心的模板特化和类型萃取实现入手，逐步理解字符串转换的编译期逻辑",
+      "stars": 6268,
+      "language": "C++",
+      "topics": [
+        "c-plus-plus",
+        "c-plus-plus-17",
+        "cplusplus",
+        "cplusplus-17",
+        "cpp",
+        "cpp17",
+        "enum",
+        "enum-to-string",
+        "header-only",
+        "metaprogramming",
+        "no-dependencies",
+        "reflection",
+        "serialization",
+        "single-file",
+        "string-to-enum"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2019-03-30",
+      "first_date": "2026-11-01",
+      "last_date": "2026-12-27",
+      "dates": [
+        "2026-12-27",
+        "2026-12-07",
+        "2026-11-17",
+        "2026-11-01"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "antirez/sds",
+      "url": "https://github.com/antirez/sds",
+      "description": "Simple Dynamic Strings library for C",
+      "summary": "学什么：深入理解 C 语言底层内存管理与动态数组实现，掌握字符串扩容与缓冲区操作技巧\n适合谁：适合想掌握 C 语言内存管理精髓、理解 Redis 数据结构底层实现的开发者\n怎么读：先阅读 sds.h 了解数据结构定义，再阅读 sds.c 理解内存分配与扩容逻辑",
+      "stars": 5615,
+      "language": "C",
+      "topics": [],
+      "categories": [
+        "C"
+      ],
+      "platforms": [
+        "C"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2014-02-06",
+      "first_date": "2026-10-21",
+      "last_date": "2026-12-27",
+      "dates": [
+        "2026-12-27",
+        "2026-12-11",
+        "2026-11-21",
+        "2026-11-03",
+        "2026-10-21"
+      ],
+      "times": 5
+    },
+    {
+      "full_name": "Chevey339/kelivo",
+      "url": "https://github.com/Chevey339/kelivo",
+      "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
+      "summary": "为 Flutter 开发者提供跨平台的大语言模型聊天客户端，支持移动端和桌面端统一体验\n适合希望在 HarmonyOS、Android 或 iOS 等多平台上使用 LLM 服务的开发者或个人用户\n基于 Flutter 的跨平台 LLM 聊天客户端，近期涨星迅速，支持移动与桌面端",
+      "stars": 5204,
+      "language": "Dart",
+      "topics": [
+        "ai",
+        "android",
+        "chatbot",
+        "chatbox",
+        "flutter",
+        "flutter-apps",
+        "harmony",
+        "harmonyos",
+        "ios",
+        "llm",
+        "openharmony"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2025-08-29",
+      "first_date": "2026-10-28",
+      "last_date": "2026-12-27",
+      "dates": [
+        "2026-12-27",
+        "2026-12-20",
+        "2026-12-16",
+        "2026-12-12",
+        "2026-12-08",
+        "2026-12-04",
+        "2026-11-30",
+        "2026-11-26",
+        "2026-11-22",
+        "2026-11-18",
+        "2026-11-14",
+        "2026-11-10",
+        "2026-10-28"
+      ],
+      "times": 13
+    },
+    {
+      "full_name": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+      "summary": "解决代码转视频生成中 token 消耗过高的问题，实现高效生成\n适合需要快速生成视频演示的开发者，特别是使用 Claude Code 等工具以节省 token 的用户\n专注于极致的 token 效率，实现超低成本的代码转视频生成",
+      "stars": 3796,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "code2video",
+        "codex",
+        "coding-agents",
+        "harness-engineering",
+        "llm",
+        "mcp",
+        "token-efficiency"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-04",
+      "first_date": "2026-12-23",
+      "last_date": "2026-12-27",
+      "dates": [
+        "2026-12-27",
+        "2026-12-23"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "summary": "解决什么：为 AI 代理提供自主操作系统环境，使其能够在本地计算机上执行复杂任务。\n适合谁：适合构建家庭实验室、自托管 AI 工作流或管理迷你 PC 的技术爱好者和开发者。\n亮点：专为 AI 代理设计的操作系统，支持 Claude Code 等工具实现自动化计算机操作。",
+      "stars": 1398,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "autoinstall",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "homelab",
+        "mini-pc",
+        "self-hosted",
+        "t3-code",
+        "ubuntu"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-21",
+      "first_date": "2026-12-27",
+      "last_date": "2026-12-27",
+      "dates": [
+        "2026-12-27"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "GoogleCloudPlatform/knowledge-compiler",
+      "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
+      "description": "Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
+      "summary": "解决什么：将代码、文档、聊天记录等编译成 OKF Markdown 维基和 3D WebGL 图形，为 AI 编码代理提供持久本地记忆\n适合谁：需要 AI 编码代理持续记忆和知识管理的开发者或研究人员\n亮点：将多种文档编译成统一格式，为 AI 代理提供持久本地记忆",
+      "stars": 922,
+      "language": "Python",
+      "topics": [
+        "agent-memory",
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "gemini-cli",
+        "knowledge-base",
+        "knowledge-graph",
+        "llm-wiki",
+        "markdown",
+        "obsidian",
+        "okf",
+        "open-knowledge-format",
+        "python",
+        "webgl",
+        "wikiskill"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-04",
+      "first_date": "2026-12-27",
+      "last_date": "2026-12-27",
+      "dates": [
+        "2026-12-27"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Cli-red/autogen",
+      "url": "https://github.com/Cli-red/autogen",
+      "description": "Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation frameworks, customizable workflow graphs, and automated code execution.",
+      "summary": "解决什么：这是一个用于 Windows 平台的多智能体 LLM 工作流代码生成工具，支持对话框架、自定义工作流图和自动代码执行\n适合谁：适合需要在 Windows 上开发多智能体 LLM 应用、RAG 系统或进行复杂工作流编排的开发者\n亮点：基于 Rust 开发，提供可视化 UI，并支持 LangChain、CrewAI 等多种主流 AI 框架集成",
+      "stars": 424,
+      "language": "Rust",
+      "topics": [
+        "a2a",
+        "agents",
+        "autogen",
+        "autogen-alternative",
+        "autogen-complete",
+        "autogen-desktop",
+        "autogen-features",
+        "autogen-portable",
+        "autogen-premium",
+        "autogen-review",
+        "autogen-tutorial",
+        "autogen-ultimate",
+        "crewai",
+        "ffmpeg",
+        "foundry",
+        "langchain",
+        "llms",
+        "rag",
+        "swagger-autogen",
+        "ui"
+      ],
+      "categories": [
+        "Linux",
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-22",
+      "first_date": "2026-12-27",
+      "last_date": "2026-12-27",
+      "dates": [
+        "2026-12-27"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "chongyangzhang92-hub/codex-go",
+      "url": "https://github.com/chongyangzhang92-hub/codex-go",
+      "description": "Run Codex CLI on Android. Get Skydive-style live screen sharing and voice control with any supported model. No ChatGPT sign-in required. Let an AI agent use apps on virtual screens while you keep using your phone. Watch the 20-second Taobao demo with captions in 9 languages.",
+      "summary": "在 Android 上运行 Codex CLI，让 AI 代理在虚拟屏幕中操作应用，无需 ChatGPT 登录\n适合需要在 Android 上使用 AI 代理进行自动化操作或语音控制的用户\n支持多种 AI 模型，具备 Skydive 风格的实时屏幕共享与语音控制功能",
+      "stars": 162,
+      "language": "Kotlin",
+      "topics": [
+        "ai-agent",
+        "android",
+        "automation",
+        "byok",
+        "claude",
+        "codex",
+        "codex-cli",
+        "deepseek",
+        "gemini",
+        "harmonyos",
+        "ios",
+        "kotlin",
+        "mcp",
+        "mobile-agent",
+        "ollama",
+        "open-source",
+        "rust",
+        "shizuku",
+        "virtual-display",
+        "voice-agent"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-11-21",
+      "first_date": "2026-12-27",
+      "last_date": "2026-12-27",
+      "dates": [
+        "2026-12-27"
+      ],
+      "times": 1
+    },
     {
       "full_name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
@@ -2083,40 +2672,6 @@
       "times": 4
     },
     {
-      "full_name": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-      "summary": "在安卓设备上原生运行未修改的 iOS 系统（含 iPadOS、macOS 等）\n适合希望在安卓设备上体验 iOS 系统的用户\n无需 root 权限或模拟器，直接原生运行",
-      "stars": 19225,
-      "language": "C++",
-      "topics": [
-        "android",
-        "homeview",
-        "ios",
-        "ios-on-android",
-        "ipados",
-        "macos",
-        "tvos",
-        "watchos"
-      ],
-      "categories": [
-        "安卓"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "top",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-12-09",
-      "first_date": "2026-12-23",
-      "last_date": "2026-12-23",
-      "dates": [
-        "2026-12-23"
-      ],
-      "times": 1
-    },
-    {
       "full_name": "l0ng-ai/openidea",
       "url": "https://github.com/l0ng-ai/openidea",
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
@@ -2188,87 +2743,6 @@
       "slot": "Linux",
       "kind": "search",
       "created_at": "2016-04-15",
-      "first_date": "2026-12-23",
-      "last_date": "2026-12-23",
-      "dates": [
-        "2026-12-23"
-      ],
-      "times": 1
-    },
-    {
-      "full_name": "PopostAI/popost",
-      "url": "https://github.com/PopostAI/popost",
-      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-      "summary": "将社交媒体视频和图片链接转换为可编辑项目\n适合需要自动化社交媒体内容创作和视频编辑的用户\n支持本地免费运行，集成 Claude 和 Codex 等多种 AI 代理",
-      "stars": 9089,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-video",
-        "carousel-generator",
-        "claude-code",
-        "codex",
-        "content-creation",
-        "content-repurposing",
-        "image-editing",
-        "image-generation",
-        "instagram",
-        "post-to-code",
-        "social-media",
-        "tiktok",
-        "video-automation",
-        "video-clone",
-        "video-editing",
-        "video-generation",
-        "xiaohongshu",
-        "youtube"
-      ],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-19",
-      "first_date": "2026-12-15",
-      "last_date": "2026-12-23",
-      "dates": [
-        "2026-12-23",
-        "2026-12-19",
-        "2026-12-15"
-      ],
-      "times": 3
-    },
-    {
-      "full_name": "anomalyco/blood",
-      "url": "https://github.com/anomalyco/blood",
-      "description": "A stupidly fast language for building anything.",
-      "summary": "它是一种用于构建任何事物的快速系统编程语言\n适合需要高性能系统编程或构建 CLI 工具的开发者\n结合代数效应与细化类型，提供极致的系统编程性能",
-      "stars": 4564,
-      "language": "C",
-      "topics": [
-        "algebraic-effects",
-        "blood",
-        "cli",
-        "compiler",
-        "programming-language",
-        "refinement-types",
-        "systems-programming"
-      ],
-      "categories": [
-        "Linux"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-12-12",
       "first_date": "2026-12-23",
       "last_date": "2026-12-23",
       "dates": [
@@ -2352,41 +2826,6 @@
         "2026-12-18"
       ],
       "times": 2
-    },
-    {
-      "full_name": "NVlabs/nanolize",
-      "url": "https://github.com/NVlabs/nanolize",
-      "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
-      "summary": "解决什么：解决大模型代码生成中token消耗过高的问题，通过压缩代码上下文来提升效率\n适合谁：适合需要频繁使用大模型进行代码开发的开发者，特别是关注token成本和效率的场景\n亮点：亮点在于通过纳米级代码压缩技术，显著降低LLM交互的token消耗",
-      "stars": 1839,
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "llm",
-        "mcp",
-        "token-efficiency"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-04",
-      "first_date": "2026-12-23",
-      "last_date": "2026-12-23",
-      "dates": [
-        "2026-12-23"
-      ],
-      "times": 1
     },
     {
       "full_name": "fenwii/OpenHarmony",
@@ -2507,43 +2946,6 @@
         "2026-12-23"
       ],
       "times": 1
-    },
-    {
-      "full_name": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "summary": "为 Windows 系统提供一款现代化的任务管理工具\n适合追求高性能和现代化界面的 Windows 用户及开发者\n基于 Rust 和 GPUI 框架构建，拥有极高的性能和现代化的 UI 设计",
-      "stars": 31618,
-      "language": "Rust",
-      "topics": [
-        "gpui",
-        "process-manager",
-        "rust",
-        "system-monitor",
-        "task-manager",
-        "windows",
-        "windows-11"
-      ],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "top",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-10-12",
-      "first_date": "2026-12-06",
-      "last_date": "2026-12-22",
-      "dates": [
-        "2026-12-22",
-        "2026-12-18",
-        "2026-12-14",
-        "2026-12-10",
-        "2026-12-06"
-      ],
-      "times": 5
     },
     {
       "full_name": "ish-app/ish",
@@ -3436,54 +3838,6 @@
         "2026-12-20"
       ],
       "times": 1
-    },
-    {
-      "full_name": "Chevey339/kelivo",
-      "url": "https://github.com/Chevey339/kelivo",
-      "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
-      "summary": "解决什么：提供一个支持移动端和桌面端的 Flutter LLM 聊天客户端，实现跨平台的大语言模型对话体验\n适合谁：适合 Flutter 开发者、鸿蒙开发者以及需要跨平台大模型对话工具的用户\n亮点：基于 Flutter 的跨平台 LLM 客户端，近期涨星势头迅猛",
-      "stars": 5085,
-      "language": "Dart",
-      "topics": [
-        "ai",
-        "android",
-        "chatbot",
-        "chatbox",
-        "flutter",
-        "flutter-apps",
-        "harmony",
-        "harmonyos",
-        "ios",
-        "llm",
-        "openharmony"
-      ],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2025-08-29",
-      "first_date": "2026-10-28",
-      "last_date": "2026-12-20",
-      "dates": [
-        "2026-12-20",
-        "2026-12-16",
-        "2026-12-12",
-        "2026-12-08",
-        "2026-12-04",
-        "2026-11-30",
-        "2026-11-26",
-        "2026-11-22",
-        "2026-11-18",
-        "2026-11-14",
-        "2026-11-10",
-        "2026-10-28"
-      ],
-      "times": 12
     },
     {
       "full_name": "hg552/magpie-armor",
@@ -6275,34 +6629,6 @@
       "times": 1
     },
     {
-      "full_name": "antirez/sds",
-      "url": "https://github.com/antirez/sds",
-      "description": "Simple Dynamic Strings library for C",
-      "summary": "学什么：理解 C 语言中动态字符串的实现原理，掌握内存管理技巧\n适合谁：有一定 C 语言基础，想深入理解内存管理和字符串处理的开发者\n怎么读：先阅读 sds.h 和 sds.c 两个核心文件，了解基本结构和函数用法",
-      "stars": 5607,
-      "language": "C",
-      "topics": [],
-      "categories": [
-        "C"
-      ],
-      "platforms": [
-        "C"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2014-02-06",
-      "first_date": "2026-10-21",
-      "last_date": "2026-12-11",
-      "dates": [
-        "2026-12-11",
-        "2026-11-21",
-        "2026-11-03",
-        "2026-10-21"
-      ],
-      "times": 4
-    },
-    {
       "full_name": "ericniebler/range-v3",
       "url": "https://github.com/ericniebler/range-v3",
       "description": "Range library for C++14/17/20, basis for C++20's std::ranges",
@@ -7619,49 +7945,6 @@
         "2026-12-07"
       ],
       "times": 1
-    },
-    {
-      "full_name": "Neargye/magic_enum",
-      "url": "https://github.com/Neargye/magic_enum",
-      "description": "Static reflection for enums (to string, from string, iteration) for modern C++, work with any enum type without any macro or boilerplate code",
-      "summary": "学什么：理解C++模板元编程在编译期枚举反射中的应用，掌握如何通过代码生成实现枚举的字符串转换和迭代等功能\n适合谁：有一定C++基础，对模板元编程和编译期编程感兴趣的读者，适合想要提升代码生成和反射能力的开发者\n怎么读：从magic_enum.h入手，先理解模板特化和SFINAE等技术的应用，再逐步深入到具体枚举操作的实现逻辑",
-      "stars": 6263,
-      "language": "C++",
-      "topics": [
-        "c-plus-plus",
-        "c-plus-plus-17",
-        "cplusplus",
-        "cplusplus-17",
-        "cpp",
-        "cpp17",
-        "enum",
-        "enum-to-string",
-        "header-only",
-        "metaprogramming",
-        "no-dependencies",
-        "reflection",
-        "serialization",
-        "single-file",
-        "string-to-enum"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2019-03-30",
-      "first_date": "2026-11-01",
-      "last_date": "2026-12-07",
-      "dates": [
-        "2026-12-07",
-        "2026-11-17",
-        "2026-11-01"
-      ],
-      "times": 3
     },
     {
       "full_name": "nexu-io/opengame",
@@ -13029,31 +13312,6 @@
       "times": 2
     },
     {
-      "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
-      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
-      "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
-      "summary": "解决什么：在 Windows 10/11 任务栏显示无线鼠标、耳机、键盘和手柄的电池电量，无需厂商软件\n适合谁：需要监控无线外设电量的 Windows 用户\n亮点：轻量级托盘应用，支持多品牌设备且无需额外软件",
-      "stars": 3118,
-      "language": "C++",
-      "topics": [],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-11-16",
-      "first_date": "2026-11-18",
-      "last_date": "2026-11-18",
-      "dates": [
-        "2026-11-18"
-      ],
-      "times": 1
-    },
-    {
       "full_name": "antgroup/FluidMarkdown",
       "url": "https://github.com/antgroup/FluidMarkdown",
       "description": "Streaming Markdown engine for AI chat on mobile.",
@@ -16412,47 +16670,6 @@
         "2026-10-27"
       ],
       "times": 2
-    },
-    {
-      "full_name": "InukaAsith/TwinDesk",
-      "url": "https://github.com/InukaAsith/TwinDesk",
-      "description": "All your computers and your phone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux and Android. Free and open source. No account, no cloud, and now no shared network needed.",
-      "summary": "解决什么：解决多设备间屏幕、文件、剪贴板及输入设备的共享问题\n适合谁：适合拥有 Mac、Windows、Linux 和 Android 多设备，需要统一桌面体验或跨设备协同工作的用户\n亮点：免费开源，无需账号和云服务，且无需共享网络即可连接",
-      "stars": 2493,
-      "language": "JavaScript",
-      "topics": [
-        "android",
-        "connect",
-        "electron",
-        "kde-connect-alternative",
-        "kvm",
-        "linux",
-        "macbook",
-        "macos",
-        "mouse-sharing",
-        "phone-link-alternative",
-        "productivity",
-        "screen-sharing",
-        "synergy-alternative",
-        "windows"
-      ],
-      "categories": [
-        "Linux",
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-10-14",
-      "first_date": "2026-11-01",
-      "last_date": "2026-11-01",
-      "dates": [
-        "2026-11-01"
-      ],
-      "times": 1
     },
     {
       "full_name": "GeorgeGcs/ArkGenie",
