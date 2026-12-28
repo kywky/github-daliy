@@ -1,8 +1,612 @@
 {
-  "generated_at": "2026-12-27T05:21:33.046351+00:00",
-  "total": 465,
-  "occurrences": 937,
+  "generated_at": "2026-12-28T05:58:24.418555+00:00",
+  "total": 470,
+  "occurrences": 952,
   "projects": [
+    {
+      "full_name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "summary": "解决什么：让 AI 代理能够浏览和搜索整个互联网，包括 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等，无需 API 费用\n适合谁：需要自动化信息收集和处理的开发者，特别是构建 AI 代理或自动化工具的用户\n亮点：一个命令行工具整合多个网站数据抓取，无需支付 API 费用",
+      "stars": 127308,
+      "language": "Python",
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili",
+        "claude-code",
+        "cli",
+        "cursor",
+        "free-api",
+        "llm-tools",
+        "mcp",
+        "python",
+        "reddit-scraper",
+        "twitter-scraper",
+        "web-scraper",
+        "xiaohongshu",
+        "youtube-transcript"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-02-24",
+      "first_date": "2026-10-27",
+      "last_date": "2026-12-28",
+      "dates": [
+        "2026-12-28",
+        "2026-11-02",
+        "2026-10-27"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "将 DeepSeek 等 AI Agent 装入手机本地运行，并支持远程控制电脑\n适合需要在移动设备上运行 AI Agent 或进行远程编程的用户\n近期涨星最快的 AI Agent 工具，支持手机本地运行与电脑远程操控",
+      "stars": 82220,
+      "language": "Dart",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-10-25",
+      "first_date": "2026-10-30",
+      "last_date": "2026-12-28",
+      "dates": [
+        "2026-12-28",
+        "2026-12-24",
+        "2026-12-20",
+        "2026-12-16",
+        "2026-12-12",
+        "2026-12-08",
+        "2026-12-04",
+        "2026-11-30",
+        "2026-11-26",
+        "2026-11-22",
+        "2026-11-18",
+        "2026-11-14",
+        "2026-11-10",
+        "2026-11-05",
+        "2026-11-01",
+        "2026-10-30"
+      ],
+      "times": 16
+    },
+    {
+      "full_name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "summary": "解决什么：提供一个开源的 AI 代理工具，可以像 OpenAI Skydive 一样通过语音和屏幕交互与各种 AI 模型进行对话\n适合谁：需要使用 AI 模型进行语音和屏幕交互的 macOS 用户，特别是开发者和技术爱好者\n亮点：免费的 macOS AI 代理工具，支持多种 AI 模型，易于使用",
+      "stars": 45607,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows",
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux",
+        "Windows",
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-15",
+      "first_date": "2026-12-16",
+      "last_date": "2026-12-28",
+      "dates": [
+        "2026-12-28",
+        "2026-12-24",
+        "2026-12-20",
+        "2026-12-16"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "gelenmedya/rustyfiles",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "summary": "解决什么：为 Windows 和 macOS 用户提供一个快速、流畅且功能丰富的文件管理器，具有标签页、双面板、压缩文件预览等功能\n适合谁：需要高效文件管理体验的 Windows 和 macOS 用户，特别是寻求替代传统文件管理器的用户\n亮点：基于 Rust 开发，支持 GPU 加速，界面流畅且设计现代，功能全面",
+      "stars": 24646,
+      "language": "Rust",
+      "topics": [
+        "archive-manager",
+        "desktop-app",
+        "dual-pane",
+        "explorer-alternative",
+        "file-browser",
+        "file-explorer",
+        "file-manager",
+        "fluent-design",
+        "gpu-accelerated",
+        "gpui",
+        "macos",
+        "mica",
+        "productivity",
+        "quick-look",
+        "rust",
+        "rust-gui",
+        "tabs",
+        "windows",
+        "windows-11",
+        "windows-explorer"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-11-07",
+      "first_date": "2026-12-12",
+      "last_date": "2026-12-28",
+      "dates": [
+        "2026-12-28",
+        "2026-12-20",
+        "2026-12-16",
+        "2026-12-12"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "DaveGamble/cJSON",
+      "url": "https://github.com/DaveGamble/cJSON",
+      "description": "Ultralightweight JSON parser in ANSI C",
+      "summary": "学什么：能学到 C 语言实现 JSON 解析器的核心逻辑和技巧，理解单文件库的设计思路\n适合谁：适合有一定 C 语言基础，想学习手写解析器或理解 JSON 解析原理的读者\n怎么读：先阅读 cJSON.h 头文件了解 API 设计，再逐个分析 cJSONParse 函数的实现过程",
+      "stars": 13155,
+      "language": "C",
+      "topics": [],
+      "categories": [
+        "C"
+      ],
+      "platforms": [
+        "C"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2016-03-19",
+      "first_date": "2026-11-04",
+      "last_date": "2026-12-28",
+      "dates": [
+        "2026-12-28",
+        "2026-12-12",
+        "2026-11-23",
+        "2026-11-04"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "summary": "解决什么：自动向数据经纪人发送退订和删除个人数据请求\n适合谁：需要保护个人隐私的用户，特别是关注 CCPA、GDPR 等隐私法规的用户\n亮点：免费开源的 Python 脚本，简化个人数据隐私保护流程",
+      "stars": 12961,
+      "language": "Python",
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ],
+      "categories": [
+        "Linux",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-26",
+      "first_date": "2026-11-28",
+      "last_date": "2026-12-28",
+      "dates": [
+        "2026-12-28",
+        "2026-12-15",
+        "2026-12-11",
+        "2026-12-02",
+        "2026-11-28"
+      ],
+      "times": 5
+    },
+    {
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "summary": "解决什么：将用户提示转化为经过形式化验证的、可直接用于生产的代码\n适合谁：程序员、开发者、需要高质量代码生成的AI工具用户\n亮点：将提示转化为形式化验证代码的独特技能库",
+      "stars": 10950,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skill",
+        "agent-tools",
+        "agentic-engineering",
+        "ai-agent-skills",
+        "ai-code-review",
+        "ai-skills",
+        "claude-code-plugins",
+        "codex-skill",
+        "cursor-ai",
+        "devin",
+        "dsh-plugin",
+        "formal-methods",
+        "formal-verification",
+        "model-checking",
+        "mutation-testing",
+        "property-based-testing",
+        "qwen-code",
+        "skill-library",
+        "software-testing",
+        "verification"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-23",
+      "first_date": "2026-11-29",
+      "last_date": "2026-12-28",
+      "dates": [
+        "2026-12-28",
+        "2026-12-24",
+        "2026-12-20",
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-04",
+        "2026-11-29"
+      ],
+      "times": 7
+    },
+    {
+      "full_name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+      "summary": "解决什么：在 Windows 上以独立窗口运行 Mac 应用或使用完整桌面模式体验 Mac 风格\n适合谁：需要在 Windows 系统上使用 Mac 应用的用户\n亮点：提供类似 Mac 的桌面体验，支持独立窗口运行应用",
+      "stars": 8689,
+      "language": "C++",
+      "topics": [],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-12-02",
+      "first_date": "2026-12-04",
+      "last_date": "2026-12-28",
+      "dates": [
+        "2026-12-28",
+        "2026-12-08",
+        "2026-12-04"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "TheAssassin/AppImageLauncher",
+      "url": "https://github.com/TheAssassin/AppImageLauncher",
+      "description": "Helper application for Linux distributions serving as a kind of \"entry point\" for running and integrating AppImages",
+      "summary": "解决什么：为 Linux 发行版提供辅助应用，作为运行和集成 AppImage 的入口点\n适合谁：需要运行 AppImage 文件的用户，特别是 Linux 环境下的开发者或普通用户\n亮点：简化 AppImage 的安装和运行流程，提供统一的启动和管理方式",
+      "stars": 8546,
+      "language": "C++",
+      "topics": [],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2018-03-18",
+      "first_date": "2026-12-28",
+      "last_date": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "celzero/rethink-app",
+      "url": "https://github.com/celzero/rethink-app",
+      "description": "DNS over HTTPS / DNS over Tor / DNSCrypt client, WireGuard proxifier, firewall, and connection tracker for Android.",
+      "summary": "解决什么：提供DNS加密、WireGuard代理和防火墙功能，解决安卓设备上的网络隐私与审查问题\n适合谁：需要保护隐私、对抗审查或管理流量的安卓用户\n亮点：集成DNS加密、WireGuard代理及防火墙，功能全面且开源",
+      "stars": 6205,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "android-firewall",
+        "anti-censorship",
+        "anti-surveillance",
+        "censorship-circumvention",
+        "censorship-resistance",
+        "dns",
+        "dns-over-https",
+        "dnscrypt",
+        "firewall",
+        "internet-freedom",
+        "open-source",
+        "privacy-enhancing-technologies",
+        "wireguard"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2020-06-08",
+      "first_date": "2026-12-28",
+      "last_date": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "cameron314/readerwriterqueue",
+      "url": "https://github.com/cameron314/readerwriterqueue",
+      "description": "A fast single-producer, single-consumer lock-free queue for C++",
+      "summary": "学什么：理解无锁队列的设计原理和实现技巧，掌握 C++ 并发编程的基本方法\n适合谁：对 C++ 并发编程感兴趣，有一定编程基础，希望学习无锁数据结构的读者\n怎么读：先阅读核心的 enqueue 和 dequeue 函数实现，再了解其内存同步策略",
+      "stars": 4658,
+      "language": "C++",
+      "topics": [],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2013-02-07",
+      "first_date": "2026-11-02",
+      "last_date": "2026-12-28",
+      "dates": [
+        "2026-12-28",
+        "2026-12-08",
+        "2026-11-18",
+        "2026-11-02"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "summary": "解决什么：用 Blood 语言编写一个无头浏览器，集成多种浏览器自动化框架\n适合谁：需要快速构建自动化测试或网络爬虫的开发者\n亮点：单文件集成多种自动化技术，简化无头浏览器开发",
+      "stars": 3495,
+      "language": "JavaScript",
+      "topics": [
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "headless-browser",
+        "mcp",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "web-scraping"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-25",
+      "first_date": "2026-12-28",
+      "last_date": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "chen2he/orange-cloud",
+      "url": "https://github.com/chen2he/orange-cloud",
+      "description": "Open-source native Cloudflare client for iPhone, iPad, Apple Watch, Android & HarmonyOS, with OAuth sign-in. No longer on the App Store or Google Play; see the notice in the README.",
+      "summary": "提供跨平台（iOS、Android、鸿蒙）的 Cloudflare 原生客户端，支持 OAuth 登录及资源管理\n适合需要管理 Cloudflare 资源（如 Workers、D1、R2）的移动端用户\n支持多平台原生开发，支持 OAuth 登录，且已下架官方商店",
+      "stars": 638,
+      "language": "Swift",
+      "topics": [
+        "android",
+        "cloudflare",
+        "cloudflare-workers",
+        "d1",
+        "dns",
+        "ios",
+        "ios-app",
+        "jetpack-compose",
+        "kotlin",
+        "kv",
+        "mobile-app",
+        "oauth",
+        "open-source",
+        "pkce",
+        "r2",
+        "swift",
+        "swiftui",
+        "waf",
+        "watchos"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-06-12",
+      "first_date": "2026-12-28",
+      "last_date": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Joker-x-dev/DeftHand",
+      "url": "https://github.com/Joker-x-dev/DeftHand",
+      "description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
+      "summary": "解决什么：一个通用手机代理，通过描述操作手机或使用规则和宏来自动化重复工作\n适合谁：需要自动化手机操作或重复任务的 Android 用户\n亮点：集成了多种 AI 和自动化技术，实现手机操作的智能化和自动化",
+      "stars": 592,
+      "language": "Kotlin",
+      "topics": [
+        "ai-agent",
+        "android",
+        "automation",
+        "jetpack-compose",
+        "kotlin",
+        "llm",
+        "local-llm",
+        "macro",
+        "phone-agent",
+        "rule-engine"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-12",
+      "first_date": "2026-12-28",
+      "last_date": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "lucaslus/LinDo",
+      "url": "https://github.com/lucaslus/LinDo",
+      "description": "LINUX DO 社区多端客户端（直连少折腾）：Android / macOS / Windows / Linux 正式发布，鸿蒙 NEXT 原生版 AppTest 陆续邀请中 | Multi-platform LINUX DO client (Android, Desktop & HarmonyOS NEXT)",
+      "summary": "解决什么：为 Linux DO 社区提供一个跨平台的多端客户端，支持 Android、macOS、Windows 和 Linux，简化开发流程\n适合谁：需要在不同操作系统上使用 Linux DO 社区服务的开发者或用户\n亮点：基于 Kotlin 的多平台客户端，支持鸿蒙 NEXT 原生版开发",
+      "stars": 589,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "compose-multiplatform",
+        "discourse",
+        "harmonyos",
+        "kotlin-multiplatform",
+        "linux",
+        "linuxdo",
+        "macos",
+        "tauri",
+        "windows"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-11-05",
+      "first_date": "2026-12-20",
+      "last_date": "2026-12-28",
+      "dates": [
+        "2026-12-28",
+        "2026-12-24",
+        "2026-12-20"
+      ],
+      "times": 3
+    },
     {
       "full_name": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
@@ -1856,106 +2460,6 @@
       "times": 3
     },
     {
-      "full_name": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "summary": "将多种 AI Agent 装入口袋，实现手机本机运行及远程控制电脑\n适合 Android 用户，特别是需要随时随地运行 AI Agent 或远程操作电脑的开发者\n基于 Flutter 开发，近期涨星极快，支持 DeepSeek 等多种 Agent",
-      "stars": 72999,
-      "language": "Dart",
-      "topics": [
-        "ai-agent",
-        "android",
-        "android-app",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-tui",
-        "flutter",
-        "llm"
-      ],
-      "categories": [
-        "安卓"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-10-25",
-      "first_date": "2026-10-30",
-      "last_date": "2026-12-24",
-      "dates": [
-        "2026-12-24",
-        "2026-12-20",
-        "2026-12-16",
-        "2026-12-12",
-        "2026-12-08",
-        "2026-12-04",
-        "2026-11-30",
-        "2026-11-26",
-        "2026-11-22",
-        "2026-11-18",
-        "2026-11-14",
-        "2026-11-10",
-        "2026-11-05",
-        "2026-11-01",
-        "2026-10-30"
-      ],
-      "times": 15
-    },
-    {
-      "full_name": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "summary": "解决什么：提供一个开源的 AI 代理工具，可以像 OpenAI Skydive 一样通过语音和屏幕交互与各种 AI 模型进行对话\n适合谁：需要使用 AI 模型进行语音和屏幕交互的 macOS 用户，特别是开发者和技术爱好者\n亮点：目前增长最快的开源 AI 代理工具，支持与任何 AI 模型进行交互",
-      "stars": 41887,
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "desktop-agent",
-        "gemini",
-        "linux",
-        "llm",
-        "macos",
-        "mcp",
-        "open-source",
-        "openai",
-        "screen-agent",
-        "skydive-alternative",
-        "swift",
-        "swiftui",
-        "voice-assistant",
-        "voice-control",
-        "windows"
-      ],
-      "categories": [
-        "Linux",
-        "Windows",
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-12-15",
-      "first_date": "2026-12-16",
-      "last_date": "2026-12-24",
-      "dates": [
-        "2026-12-24",
-        "2026-12-20",
-        "2026-12-16"
-      ],
-      "times": 3
-    },
-    {
       "full_name": "google/googletest",
       "url": "https://github.com/google/googletest",
       "description": "GoogleTest - Google Testing and Mocking Framework",
@@ -2082,57 +2586,6 @@
         "2026-12-24"
       ],
       "times": 1
-    },
-    {
-      "full_name": "DeadInternetStudios/100x-engineer-skill",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "summary": "解决什么：将用户提示转化为经过形式化验证的、可直接投入生产的代码\n适合谁：程序员、开发者、需要高质量代码生成和验证的 AI 工具用户\n亮点：将提示转化为形式化验证代码的独特技能库",
-      "stars": 9388,
-      "language": "JavaScript",
-      "topics": [
-        "agent-skill",
-        "agent-tools",
-        "agentic-engineering",
-        "ai-agent-skills",
-        "ai-code-review",
-        "ai-coding-agent",
-        "ai-skills",
-        "claude-code-plugins",
-        "claude-code-skill",
-        "codex-cli",
-        "codex-skill",
-        "cursor-ai",
-        "formal-methods",
-        "formal-verification",
-        "model-checking",
-        "openai-codex",
-        "property-based-testing",
-        "skill-library",
-        "verification",
-        "windsurf"
-      ],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-23",
-      "first_date": "2026-11-29",
-      "last_date": "2026-12-24",
-      "dates": [
-        "2026-12-24",
-        "2026-12-20",
-        "2026-12-13",
-        "2026-12-09",
-        "2026-12-04",
-        "2026-11-29"
-      ],
-      "times": 6
     },
     {
       "full_name": "saadkamal/opensky",
@@ -2432,43 +2885,6 @@
         "2026-12-24"
       ],
       "times": 1
-    },
-    {
-      "full_name": "lucaslus/LinDo",
-      "url": "https://github.com/lucaslus/LinDo",
-      "description": "LINUX DO 社区多端客户端（直连少折腾）：Android / macOS / Windows / Linux 正式发布，鸿蒙 NEXT 原生版 AppTest 陆续邀请中 | Multi-platform LINUX DO client (Android, Desktop & HarmonyOS NEXT)",
-      "summary": "解决 LINUX DO 社区用户跨平台访问难的问题，提供直连少折腾的客户端\n适合 LINUX DO 社区成员，特别是需要在 Android、桌面端及鸿蒙 NEXT 上使用的用户\n亮点是支持多平台且原生支持鸿蒙 NEXT，近期涨星迅速",
-      "stars": 515,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "compose-multiplatform",
-        "discourse",
-        "harmonyos",
-        "kotlin-multiplatform",
-        "linux",
-        "linuxdo",
-        "macos",
-        "tauri",
-        "windows"
-      ],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-11-05",
-      "first_date": "2026-12-20",
-      "last_date": "2026-12-24",
-      "dates": [
-        "2026-12-24",
-        "2026-12-20"
-      ],
-      "times": 2
     },
     {
       "full_name": "KnifeLemon/Filee",
@@ -3730,54 +4146,6 @@
         "2026-12-20"
       ],
       "times": 1
-    },
-    {
-      "full_name": "gelenmedya/rustyfiles",
-      "url": "https://github.com/gelenmedya/rustyfiles",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "summary": "解决传统文件管理器卡顿问题，提供双面板、标签页及压缩包预览功能\n适合 Windows 和 macOS 用户，特别是需要高效双面板文件管理的用户\n基于 Rust 和 GPUI 构建，支持 GPU 加速和 Fluent Design，永不卡顿",
-      "stars": 15926,
-      "language": "Rust",
-      "topics": [
-        "archive-manager",
-        "desktop-app",
-        "dual-pane",
-        "explorer-alternative",
-        "file-browser",
-        "file-explorer",
-        "file-manager",
-        "fluent-design",
-        "gpu-accelerated",
-        "gpui",
-        "macos",
-        "mica",
-        "productivity",
-        "quick-look",
-        "rust",
-        "rust-gui",
-        "tabs",
-        "windows",
-        "windows-11",
-        "windows-explorer"
-      ],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-11-07",
-      "first_date": "2026-12-12",
-      "last_date": "2026-12-20",
-      "dates": [
-        "2026-12-20",
-        "2026-12-16",
-        "2026-12-12"
-      ],
-      "times": 3
     },
     {
       "full_name": "cstack/db_tutorial",
@@ -5514,51 +5882,6 @@
       "times": 2
     },
     {
-      "full_name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "summary": "解决什么：自动向数据经纪人发送退订和个人数据删除请求\n适合谁：需要保护个人隐私的用户，特别是关注 GDPR、CCPA 等数据保护法规的用户\n亮点：免费开源的命令行工具，帮助用户对抗数据经纪人",
-      "stars": 8986,
-      "language": "Python",
-      "topics": [
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr",
-        "lgpd",
-        "mcp",
-        "mcp-server",
-        "opt-out",
-        "personal-data",
-        "pipeda",
-        "privacy",
-        "privacy-tools",
-        "python"
-      ],
-      "categories": [
-        "Linux",
-        "AI神器"
-      ],
-      "platforms": [
-        "Linux",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-26",
-      "first_date": "2026-11-28",
-      "last_date": "2026-12-15",
-      "dates": [
-        "2026-12-15",
-        "2026-12-11",
-        "2026-12-02",
-        "2026-11-28"
-      ],
-      "times": 4
-    },
-    {
       "full_name": "samolego/Canta",
       "url": "https://github.com/samolego/Canta",
       "description": "Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!",
@@ -6271,33 +6594,6 @@
         "2026-12-12"
       ],
       "times": 1
-    },
-    {
-      "full_name": "DaveGamble/cJSON",
-      "url": "https://github.com/DaveGamble/cJSON",
-      "description": "Ultralightweight JSON parser in ANSI C",
-      "summary": "掌握 C 语言中解析 JSON 的核心逻辑，理解递归下降解析与内存分配策略\n适合想要深入理解底层实现或需要轻量级 JSON 处理的 C 语言开发者\n从入口函数 cJSON_Parse 开始，顺着调用链追踪内存管理与数据结构构建过程",
-      "stars": 13132,
-      "language": "C",
-      "topics": [],
-      "categories": [
-        "C"
-      ],
-      "platforms": [
-        "C"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2016-03-19",
-      "first_date": "2026-11-04",
-      "last_date": "2026-12-12",
-      "dates": [
-        "2026-12-12",
-        "2026-11-23",
-        "2026-11-04"
-      ],
-      "times": 3
     },
     {
       "full_name": "microsoft/FreeHand",
@@ -7614,59 +7910,6 @@
         "2026-12-08"
       ],
       "times": 1
-    },
-    {
-      "full_name": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "summary": "在 Windows 桌面上运行 macOS 应用程序，提供原生般的体验\n适合需要在 Windows 环境中使用 macOS 应用生态的用户\n提供后台运行时支持和集成应用窗口，体验流畅",
-      "stars": 5411,
-      "language": "C++",
-      "topics": [],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-12-02",
-      "first_date": "2026-12-04",
-      "last_date": "2026-12-08",
-      "dates": [
-        "2026-12-08",
-        "2026-12-04"
-      ],
-      "times": 2
-    },
-    {
-      "full_name": "cameron314/readerwriterqueue",
-      "url": "https://github.com/cameron314/readerwriterqueue",
-      "description": "A fast single-producer, single-consumer lock-free queue for C++",
-      "summary": "学什么：掌握无锁编程的核心原理，深入理解原子操作、内存序及C++模板的高级用法\n适合谁：适合有一定C++基础，希望深入理解并发编程与高性能数据结构的开发者\n怎么读：建议先阅读头文件中的模板定义，再深入实现文件理解无锁逻辑",
-      "stars": 4652,
-      "language": "C++",
-      "topics": [],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2013-02-07",
-      "first_date": "2026-11-02",
-      "last_date": "2026-12-08",
-      "dates": [
-        "2026-12-08",
-        "2026-11-18",
-        "2026-11-02"
-      ],
-      "times": 3
     },
     {
       "full_name": "openartifactsai/open-artifacts",
@@ -16626,50 +16869,6 @@
         "2026-11-03"
       ],
       "times": 1
-    },
-    {
-      "full_name": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "summary": "解决什么：为 AI 代理提供全网浏览能力，支持零 API 费用抓取 Twitter、Reddit、YouTube 等主流平台内容\n适合谁：适合需要为 AI 代理增强联网与搜索能力的开发者，特别是使用 Claude Code、Cursor 等工具的用户\n亮点：近期涨星最快的 AI 联网工具，支持多平台抓取且完全免费，极大降低 AI 代理使用门槛",
-      "stars": 107735,
-      "language": "Python",
-      "topics": [
-        "agent-infrastructure",
-        "ai-agent",
-        "ai-search",
-        "automation",
-        "bilibili",
-        "claude-code",
-        "cli",
-        "cursor",
-        "free-api",
-        "llm-tools",
-        "mcp",
-        "python",
-        "reddit-scraper",
-        "twitter-scraper",
-        "web-scraper",
-        "xiaohongshu",
-        "youtube-transcript"
-      ],
-      "categories": [
-        "Linux"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-02-24",
-      "first_date": "2026-10-27",
-      "last_date": "2026-11-02",
-      "dates": [
-        "2026-11-02",
-        "2026-10-27"
-      ],
-      "times": 2
     },
     {
       "full_name": "GeorgeGcs/ArkGenie",
