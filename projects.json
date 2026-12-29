@@ -1,8 +1,589 @@
 {
-  "generated_at": "2026-12-28T05:58:24.418555+00:00",
-  "total": 470,
-  "occurrences": 952,
+  "generated_at": "2026-12-29T06:58:00.989087+00:00",
+  "total": 476,
+  "occurrences": 967,
   "projects": [
+    {
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "summary": "解决什么：一个自托管的人工智能自动渗透测试系统，支持多种模型，提供有证据支持的测试结果\n适合谁：网络安全专家、渗透测试人员、需要自动化安全测试的团队\n亮点：模型无关的通用渗透测试平台，快速涨星受关注",
+      "stars": 56856,
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-10-08",
+      "first_date": "2026-11-21",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29",
+        "2026-12-25",
+        "2026-12-19",
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-04",
+        "2026-11-29",
+        "2026-11-25",
+        "2026-11-21"
+      ],
+      "times": 9
+    },
+    {
+      "full_name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "summary": "为 AI 代理提供轻量级、独立的 3D 建模引擎，替代无头 Blender\n适合需要 3D 建模能力的 AI 代理开发者及 3D 软件工程师\n纯 Rust 实现，体积仅 1.2MB，支持 B-rep 建模与 MCP 服务器",
+      "stars": 41408,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-02",
+      "first_date": "2026-12-09",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29",
+        "2026-12-25",
+        "2026-12-21",
+        "2026-12-17",
+        "2026-12-13",
+        "2026-12-09"
+      ],
+      "times": 6
+    },
+    {
+      "full_name": "nothings/stb",
+      "url": "https://github.com/nothings/stb",
+      "description": "stb single-file public domain libraries for C/C++",
+      "summary": "学什么：学习资深开发者如何编写零依赖的单文件库，掌握内联函数、宏定义及底层数据处理的高效技巧\n适合谁：适合有一定 C 语言基础的开发者，想要了解高性能库实现细节或需要快速集成图像/音频功能的程序员\n怎么读：建议从最常用的 stb_image 入手，理解其加载逻辑后，再阅读 stb_truetype 等其他模块",
+      "stars": 35309,
+      "language": "C",
+      "topics": [],
+      "categories": [
+        "C"
+      ],
+      "platforms": [
+        "C"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2014-05-25",
+      "first_date": "2026-11-05",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29",
+        "2026-12-13",
+        "2026-11-24",
+        "2026-11-05"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "Koimsurai/Arke",
+      "url": "https://github.com/Koimsurai/Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "summary": "解决什么：为 Windows 打造极速且美观的文件管理器，解决传统工具等待时间长的问题\n适合谁：需要高性能文件管理体验的 Windows 用户，特别是 Windows 11 用户\n亮点：基于 Rust 和 GPUI 构建，近期涨星速度最快的 Windows 文件管理器",
+      "stars": 30384,
+      "language": "Rust",
+      "topics": [
+        "file-explorer",
+        "file-manager",
+        "gpui",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-11-08",
+      "first_date": "2026-12-09",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29",
+        "2026-12-21",
+        "2026-12-17",
+        "2026-12-13",
+        "2026-12-09"
+      ],
+      "times": 5
+    },
+    {
+      "full_name": "simdjson/simdjson",
+      "url": "https://github.com/simdjson/simdjson",
+      "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
+      "summary": "学什么：学习如何利用 SIMD 指令加速 JSON 解析，掌握底层内存操作与高性能 C++ 编程技巧\n适合谁：适合追求极致性能的 C++ 工程师，以及对底层内存管理和 SIMD 优化感兴趣的进阶读者\n怎么读：建议从 jsonioutil.cpp 和 jsonparser.cpp 入手，逐步理解 SIMD 指令集在解析流程中的具体应用",
+      "stars": 24940,
+      "language": "C++",
+      "topics": [
+        "aarch64",
+        "arm64",
+        "avx2",
+        "avx512",
+        "c-plus-plus",
+        "clang",
+        "clang-cl",
+        "cpp11",
+        "gcc-compiler",
+        "json",
+        "json-parser",
+        "json-pointer",
+        "loongarch",
+        "loongarch64",
+        "neon",
+        "risc-v",
+        "simd",
+        "sse42",
+        "vs2019",
+        "x64"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2018-03-23",
+      "first_date": "2026-11-04",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29",
+        "2026-12-10",
+        "2026-11-19",
+        "2026-11-04"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "summary": "解决什么：在本地设备或手机上部署和使用无审查限制的 AI 模型\n适合谁：希望在自己的设备上运行隐私保护且无内容限制的 AI 的用户\n亮点：一键部署和配置最佳 AI 模型，实现本地化、免费且私密的 AI 体验",
+      "stars": 9458,
+      "language": "Python",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ],
+      "categories": [
+        "Linux",
+        "AI"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-10",
+      "first_date": "2026-12-11",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29",
+        "2026-12-19",
+        "2026-12-11"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "farzaa/clicky",
+      "url": "https://github.com/farzaa/clicky",
+      "description": "The open-source project HeyClicky grew out of. The official HeyClicky app, an AI buddy for Mac and Windows: heyclicky.com",
+      "summary": "解决什么：为 Windows 用户创建一个 AI 助手，通过语音命令自动执行各种任务\n适合谁：需要在 Windows 系统上提高工作效率的用户，特别是喜欢使用语音交互的人\n亮点：基于 HeyClicky 的开源项目，提供强大的语音控制功能",
+      "stars": 8216,
+      "language": "Swift",
+      "topics": [],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-04-07",
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "harry0703/MangoDisk",
+      "url": "https://github.com/harry0703/MangoDisk",
+      "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
+      "summary": "解决什么：提供跨平台磁盘清理、空间分析、重复文件查找及应用卸载功能\n适合谁：适合需要在 Windows、macOS 和 Linux 上进行系统维护、磁盘清理和优化的用户\n亮点：基于 Rust 和 Tauri 开发，提供直观的树状图可视化，安全高效",
+      "stars": 7971,
+      "language": "Rust",
+      "topics": [
+        "app-uninstaller",
+        "cache-cleaner",
+        "cross-platform",
+        "desktop-app",
+        "disk-cleaner",
+        "disk-cleanup",
+        "disk-space-analyzer",
+        "duplicate-files",
+        "duplicate-finder",
+        "large-files",
+        "linux",
+        "macos",
+        "rust",
+        "startup-manager",
+        "system-cleaner",
+        "system-optimization",
+        "tauri",
+        "treemap",
+        "uninstaller",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-08-01",
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "summary": "这是一个用于构建长期运行、自我改进的自主 AI 代理和代理团队的下一代开源框架\n适合开发者或研究人员构建复杂的自主 AI 代理系统\n支持长期运行与自我改进的下一代开源多代理框架",
+      "stars": 7325,
+      "language": "TypeScript",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-10",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29",
+        "2026-12-25",
+        "2026-12-15"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "NeoApplications/Neo-Store",
+      "url": "https://github.com/NeoApplications/Neo-Store",
+      "description": "An F-Droid client with modern UI and an arsenal of extra features.",
+      "summary": "解决什么：提供现代化的 F-Droid 客户端界面及丰富的附加功能\n适合谁：适合追求现代化体验及丰富功能的 F-Droid 安卓用户\n亮点：拥有现代化界面和丰富功能，是 GitHub 上人气很高的 F-Droid 客户端",
+      "stars": 5936,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "f-droid",
+        "foss",
+        "hacktoberfest"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2021-03-07",
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Pilipala9919/MarcoMovie",
+      "url": "https://github.com/Pilipala9919/MarcoMovie",
+      "description": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+      "summary": "提供跨平台媒体播放工具，支持多端设备适配\n需要在 HarmonyOS NEXT、iOS、Android 等多设备上播放视频的用户\n覆盖鸿蒙、苹果、安卓及桌面端，近期涨星最快",
+      "stars": 2462,
+      "language": "Java",
+      "topics": [],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-10-26",
+      "first_date": "2026-11-19",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29",
+        "2026-12-25",
+        "2026-12-21",
+        "2026-12-17",
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-05",
+        "2026-12-01",
+        "2026-11-27",
+        "2026-11-23",
+        "2026-11-19"
+      ],
+      "times": 11
+    },
+    {
+      "full_name": "KrisWuli006/k-graph-saas",
+      "url": "https://github.com/KrisWuli006/k-graph-saas",
+      "description": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+      "summary": "解决什么：从文档中抽取实体和关系构建知识图谱，支持基于知识图谱的问答和可视化，实现企业知识库管理\n适合谁：需要构建私有化企业知识库和知识图谱的组织，特别是需要混合搜索和溯源功能的场景\n亮点：结合 Neo4j 和 Milvus 实现混合搜索，支持多租户和 Docker 私有化部署的 GraphRAG 企业级解决方案",
+      "stars": 1931,
+      "language": "Python",
+      "topics": [
+        "document-qa",
+        "entity-extraction",
+        "graph-visualization",
+        "graphrag",
+        "hybrid-search",
+        "knowledge-base",
+        "knowledge-graph",
+        "llm",
+        "mcp-server",
+        "milvus",
+        "multi-tenant",
+        "neo4j",
+        "rag",
+        "retrieval-augmented-generation",
+        "saas",
+        "self-hosted",
+        "vector-search"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-10",
+      "first_date": "2026-12-21",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29",
+        "2026-12-21"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "yungSNAT/reformed-agent",
+      "url": "https://github.com/yungSNAT/reformed-agent",
+      "description": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.",
+      "summary": "将 Hermes Agent 重写为 Rust，提供无需 Python 或 Node.js 依赖的 LLM 代理功能\n适合需要本地运行、注重隐私且偏好命令行或终端界面 (TUI) 的用户\n采用 Rust 构建，具备零数据保留和极高的安全性",
+      "stars": 1626,
+      "language": "Rust",
+      "topics": [
+        "agent-harness",
+        "ai-agent",
+        "anthropic",
+        "australia",
+        "autonomous-agents",
+        "cli",
+        "desktop-app",
+        "gemini",
+        "hermes-agent",
+        "llm",
+        "local-first",
+        "mcp",
+        "mit-license",
+        "model-context-protocol",
+        "openai",
+        "rust",
+        "security",
+        "tui",
+        "xqc",
+        "zero-data-retention"
+      ],
+      "categories": [
+        "Linux",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-09",
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "summary": "解决传统安卓模拟器内存占用高、依赖虚拟机的问题，将整个安卓系统压缩至 50MB 内存运行\n适合需要在低资源环境或浏览器中运行安卓应用的开发者与测试人员\n亮点是无需虚拟机即可在浏览器和桌面端运行安卓 11 应用，且内存占用仅 50MB",
+      "stars": 952,
+      "language": "C",
+      "topics": [
+        "adb",
+        "android",
+        "android-emulator",
+        "arm64",
+        "emulator",
+        "jit",
+        "lightweight",
+        "low-memory",
+        "rust",
+        "webassembly"
+      ],
+      "categories": [
+        "安卓",
+        "Windows"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-12-28",
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "summary": "解决什么：让鸿蒙系统像普通安卓应用一样在 arm64 手机上运行，无需虚拟机或 root\n适合谁：安卓开发者希望在 arm64 设备上测试或运行鸿蒙应用的场景\n亮点：在无虚拟机和 root 的情况下实现鸿蒙系统在安卓手机上的运行",
+      "stars": 610,
+      "language": "Kotlin",
+      "topics": [],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-12-28",
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29"
+      ],
+      "times": 1
+    },
     {
       "full_name": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
@@ -1864,99 +2445,6 @@
       "times": 4
     },
     {
-      "full_name": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "summary": "利用 AI 实现自主渗透测试与漏洞挖掘\n适合漏洞赏金猎人、渗透测试人员及安全研究人员\n自托管、模型无关，提供基于证据的漏洞报告",
-      "stars": 51843,
-      "language": "Go",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "artex",
-        "autonomous-agents",
-        "bug-bounty",
-        "docker",
-        "golang",
-        "linux",
-        "llm",
-        "mcp",
-        "nextjs",
-        "penetration-testing",
-        "pentest",
-        "postgresql",
-        "rea",
-        "red-team",
-        "security",
-        "security-automation",
-        "sqlite",
-        "typescript"
-      ],
-      "categories": [
-        "Linux"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-10-08",
-      "first_date": "2026-11-21",
-      "last_date": "2026-12-25",
-      "dates": [
-        "2026-12-25",
-        "2026-12-19",
-        "2026-12-13",
-        "2026-12-09",
-        "2026-12-04",
-        "2026-11-29",
-        "2026-11-25",
-        "2026-11-21"
-      ],
-      "times": 8
-    },
-    {
-      "full_name": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "summary": "为 AI 代理提供轻量级 3D 建模引擎，作为无头 Blender 的独立替代品，支持 B-rep 建模与 MCP 服务器\n适合需要自动化 3D 建模或 CAD 处理的 AI 开发者及机器人项目\n超轻量级纯 Rust 实现，仅 1.2MB，独立于 Blender 的强大 B-rep 建模引擎",
-      "stars": 37711,
-      "language": "Rust",
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
-        "mcp",
-        "rust",
-        "step"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-02",
-      "first_date": "2026-12-09",
-      "last_date": "2026-12-25",
-      "dates": [
-        "2026-12-25",
-        "2026-12-21",
-        "2026-12-17",
-        "2026-12-13",
-        "2026-12-09"
-      ],
-      "times": 5
-    },
-    {
       "full_name": "Kludex/starlette",
       "url": "https://github.com/Kludex/starlette",
       "description": "The little ASGI framework that shines. 🌟",
@@ -2145,43 +2633,6 @@
       "times": 1
     },
     {
-      "full_name": "future-agi/omega",
-      "url": "https://github.com/future-agi/omega",
-      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "summary": "提供构建长期运行、自我改进的自主 AI 代理及代理团队的下一代开源框架\n适合开发者与研究人员构建复杂的多智能体系统及长期自主工作流\n支持自我改进机制，采用 Apache-2.0 协议的下一代开源框架",
-      "stars": 4800,
-      "language": "TypeScript",
-      "topics": [
-        "agent-framework",
-        "ai-agents",
-        "autonomous-agents",
-        "mcp",
-        "multi-agent",
-        "open-source",
-        "python",
-        "typescript"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-10",
-      "first_date": "2026-12-15",
-      "last_date": "2026-12-25",
-      "dates": [
-        "2026-12-25",
-        "2026-12-15"
-      ],
-      "times": 2
-    },
-    {
       "full_name": "codeWithNitish01/OpenUltron",
       "url": "https://github.com/codeWithNitish01/OpenUltron",
       "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
@@ -2270,40 +2721,6 @@
         "2026-12-21"
       ],
       "times": 2
-    },
-    {
-      "full_name": "Pilipala9919/MarcoMovie",
-      "url": "https://github.com/Pilipala9919/MarcoMovie",
-      "description": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-      "summary": "提供一个跨平台的多端自适应播放器工具，解决用户在不同设备上播放影视资源的统一需求。\n适合需要在鸿蒙 NEXT、iOS、Windows 等多平台播放影视资源的用户。\n支持鸿蒙 NEXT、Apple TV 等众多平台，近期涨星最快，且仅提供工具不含资源。",
-      "stars": 2369,
-      "language": "Java",
-      "topics": [],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-10-26",
-      "first_date": "2026-11-19",
-      "last_date": "2026-12-25",
-      "dates": [
-        "2026-12-25",
-        "2026-12-21",
-        "2026-12-17",
-        "2026-12-13",
-        "2026-12-09",
-        "2026-12-05",
-        "2026-12-01",
-        "2026-11-27",
-        "2026-11-23",
-        "2026-11-19"
-      ],
-      "times": 10
     },
     {
       "full_name": "yetone/alma",
@@ -3842,41 +4259,6 @@
       "times": 1
     },
     {
-      "full_name": "Koimsurai/Arke",
-      "url": "https://github.com/Koimsurai/Arke",
-      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-      "summary": "为 Windows 提供极速且美观的文件管理体验，解决传统资源管理器等待时间长的问题\n追求高效操作体验的 Windows 11 用户\n基于 Rust 和 GPUI 构建，近期涨星最快的 Windows 文件管理器",
-      "stars": 21643,
-      "language": "Rust",
-      "topics": [
-        "file-explorer",
-        "file-manager",
-        "gpui",
-        "rust",
-        "windows",
-        "windows-11"
-      ],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-11-08",
-      "first_date": "2026-12-09",
-      "last_date": "2026-12-21",
-      "dates": [
-        "2026-12-21",
-        "2026-12-17",
-        "2026-12-13",
-        "2026-12-09"
-      ],
-      "times": 4
-    },
-    {
       "full_name": "winapps-org/winapps",
       "url": "https://github.com/winapps-org/winapps",
       "description": "Run Windows apps such as Microsoft Office/Adobe in Linux (Ubuntu/Fedora) and GNOME/KDE as if they were a part of the native OS, including Nautilus integration. Hard fork of https://github.com/Fmstrat/winapps/",
@@ -4051,31 +4433,6 @@
         "2026-12-17"
       ],
       "times": 2
-    },
-    {
-      "full_name": "KrisWuli006/k-graph-saas",
-      "url": "https://github.com/KrisWuli006/k-graph-saas",
-      "description": "Multi-tenant knowledge graph SaaS. Upload docs → LLM extracts entities & relations → Neo4j + Milvus → query with vector + graph retrieval. Self-hosted via Docker. 上传文档自动构建知识图谱。",
-      "summary": "解决多租户知识图谱构建问题，通过LLM自动从文档中提取实体与关系\n适合需要自托管知识图谱、进行向量与图混合检索的企业或开发者\n亮点在于结合Neo4j与Milvus，实现文档上传后的自动图谱构建与混合检索",
-      "stars": 944,
-      "language": "Python",
-      "topics": [],
-      "categories": [
-        "AI"
-      ],
-      "platforms": [
-        "AI"
-      ],
-      "pick": "ai",
-      "slot": "AI",
-      "kind": "search",
-      "created_at": "2026-12-10",
-      "first_date": "2026-12-21",
-      "last_date": "2026-12-21",
-      "dates": [
-        "2026-12-21"
-      ],
-      "times": 1
     },
     {
       "full_name": "kongmuqiu/NX2Harmony",
@@ -4445,47 +4802,6 @@
         "2026-10-24"
       ],
       "times": 4
-    },
-    {
-      "full_name": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "summary": "解决在本地设备上运行无审查 AI 模型的需求，提供一键安装配置方案\n适合需要隐私保护、离线运行且追求无审查 AI 体验的个人用户\n亮点是支持一键自动检测设备、选择最佳模型并使用 Ollama 进行安装调优",
-      "stars": 7981,
-      "language": "Python",
-      "topics": [
-        "abliterated",
-        "cli",
-        "gguf",
-        "llm",
-        "local-ai",
-        "local-llm",
-        "offline-ai",
-        "ollama",
-        "privacy",
-        "python",
-        "self-hosted",
-        "uncensored",
-        "uncensored-ai"
-      ],
-      "categories": [
-        "Linux",
-        "AI"
-      ],
-      "platforms": [
-        "AI"
-      ],
-      "pick": "ai",
-      "slot": "AI",
-      "kind": "search",
-      "created_at": "2026-12-10",
-      "first_date": "2026-12-11",
-      "last_date": "2026-12-19",
-      "dates": [
-        "2026-12-19",
-        "2026-12-11"
-      ],
-      "times": 2
     },
     {
       "full_name": "ReadYouApp/ReadYou",
@@ -6312,33 +6628,6 @@
       "times": 1
     },
     {
-      "full_name": "nothings/stb",
-      "url": "https://github.com/nothings/stb",
-      "description": "stb single-file public domain libraries for C/C++",
-      "summary": "学什么：理解单文件库的设计与实现，学习如何组织头文件和代码结构\n适合谁：C语言开发者，特别是需要快速集成图像或字体处理功能的开发者\n怎么读：先阅读 stb_image.h 和 stb_truetype.h，了解基础功能实现",
-      "stars": 35215,
-      "language": "C",
-      "topics": [],
-      "categories": [
-        "C"
-      ],
-      "platforms": [
-        "C"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2014-05-25",
-      "first_date": "2026-11-05",
-      "last_date": "2026-12-13",
-      "dates": [
-        "2026-12-13",
-        "2026-11-24",
-        "2026-11-05"
-      ],
-      "times": 3
-    },
-    {
       "full_name": "jackwener/OpenCLI",
       "url": "https://github.com/jackwener/OpenCLI",
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
@@ -7200,54 +7489,6 @@
         "2026-12-10"
       ],
       "times": 1
-    },
-    {
-      "full_name": "simdjson/simdjson",
-      "url": "https://github.com/simdjson/simdjson",
-      "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
-      "summary": "学什么：理解 SIMD 技术在 JSON 解析中的应用，掌握高性能 C++ 编程技巧\n适合谁：有一定 C++ 基础和性能优化需求的开发者，适合想深入底层实现的读者\n怎么读：先阅读 SIMDJSON_API 接口文档，再逐步深入 parse_json 函数的实现逻辑",
-      "stars": 24846,
-      "language": "C++",
-      "topics": [
-        "aarch64",
-        "arm64",
-        "avx2",
-        "avx512",
-        "c-plus-plus",
-        "clang",
-        "clang-cl",
-        "cpp11",
-        "gcc-compiler",
-        "json",
-        "json-parser",
-        "json-pointer",
-        "loongarch",
-        "loongarch64",
-        "neon",
-        "risc-v",
-        "simd",
-        "sse42",
-        "vs2019",
-        "x64"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2018-03-23",
-      "first_date": "2026-11-04",
-      "last_date": "2026-12-10",
-      "dates": [
-        "2026-12-10",
-        "2026-11-19",
-        "2026-11-04"
-      ],
-      "times": 3
     },
     {
       "full_name": "rikkahub/rikkahub",
