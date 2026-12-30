@@ -1,8 +1,610 @@
 {
-  "generated_at": "2026-12-29T06:58:00.989087+00:00",
-  "total": 476,
-  "occurrences": 967,
+  "generated_at": "2026-12-30T05:56:20.224097+00:00",
+  "total": 484,
+  "occurrences": 982,
   "projects": [
+    {
+      "full_name": "Kludex/starlette",
+      "url": "https://github.com/Kludex/starlette",
+      "description": "The little ASGI framework that shines. 🌟",
+      "summary": "学什么：掌握 ASGI 协议规范、异步编程模型及中间件设计模式\n适合谁：适合有一定 Python 基础，想深入理解 ASGI 协议及 Web 框架底层架构的进阶开发者\n怎么读：建议从核心路由机制和中间件实现入手，再阅读 ASGI 应用入口",
+      "stars": 12865,
+      "language": "Python",
+      "topics": [
+        "asgi",
+        "async",
+        "http",
+        "python",
+        "websockets"
+      ],
+      "categories": [
+        "Python"
+      ],
+      "platforms": [
+        "Python"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2018-06-25",
+      "first_date": "2026-10-23",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30",
+        "2026-12-25",
+        "2026-12-22",
+        "2026-12-21",
+        "2026-12-20",
+        "2026-12-18",
+        "2026-12-17",
+        "2026-12-14",
+        "2026-12-13",
+        "2026-12-12",
+        "2026-12-09",
+        "2026-12-08",
+        "2026-12-06",
+        "2026-12-05",
+        "2026-12-04",
+        "2026-12-02",
+        "2026-12-01",
+        "2026-11-30",
+        "2026-11-27",
+        "2026-11-25",
+        "2026-11-23",
+        "2026-11-22",
+        "2026-11-21",
+        "2026-11-18",
+        "2026-11-15",
+        "2026-11-14",
+        "2026-11-13",
+        "2026-11-12",
+        "2026-11-11",
+        "2026-11-08",
+        "2026-11-07",
+        "2026-11-06",
+        "2026-11-05",
+        "2026-11-03",
+        "2026-10-30",
+        "2026-10-26",
+        "2026-10-25",
+        "2026-10-24",
+        "2026-10-23"
+      ],
+      "times": 39
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "summary": "解决什么：提供统一的浏览器游戏环境，支持 AI 代理通过玩游戏来学习新知识或解决复杂任务。\n适合谁：适合 AI 研究人员、教育科技开发者以及希望探索强化学习与游戏化学习结合的用户。\n亮点：将 LLM 与浏览器游戏结合，构建了一个通用的 AI 训练与游戏化学习环境。",
+      "stars": 10023,
+      "language": "JavaScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "categories": [
+        "AI"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-06",
+      "first_date": "2026-12-08",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30",
+        "2026-12-26",
+        "2026-12-13",
+        "2026-12-08"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "mvdctop/Movie_Data_Capture",
+      "url": "https://github.com/mvdctop/Movie_Data_Capture",
+      "description": "Movie & TV metadata scraper: fix messy filenames, pull TMDB data, and write NFO + artwork beside your videos for Plex, Emby, Jellyfin and Kodi. Windows/macOS app, Docker for NAS. Keeps originals in place via hardlinks or STRM.",
+      "summary": "修复混乱的文件名，自动抓取 TMDB 数据并生成 NFO 和海报，为媒体服务器整理元数据\n适合 NAS 用户、家庭实验室爱好者及需要管理本地媒体库的 Plex/Emby/Jellyfin 用户\n支持硬链接或 STRM 模式，不移动原始文件，保持原文件位置不变",
+      "stars": 7467,
+      "language": "",
+      "topics": [
+        "docker",
+        "emby",
+        "homelab",
+        "jav",
+        "jellyfin",
+        "kodi",
+        "media-organizer",
+        "media-server",
+        "metadata",
+        "metadata-scraper",
+        "movie",
+        "nas",
+        "nfo",
+        "plex",
+        "scraper",
+        "self-hosted",
+        "tinymediamanager",
+        "tmdb",
+        "tmdb-api"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2019-05-26",
+      "first_date": "2026-12-30",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "aleksey-hoffman/sigma-file-manager",
+      "url": "https://github.com/aleksey-hoffman/sigma-file-manager",
+      "description": "\"Sigma File Manager\" is a free, open-source, quickly evolving, modern file manager (explorer / browser) app for Windows and Linux.",
+      "summary": "为 Windows 和 Linux 提供免费开源的现代化文件管理替代方案\n适合 Windows 和 Linux 用户寻找现代化文件管理替代体验\n基于 Tauri 和 Vue 构建，性能极佳且快速演进",
+      "stars": 7221,
+      "language": "TypeScript",
+      "topics": [
+        "alternative",
+        "app",
+        "file-manager",
+        "filemanager",
+        "modern-applications",
+        "rust",
+        "tauri",
+        "tauri-app",
+        "vue"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2021-05-25",
+      "first_date": "2026-12-30",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "jhaizhou-ops/d2r-mobile",
+      "url": "https://github.com/jhaizhou-ops/d2r-mobile",
+      "description": "Open-source compatibility layer for Diablo II: Resurrected with the Reign of the Warlock expansion. Runs your own Switch copy natively on iPhone, iPad, Mac, Android and HarmonyOS — full touch controls, 60 fps, new endgame modes. Bring your own game files. 开源的《暗黑破坏神 II：狱火重生》术士君临 iOS / macOS / 安卓 / 鸿蒙兼容层",
+      "summary": "为《暗黑破坏神 II：狱火重生》术士君临扩展提供开源兼容层，支持在 iPhone、iPad、Mac、Android 和 HarmonyOS 上运行 Switch 版游戏\n适合拥有 Switch 版游戏文件的玩家，希望在手机、平板或鸿蒙设备上体验 60fps 游戏的硬核玩家\n亮点在于支持全触控操作、60fps 流畅运行，并覆盖了包括鸿蒙在内的主流移动平台",
+      "stars": 5525,
+      "language": "C",
+      "topics": [
+        "android",
+        "compatibility-layer",
+        "diablo-2-resurrected",
+        "diablo2",
+        "game-port",
+        "harmonyos",
+        "ios",
+        "ipad",
+        "iphone",
+        "mac",
+        "macos",
+        "metal",
+        "reign-of-the-warlock",
+        "vulkan"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-10-12",
+      "first_date": "2026-10-27",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30",
+        "2026-11-21",
+        "2026-11-17",
+        "2026-11-13",
+        "2026-11-09",
+        "2026-11-04",
+        "2026-10-31",
+        "2026-10-27"
+      ],
+      "times": 8
+    },
+    {
+      "full_name": "termux/termux-x11",
+      "url": "https://github.com/termux/termux-x11",
+      "description": "Termux X-server add-on.",
+      "summary": "为 Termux 提供一个 X11 服务器，使安卓设备能够运行带图形界面的 Linux 应用程序\n适合需要在 Termux 中运行桌面级图形界面的开发者或 Linux 极客\n作为 Termux 的人气插件，实现了在安卓设备上运行完整的 Linux 图形界面环境",
+      "stars": 5459,
+      "language": "Java",
+      "topics": [
+        "android",
+        "graphics",
+        "linux",
+        "termux",
+        "x11"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2019-08-25",
+      "first_date": "2026-12-30",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+      "summary": "为 AI 代理提供 3D 建模、光照和渲染引擎，解决其缺乏 3D 可视化能力的问题\n适合开发 AI Agent 或需要 3D 渲染功能的开发者\n单文件无依赖，专为 AI 代理设计的轻量级 3D 引擎",
+      "stars": 5028,
+      "language": "Python",
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle",
+        "render",
+        "rendering"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-18",
+      "first_date": "2026-12-21",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30",
+        "2026-12-25",
+        "2026-12-21"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "Zitann/HarmonyOS-Haps",
+      "url": "https://github.com/Zitann/HarmonyOS-Haps",
+      "description": "⚡️鸿蒙Next Hap安装包合集，如果您觉得有帮助，还请点亮一下 Star 🌟 哦~ 万分感谢！",
+      "summary": "解决什么：提供鸿蒙Next Hap安装包合集，方便用户获取和安装\n适合谁：对鸿蒙Next系统感兴趣的开发者或爱好者\n亮点：鸿蒙Next Hap安装包的集中集合，涨星最快",
+      "stars": 4409,
+      "language": "Python",
+      "topics": [
+        "harmonyos",
+        "harmonyos-next"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2024-11-15",
+      "first_date": "2026-10-24",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30",
+        "2026-11-28",
+        "2026-11-14",
+        "2026-11-10",
+        "2026-11-02",
+        "2026-10-28",
+        "2026-10-24"
+      ],
+      "times": 7
+    },
+    {
+      "full_name": "ericniebler/range-v3",
+      "url": "https://github.com/ericniebler/range-v3",
+      "description": "Range library for C++14/17/20, basis for C++20's std::ranges",
+      "summary": "掌握 C++ 迭代器适配器、算法组合子设计以及模板元编程的高级应用\n适合希望深入理解 C++20 标准库设计思路或精通函数式编程与模板元编程的进阶开发者\n建议从 `view` 模块入手，理解视图组合机制，再深入核心的 `range` 和算法实现",
+      "stars": 4381,
+      "language": "C++",
+      "topics": [
+        "c-plus-plus",
+        "iterator",
+        "proposal",
+        "range",
+        "range-library"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2013-11-11",
+      "first_date": "2026-11-20",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30",
+        "2026-12-11",
+        "2026-11-20"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "zuhairhalawa/AdvisoryGuard",
+      "url": "https://github.com/zuhairhalawa/AdvisoryGuard",
+      "description": "Catch accidental data loss and risky metadata changes in security advisories before publication.",
+      "summary": "防止安全建议在发布前发生意外数据丢失或元数据修改\n适合需要发布或审核安全建议的供应链安全团队\n专门用于发布前验证 OSV 格式安全建议的 CLI 工具",
+      "stars": 2858,
+      "language": "TypeScript",
+      "topics": [
+        "cli",
+        "cvss",
+        "osv",
+        "security",
+        "security-advisories",
+        "supply-chain-security",
+        "typescript"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-10-26",
+      "first_date": "2026-12-30",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "summary": "为 AI 代理提供在 Windows 上使用 Google Flow 账户生成图像和视频的免费开源工具\n适合需要通过 Claude、ChatGPT 或 Cursor 等桌面端 AI 工具调用 Google Flow 的开发者\n基于 Electron 的开源 Windows 桌面应用，支持多种 AI 代理无缝接入 Google Flow",
+      "stars": 2084,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app",
+        "electron",
+        "google-flow",
+        "image-generation",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "rest-api",
+        "veo",
+        "video-generation",
+        "windows"
+      ],
+      "categories": [
+        "Windows",
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-12-29",
+      "first_date": "2026-12-30",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "thom-heinrich/piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
+      "summary": "解决如何通过链接将 LLM 连接到任意受控工具（如终端、屏幕共享等）的问题\n适合需要为 LLM 添加终端、屏幕共享等高级功能的开发者或 AI Agent 用户\n亮点是 PCP 协议，只需一个链接即可将 LLM 连接到任何受控事物",
+      "stars": 1960,
+      "language": "Python",
+      "topics": [
+        "agent-to-agent",
+        "ai-agents",
+        "capability-urls",
+        "hypermedia",
+        "llm",
+        "mcp",
+        "model-context-protocol",
+        "multi-agent",
+        "pcp",
+        "pirate-context-protocol",
+        "python",
+        "self-hosted"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-20",
+      "first_date": "2026-12-24",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30",
+        "2026-12-24"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "fournarin/claymation",
+      "url": "https://github.com/fournarin/claymation",
+      "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+      "summary": "解决什么：将手绘图像转化为逐帧动画，实现粘土风格的动态效果\n适合谁：动画设计师、创意开发者或需要为代码代理添加动画功能的用户\n亮点：基于three.js的粘土动画工具，可轻松实现手绘逐帧动画",
+      "stars": 1946,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "claymation",
+        "codex",
+        "creative-coding",
+        "procedural-animation",
+        "stop-motion",
+        "threejs",
+        "webgl"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-11",
+      "first_date": "2026-12-30",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "AliSharjeell/BUADive",
+      "url": "https://github.com/AliSharjeell/BUADive",
+      "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "summary": "解决什么：一款基于 Rust 开发的超快速计算机使用代理，支持语音交互和任务中途调整\n适合谁：需要通过语音控制电脑、追求高效自动化操作的 Windows 用户\n亮点：利用 Rust 实现的极速响应语音助手，支持任务中实时语音指令调整",
+      "stars": 1064,
+      "language": "Rust",
+      "topics": [
+        "ai-agent",
+        "computer-use",
+        "computer-vision",
+        "desktop-automation",
+        "local-first",
+        "rust",
+        "speech-recognition",
+        "ui-automation",
+        "voice-control",
+        "windows"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-25",
+      "first_date": "2026-12-30",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "nassim-arifette/mobile-runner",
+      "url": "https://github.com/nassim-arifette/mobile-runner",
+      "description": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
+      "summary": "在本地电脑上同时运行 Android 和 iOS 模拟器，支持 AI 代理自动化测试\n适合需要跨平台测试或使用 AI Agent 进行自动化测试的开发者\n基于 Rust 的高性能工具，支持 MCP 协议，近期涨星最快",
+      "stars": 909,
+      "language": "Rust",
+      "topics": [
+        "adb",
+        "ai-agents",
+        "android-emulator",
+        "appium",
+        "cross-platform",
+        "ios-simulator",
+        "mcp-server",
+        "mobile-testing",
+        "model-context-protocol",
+        "rust",
+        "test-automation"
+      ],
+      "categories": [
+        "安卓",
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-12-18",
+      "first_date": "2026-12-30",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "times": 1
+    },
     {
       "full_name": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
@@ -2024,44 +2626,6 @@
       "times": 1
     },
     {
-      "full_name": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "summary": "解决大语言模型难以理解并实际操作浏览器游戏机制的问题，提供基于浏览器的强化学习环境\n适合AI研究人员、强化学习开发者以及探索游戏化学习与AI交互的教育科技从业者\n允许LLM直接在浏览器中通过强化学习玩各种游戏，无需复杂配置",
-      "stars": 9459,
-      "language": "JavaScript",
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "browser-games",
-        "edtech",
-        "game-based-learning",
-        "game-development",
-        "game-generation",
-        "llm",
-        "reinforcement-learning",
-        "rl-environment"
-      ],
-      "categories": [
-        "AI"
-      ],
-      "platforms": [
-        "AI"
-      ],
-      "pick": "ai",
-      "slot": "AI",
-      "kind": "search",
-      "created_at": "2026-12-06",
-      "first_date": "2026-12-08",
-      "last_date": "2026-12-26",
-      "dates": [
-        "2026-12-26",
-        "2026-12-13",
-        "2026-12-08"
-      ],
-      "times": 3
-    },
-    {
       "full_name": "mg-chao/snow-shot",
       "url": "https://github.com/mg-chao/snow-shot",
       "description": "A free, open-source screenshot tool and screen recorder for Windows and macOS. Take scrolling screenshots, annotate them, and pin them above other windows. Built-in tools include offline OCR and screenshot translation. 免费开源截图工具与录屏软件，支持滚动长截图、标注和贴图，内置离线 OCR 文字识别、截图翻译等效率工具。",
@@ -2445,74 +3009,6 @@
       "times": 4
     },
     {
-      "full_name": "Kludex/starlette",
-      "url": "https://github.com/Kludex/starlette",
-      "description": "The little ASGI framework that shines. 🌟",
-      "summary": "学什么：深入理解 ASGI 协议与异步 I/O 模型，掌握中间件链式调用与路由分发的设计精髓\n适合谁：适合希望掌握现代 Python 异步 Web 开发范式，并想深入了解 ASGI 标准落地的进阶开发者\n怎么读：建议先阅读 app.py 和 routing.py，再深入 middleware.py 理解请求处理流程",
-      "stars": 12858,
-      "language": "Python",
-      "topics": [
-        "asgi",
-        "async",
-        "http",
-        "python",
-        "websockets"
-      ],
-      "categories": [
-        "Python"
-      ],
-      "platforms": [
-        "Python"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2018-06-25",
-      "first_date": "2026-10-23",
-      "last_date": "2026-12-25",
-      "dates": [
-        "2026-12-25",
-        "2026-12-22",
-        "2026-12-21",
-        "2026-12-20",
-        "2026-12-18",
-        "2026-12-17",
-        "2026-12-14",
-        "2026-12-13",
-        "2026-12-12",
-        "2026-12-09",
-        "2026-12-08",
-        "2026-12-06",
-        "2026-12-05",
-        "2026-12-04",
-        "2026-12-02",
-        "2026-12-01",
-        "2026-11-30",
-        "2026-11-27",
-        "2026-11-25",
-        "2026-11-23",
-        "2026-11-22",
-        "2026-11-21",
-        "2026-11-18",
-        "2026-11-15",
-        "2026-11-14",
-        "2026-11-13",
-        "2026-11-12",
-        "2026-11-11",
-        "2026-11-08",
-        "2026-11-07",
-        "2026-11-06",
-        "2026-11-05",
-        "2026-11-03",
-        "2026-10-30",
-        "2026-10-26",
-        "2026-10-25",
-        "2026-10-24",
-        "2026-10-23"
-      ],
-      "times": 38
-    },
-    {
       "full_name": "PurpleDoubleD/locally-uncensored",
       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
@@ -2683,44 +3179,6 @@
         "2026-12-17"
       ],
       "times": 3
-    },
-    {
-      "full_name": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
-      "summary": "为 AI 代理提供 3D 建模、光照和渲染功能，支持路径追踪\n适合需要 3D 可视化、CAD 建模或路径追踪功能的 AI Agent 开发者\n单文件轻量级设计，无任何外部依赖",
-      "stars": 3894,
-      "language": "Python",
-      "topics": [
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools",
-        "mcp",
-        "path-tracing",
-        "rattle",
-        "render",
-        "rendering"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI"
-      ],
-      "pick": "ai",
-      "slot": "AI",
-      "kind": "search",
-      "created_at": "2026-12-18",
-      "first_date": "2026-12-21",
-      "last_date": "2026-12-25",
-      "dates": [
-        "2026-12-25",
-        "2026-12-21"
-      ],
-      "times": 2
     },
     {
       "full_name": "yetone/alma",
@@ -3262,46 +3720,6 @@
         "2026-12-20"
       ],
       "times": 2
-    },
-    {
-      "full_name": "thom-heinrich/piratecontextprotocol",
-      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-      "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
-      "summary": "该项目旨在通过链接连接 LLM 与任何事物，无需插件、SDK 或供应商批准\n适合希望在不依赖特定供应商的情况下，将 LLM 连接到任何事物的 AI 开发者及自托管用户\n利用 GET 请求作为通用接口，通过链接实现无依赖的 LLM 连接",
-      "stars": 562,
-      "language": "Python",
-      "topics": [
-        "agent-to-agent",
-        "ai-agents",
-        "capability-urls",
-        "hypermedia",
-        "llm",
-        "mcp",
-        "model-context-protocol",
-        "multi-agent",
-        "pcp",
-        "pirate-context-protocol",
-        "python",
-        "self-hosted"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-20",
-      "first_date": "2026-12-24",
-      "last_date": "2026-12-24",
-      "dates": [
-        "2026-12-24"
-      ],
-      "times": 1
     },
     {
       "full_name": "KnifeLemon/Filee",
@@ -7214,38 +7632,6 @@
       "times": 1
     },
     {
-      "full_name": "ericniebler/range-v3",
-      "url": "https://github.com/ericniebler/range-v3",
-      "description": "Range library for C++14/17/20, basis for C++20's std::ranges",
-      "summary": "学什么：理解 C++ 标准库扩展的设计思想和实现技巧，学习组合子模式的应用\n适合谁：有一定 C++ 基础，对 STL 扩展和函数式编程感兴趣的读者\n怎么读：从核心 Range 和 View 概念入手，逐步阅读 Adapter 和 Generator 的实现",
-      "stars": 4378,
-      "language": "C++",
-      "topics": [
-        "c-plus-plus",
-        "iterator",
-        "proposal",
-        "range",
-        "range-library"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2013-11-11",
-      "first_date": "2026-11-20",
-      "last_date": "2026-12-11",
-      "dates": [
-        "2026-12-11",
-        "2026-11-20"
-      ],
-      "times": 2
-    },
-    {
       "full_name": "ybblab/Jiumi",
       "url": "https://github.com/ybblab/Jiumi",
       "description": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.",
@@ -10769,39 +11155,6 @@
       "times": 5
     },
     {
-      "full_name": "Zitann/HarmonyOS-Haps",
-      "url": "https://github.com/Zitann/HarmonyOS-Haps",
-      "description": "⚡️鸿蒙Next Hap安装包合集，如果您觉得有帮助，还请点亮一下 Star 🌟 哦~ 万分感谢！",
-      "summary": "提供鸿蒙Next系统的HAP安装包合集资源\n鸿蒙开发者及需要安装包资源的用户\n收录鸿蒙Next HAP安装包，近期涨星最快",
-      "stars": 4164,
-      "language": "Python",
-      "topics": [
-        "harmonyos",
-        "harmonyos-next"
-      ],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2024-11-15",
-      "first_date": "2026-10-24",
-      "last_date": "2026-11-28",
-      "dates": [
-        "2026-11-28",
-        "2026-11-14",
-        "2026-11-10",
-        "2026-11-02",
-        "2026-10-28",
-        "2026-10-24"
-      ],
-      "times": 6
-    },
-    {
       "full_name": "riveran0226/windows-explorer-blur-mica",
       "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
       "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
@@ -12848,52 +13201,6 @@
         "2026-11-21"
       ],
       "times": 1
-    },
-    {
-      "full_name": "jhaizhou-ops/d2r-mobile",
-      "url": "https://github.com/jhaizhou-ops/d2r-mobile",
-      "description": "Open-source compatibility layer for Diablo II: Resurrected with the Reign of the Warlock expansion. Runs your own Switch copy natively on iPhone, iPad, Mac, Android and HarmonyOS — full touch controls, 60 fps, new endgame modes. Bring your own game files. 开源的《暗黑破坏神 II：狱火重生》术士君临 iOS / macOS / 安卓 / 鸿蒙兼容层",
-      "summary": "为《暗黑破坏神 II：狱火重生》提供跨平台兼容层，支持在移动设备上运行 Switch 版游戏文件\n适合拥有 Switch 版游戏文件的玩家，希望在 iPhone、iPad、Mac 或安卓设备上流畅游玩《暗黑破坏神 II》\n支持鸿蒙系统，提供原生性能、触控操作及 60 帧流畅体验",
-      "stars": 5355,
-      "language": "C",
-      "topics": [
-        "android",
-        "compatibility-layer",
-        "diablo-2-resurrected",
-        "diablo2",
-        "game-port",
-        "harmonyos",
-        "ios",
-        "ipad",
-        "iphone",
-        "mac",
-        "macos",
-        "metal",
-        "reign-of-the-warlock",
-        "vulkan"
-      ],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "growth",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-10-12",
-      "first_date": "2026-10-27",
-      "last_date": "2026-11-21",
-      "dates": [
-        "2026-11-21",
-        "2026-11-17",
-        "2026-11-13",
-        "2026-11-09",
-        "2026-11-04",
-        "2026-10-31",
-        "2026-10-27"
-      ],
-      "times": 7
     },
     {
       "full_name": "modelflare-ai/AnyModelBot",
