@@ -1,14 +1,133 @@
 {
-  "generated_at": "2026-12-30T05:56:20.224097+00:00",
-  "total": 484,
-  "occurrences": 982,
+  "generated_at": "2026-12-31T05:59:08.901247+00:00",
+  "total": 493,
+  "occurrences": 997,
   "projects": [
+    {
+      "full_name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "description": "A stupidly fast language for building anything.",
+      "summary": "解决什么：一个极速编程语言，用于构建各种应用\n适合谁：开发者需要快速构建工具或系统时使用\n亮点：编译速度极快，专为效率设计",
+      "stars": 29633,
+      "language": "C",
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-12-12",
+      "first_date": "2026-12-23",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31",
+        "2026-12-27",
+        "2026-12-23"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+      "summary": "解决什么：在安卓设备上原生运行未修改的iOS系统，无需Root或模拟器\n适合谁：适合希望在安卓手机上直接运行iOS及其衍生系统（如iPadOS）的用户\n亮点：支持原生运行iOS、iPadOS、macOS等多系统，无需Root",
+      "stars": 24343,
+      "language": "C++",
+      "topics": [
+        "android",
+        "homeview",
+        "ios",
+        "ios-on-android",
+        "ipados",
+        "macos",
+        "tvos",
+        "watchos"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-12-09",
+      "first_date": "2026-12-23",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31",
+        "2026-12-27",
+        "2026-12-23"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "PopostAI/popost",
+      "url": "https://github.com/PopostAI/popost",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "summary": "解决什么：使用AI工具重新制作热门视频和图片帖子，将来自TikTok、Instagram和YouTube等平台的链接转换为可编辑项目\n适合谁：社交媒体创作者、营销人员或任何需要自动化内容创作和再利用的人\n亮点：提供200多种模板和20多种AI代理支持，包括Codex和Claude Code，可本地免费运行",
+      "stars": 13761,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "carousel-generator",
+        "claude-code",
+        "codex",
+        "content-creation",
+        "content-repurposing",
+        "image-editing",
+        "image-generation",
+        "instagram",
+        "post-to-code",
+        "social-media",
+        "tiktok",
+        "video-automation",
+        "video-clone",
+        "video-editing",
+        "video-generation",
+        "xiaohongshu",
+        "youtube"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-19",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31",
+        "2026-12-27",
+        "2026-12-23",
+        "2026-12-19",
+        "2026-12-15"
+      ],
+      "times": 5
+    },
     {
       "full_name": "Kludex/starlette",
       "url": "https://github.com/Kludex/starlette",
       "description": "The little ASGI framework that shines. 🌟",
-      "summary": "学什么：掌握 ASGI 协议规范、异步编程模型及中间件设计模式\n适合谁：适合有一定 Python 基础，想深入理解 ASGI 协议及 Web 框架底层架构的进阶开发者\n怎么读：建议从核心路由机制和中间件实现入手，再阅读 ASGI 应用入口",
-      "stars": 12865,
+      "summary": "学什么：理解 ASGI 框架设计，学习异步编程中路由和中间件的应用\n适合谁：有一定 Python 基础和异步编程经验的开发者，想学习轻量级框架设计\n怎么读：先阅读核心的 router 和 middleware 模块，再逐步探索请求处理流程",
+      "stars": 12868,
       "language": "Python",
       "topics": [
         "asgi",
@@ -28,8 +147,9 @@
       "kind": "learn",
       "created_at": "2018-06-25",
       "first_date": "2026-10-23",
-      "last_date": "2026-12-30",
+      "last_date": "2026-12-31",
       "dates": [
+        "2026-12-31",
         "2026-12-30",
         "2026-12-25",
         "2026-12-22",
@@ -70,7 +190,479 @@
         "2026-10-24",
         "2026-10-23"
       ],
-      "times": 39
+      "times": 40
+    },
+    {
+      "full_name": "munificent/craftinginterpreters",
+      "url": "https://github.com/munificent/craftinginterpreters",
+      "description": "Repository for the book \"Crafting Interpreters\"",
+      "summary": "学什么：深入理解解释器设计原理，掌握词法分析、语法分析、解释执行等核心实现\n适合谁：有一定编程基础，对编译原理和解释器实现感兴趣的读者\n怎么读：从词法分析器和语法分析器开始，逐步深入到解释执行和类型系统",
+      "stars": 11258,
+      "language": "HTML",
+      "topics": [
+        "book",
+        "bytecode",
+        "c",
+        "compiler",
+        "interpreter",
+        "java",
+        "language",
+        "lox",
+        "markdown",
+        "parser",
+        "scripting-language"
+      ],
+      "categories": [
+        "C"
+      ],
+      "platforms": [
+        "C"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2017-01-15",
+      "first_date": "2026-11-25",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31",
+        "2026-12-15",
+        "2026-11-25"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "summary": "复刻 Vox、Kurzgesagt 等 100+ 个 YouTube 频道的 3D 动画视觉风格，实现零成本视频生成\n使用 Claude Code、Codex 或 Cursor 的开发者，以及需要制作无脸 YouTube 视频的内容创作者\n纯 Three.js 和 Canvas 代码实现，$0 AI 视频成本，支持多种 AI 编程工具",
+      "stars": 8066,
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex",
+        "codex-skill",
+        "cursor",
+        "data-visualization",
+        "explainer-video",
+        "faceless-youtube",
+        "google-antigravity",
+        "manim",
+        "mcp-server",
+        "motion-graphics",
+        "product-launch",
+        "remotion",
+        "threejs",
+        "video-generation",
+        "webgl",
+        "youtube-automation"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-06",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31",
+        "2026-12-24",
+        "2026-12-20",
+        "2026-12-15"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "grapedjuice/aeri",
+      "url": "https://github.com/grapedjuice/aeri",
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+      "summary": "解决什么：一个快速的、跨平台的 YouTube Music 桌面应用，使用 Rust 构建，无需 Electron，支持同步卡拉OK歌词和 30 种主题\n适合谁：喜欢原生应用体验的 YouTube Music 用户，希望在 Windows、macOS 和 Linux 上获得流畅的音乐播放和歌词同步功能\n亮点：纯 Rust 打造的跨平台 YouTube Music 客户端，提供原生性能和同步歌词等特色功能",
+      "stars": 7182,
+      "language": "Rust",
+      "topics": [
+        "cross-platform",
+        "desktop-app",
+        "discord-rich-presence",
+        "egui",
+        "electron-alternative",
+        "lastfm",
+        "linux",
+        "lyrics",
+        "macos",
+        "music-player",
+        "native-app",
+        "rodio",
+        "rust",
+        "rust-gui",
+        "synced-lyrics",
+        "windows",
+        "youtube-music",
+        "youtube-music-client",
+        "youtube-music-desktop"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-10-06",
+      "first_date": "2026-12-31",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "mbrlabs/Lorien",
+      "url": "https://github.com/mbrlabs/Lorien",
+      "description": "Infinite canvas drawing/whiteboarding app for Windows, Linux and macOS. Made with Godot.",
+      "summary": "提供在无限画布上进行绘图、笔记和矢量图形创作的工具，支持 Windows、Linux 和 macOS\n适合需要无限画布进行头脑风暴、笔记记录和矢量绘图的设计师、学生或创意专业人士\n基于 Godot 引擎构建的跨平台无限画布绘图与白板工具",
+      "stars": 6937,
+      "language": "GDScript",
+      "topics": [
+        "drawing-app",
+        "godot-engine",
+        "infinite-canvas",
+        "note-taking",
+        "notebook",
+        "vector-graphics",
+        "whiteboard"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2021-05-05",
+      "first_date": "2026-12-31",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "summary": "解决 NVIDIA GPU 在 Windows、Linux 和 Hackintosh 系统中的 UEFI 锁定问题，支持 RTX 20/30/40 等多代显卡\n适合需要在 Windows、Linux 或 Hackintosh 系统上解锁 GPU 功能（如 GPC/TPC）的技术爱好者\n基于 Rust 开发，支持 SEC2 清洗和任意 PLM 攻击，是目前涨星最快的 NVIDIA GPU 解锁工具",
+      "stars": 6322,
+      "language": "Rust",
+      "topics": [
+        "ad10x",
+        "ada",
+        "ampere",
+        "ga10x",
+        "gpc",
+        "gpu-unlock",
+        "linux",
+        "nv-uefi-unlocker",
+        "nvidia-gpu",
+        "rebar",
+        "tensor",
+        "tpc",
+        "tu10x",
+        "tu11x",
+        "turing",
+        "uefi",
+        "uefi-boot",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-10-26",
+      "first_date": "2026-12-31",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "spieglt/FlyingCarpet",
+      "url": "https://github.com/spieglt/FlyingCarpet",
+      "description": "Cross-platform AirDrop. File transfer between Android, iOS, Linux, macOS, and Windows over ad hoc WiFi. No network infrastructure required, just two devices with WiFi chips (and optionally Bluetooth) in close range.",
+      "summary": "实现跨平台设备间通过自组网 WiFi 进行点对点文件传输\n需要在无网络环境下进行跨平台文件传输的用户\n覆盖 Android、iOS、Linux、macOS 和 Windows 的跨平台文件传输",
+      "stars": 5429,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "bluetooth",
+        "bluetooth-low-energy",
+        "cross-platform",
+        "f-droid",
+        "fdroid",
+        "file-transfer",
+        "ios",
+        "kotlin",
+        "linux",
+        "macos",
+        "rust",
+        "tauri",
+        "windows",
+        "wireless"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2017-07-30",
+      "first_date": "2026-12-31",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "hridaya423/kelvin",
+      "url": "https://github.com/hridaya423/kelvin",
+      "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
+      "summary": "用 Rust 重构 PCB 设计体验，兼容 KiCad 10 项目，支持 AI 代理辅助\n适合电子工程师及 KiCad 用户，特别是希望利用 AI 代理进行辅助设计的开发者\n亮点是高性能 Rust 实现，支持 AI 代理通过 MCP 服务器交互",
+      "stars": 1583,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "autorouter",
+        "claude-code",
+        "eda",
+        "electronics",
+        "kicad",
+        "mcp",
+        "mcp-server",
+        "pcb",
+        "pcb-design",
+        "rust",
+        "wgpu"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-03",
+      "first_date": "2026-12-31",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "LocalMaxxer/LocalMaxxer",
+      "url": "https://github.com/LocalMaxxer/LocalMaxxer",
+      "description": "Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust + Vulkan engine for Windows, Mac and Linux.",
+      "summary": "在消费级显卡上实现高性能、离线且免费的本地 AI 模型推理\n需要在 Windows、Mac 或 Linux 上运行私有、离线大模型的开发者或用户\n利用 Rust 和 Vulkan 引擎，在 8GB 显存上实现超高速推理",
+      "stars": 1395,
+      "language": "Rust",
+      "topics": [
+        "ai-agent",
+        "local-ai",
+        "local-llm",
+        "mixture-of-experts",
+        "moe",
+        "offline-ai",
+        "qwen",
+        "qwen4",
+        "rust",
+        "speculative-decoding",
+        "strata",
+        "vulkan"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-15",
+      "first_date": "2026-12-31",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Peteroooooooo/remote-control",
+      "url": "https://github.com/Peteroooooooo/remote-control",
+      "description": "Account-free cross-platform remote desktop, terminal and AI Agent control (Windows, macOS, Linux, Android, iOS, HarmonyOS).",
+      "summary": "解决什么：实现无需账号的跨平台远程桌面、终端和 AI Agent 控制，支持 Windows、macOS、Linux、Android、iOS 和 HarmonyOS\n适合谁：需要远程访问和控制不同设备上桌面、终端或 AI Agent 的用户，尤其适用于跨平台工作环境\n亮点：提供跨平台、无账号的远程控制解决方案，支持多种系统和应用场景",
+      "stars": 1070,
+      "language": "Rust",
+      "topics": [
+        "ai-agent",
+        "claude-code",
+        "computer-use",
+        "game-streaming",
+        "gamepad",
+        "harmonyos",
+        "iroh",
+        "low-latency",
+        "p2p",
+        "quic",
+        "rdp",
+        "remote-access",
+        "remote-control",
+        "remote-desktop",
+        "rust",
+        "screen-sharing",
+        "self-hosted",
+        "teamviewer-alternative",
+        "virtual-display",
+        "wayland"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-11-18",
+      "first_date": "2026-12-31",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "LeoBernazzoli/co-op",
+      "url": "https://github.com/LeoBernazzoli/co-op",
+      "description": "Catch the merge conflict before your coding agent writes it. Plugin for teams on Claude Code, Codex and other coding agents, with a small relay your team runs.",
+      "summary": "防止 AI 编码代理在写入代码前产生 Git 合并冲突\n使用 Claude Code、Codex 等工具的团队开发者\n通过中继服务协调多 AI 代理协作，避免冲突",
+      "stars": 878,
+      "language": "JavaScript",
+      "topics": [
+        "agent-coordination",
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding-agents",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugin",
+        "codex",
+        "coding-agents",
+        "collaboration",
+        "developer-tools",
+        "git",
+        "git-merge",
+        "git-worktree",
+        "merge-conflict",
+        "merge-conflicts",
+        "multi-agent",
+        "parallel-agents",
+        "self-hosted",
+        "team-collaboration"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-15",
+      "first_date": "2026-12-31",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "ShintoKosei/apple-cross-action",
+      "url": "https://github.com/ShintoKosei/apple-cross-action",
+      "description": "Zero-Mac, zero-Xcode 5-OS Apple toolchain (macOS, iOS/iPadOS, watchOS, tvOS, visionOS) across Linux, native Windows, WSL2, Android Termux, HarmonyOS 7 & iOS/iPadOS a-Shell: 13-language cross-compiler, pure-Rust SIMD codesign/UDZO DMG/IPA/PKG packager & TestFlight uploader.",
+      "summary": "解决无需 Mac 和 Xcode，在 Linux、Windows、WSL2、Android 和 HarmonyOS 等非 Apple 环境下编译、签名和打包 Apple 应用程序的问题\n适合需要在非 Apple 平台（如 Linux、Windows、Android）上为 iOS、macOS 等构建应用的开发者\n纯 Rust 实现的跨平台工具链，支持 13 种语言交叉编译及 DMG/IPA/PKG 打包",
+      "stars": 253,
+      "language": "Python",
+      "topics": [
+        "codesign",
+        "cross-compilation",
+        "cuda",
+        "dmg",
+        "github-actions",
+        "gpu",
+        "gpu-acceleration",
+        "harmonyos",
+        "ios",
+        "ipados",
+        "mach-o",
+        "macos",
+        "metal",
+        "rust",
+        "swift",
+        "swiftui",
+        "termux",
+        "vulkan",
+        "webassembly",
+        "windows"
+      ],
+      "categories": [
+        "安卓",
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-12-26",
+      "first_date": "2026-12-31",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31"
+      ],
+      "times": 1
     },
     {
       "full_name": "HKUDS/Game-Anything",
@@ -1829,122 +2421,6 @@
       "times": 6
     },
     {
-      "full_name": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-      "summary": "在 Android 设备上原生运行未修改的 iOS 系统，支持 iPadOS、macOS、watchOS 和 tvOS\n适合想要在 Android 设备上体验 iOS 系统或运行 iOS 应用的用户\n无需 root 或模拟器，直接在 Android 上原生运行 iOS",
-      "stars": 21695,
-      "language": "C++",
-      "topics": [
-        "android",
-        "homeview",
-        "ios",
-        "ios-on-android",
-        "ipados",
-        "macos",
-        "tvos",
-        "watchos"
-      ],
-      "categories": [
-        "安卓"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-12-09",
-      "first_date": "2026-12-23",
-      "last_date": "2026-12-27",
-      "dates": [
-        "2026-12-27",
-        "2026-12-23"
-      ],
-      "times": 2
-    },
-    {
-      "full_name": "anomalyco/blood",
-      "url": "https://github.com/anomalyco/blood",
-      "description": "A stupidly fast language for building anything.",
-      "summary": "提供一种极其快速且通用的编程语言，用于构建各类应用。\n适合追求极致性能和类型安全的开发者，用于构建系统工具或应用。\n采用 C 语言实现，支持精炼类型，性能极其出色且近期涨星最快。",
-      "stars": 14104,
-      "language": "C",
-      "topics": [
-        "blood",
-        "cli",
-        "compiler",
-        "programming-language",
-        "refinement-types"
-      ],
-      "categories": [
-        "Linux"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-12-12",
-      "first_date": "2026-12-23",
-      "last_date": "2026-12-27",
-      "dates": [
-        "2026-12-27",
-        "2026-12-23"
-      ],
-      "times": 2
-    },
-    {
-      "full_name": "PopostAI/popost",
-      "url": "https://github.com/PopostAI/popost",
-      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-      "summary": "利用 AI 代理将多平台链接重制为可编辑的视频或图片项目\n适合需要快速重制或生成社交媒体内容（如小红书、TikTok）的用户\n本地免费运行，内置 200+ 模板和 20+ AI 代理",
-      "stars": 11825,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-video",
-        "carousel-generator",
-        "claude-code",
-        "codex",
-        "content-creation",
-        "content-repurposing",
-        "image-editing",
-        "image-generation",
-        "instagram",
-        "post-to-code",
-        "social-media",
-        "tiktok",
-        "video-automation",
-        "video-clone",
-        "video-editing",
-        "video-generation",
-        "xiaohongshu",
-        "youtube"
-      ],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-19",
-      "first_date": "2026-12-15",
-      "last_date": "2026-12-27",
-      "dates": [
-        "2026-12-27",
-        "2026-12-23",
-        "2026-12-19",
-        "2026-12-15"
-      ],
-      "times": 4
-    },
-    {
       "full_name": "Vencord/Vesktop",
       "url": "https://github.com/Vencord/Vesktop",
       "description": "Vesktop is a custom Discord App aiming to give you better performance and improve linux support",
@@ -3559,54 +4035,6 @@
         "2026-12-24"
       ],
       "times": 1
-    },
-    {
-      "full_name": "doorlessai/explainer-video",
-      "url": "https://github.com/doorlessai/explainer-video",
-      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "summary": "解决什么：利用 Three.js 和 Canvas 复刻 100+ 个病毒式 YouTube 3D 动画风格，实现零成本 AI 视频生成\n适合谁：适合使用 Claude Code、Cursor 等工具的 AI 开发者，以及需要制作无脸 YouTube 视频或产品发布视频的创作者\n亮点：纯代码生成动画，无需昂贵的 AI 视频成本，且可作为 Skill 集成到多种 AI 编程工具中",
-      "stars": 5902,
-      "language": "HTML",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "code-animation",
-        "codex",
-        "codex-skill",
-        "cursor",
-        "data-visualization",
-        "explainer-video",
-        "faceless-youtube",
-        "google-antigravity",
-        "manim",
-        "mcp-server",
-        "motion-graphics",
-        "product-launch",
-        "remotion",
-        "threejs",
-        "video-generation",
-        "webgl",
-        "youtube-automation"
-      ],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-06",
-      "first_date": "2026-12-15",
-      "last_date": "2026-12-24",
-      "dates": [
-        "2026-12-24",
-        "2026-12-20",
-        "2026-12-15"
-      ],
-      "times": 3
     },
     {
       "full_name": "richgel999/miniz",
@@ -6576,44 +7004,6 @@
         "2026-12-15"
       ],
       "times": 1
-    },
-    {
-      "full_name": "munificent/craftinginterpreters",
-      "url": "https://github.com/munificent/craftinginterpreters",
-      "description": "Repository for the book \"Crafting Interpreters\"",
-      "summary": "学什么：深入理解解释器设计原理，掌握词法分析、语法分析、语义分析等核心构建过程\n适合谁：对编程语言实现感兴趣，有一定编程基础，希望系统学习编译原理的读者\n怎么读：从词法分析器和语法分析器开始，逐步深入到解释执行和类型系统实现",
-      "stars": 11225,
-      "language": "HTML",
-      "topics": [
-        "book",
-        "bytecode",
-        "c",
-        "compiler",
-        "interpreter",
-        "java",
-        "language",
-        "lox",
-        "markdown",
-        "parser",
-        "scripting-language"
-      ],
-      "categories": [
-        "C"
-      ],
-      "platforms": [
-        "C"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2017-01-15",
-      "first_date": "2026-11-25",
-      "last_date": "2026-12-15",
-      "dates": [
-        "2026-12-15",
-        "2026-11-25"
-      ],
-      "times": 2
     },
     {
       "full_name": "samolego/Canta",
