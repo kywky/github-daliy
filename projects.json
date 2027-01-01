@@ -1,8 +1,667 @@
 {
-  "generated_at": "2026-12-31T05:59:08.901247+00:00",
-  "total": 493,
-  "occurrences": 997,
+  "generated_at": "2027-01-01T06:22:07.078010+00:00",
+  "total": 499,
+  "occurrences": 1012,
   "projects": [
+    {
+      "full_name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "summary": "解决什么：逆向工程任何软件，从应用行为到原生二进制\n适合谁：开发者、安全研究人员、需要深入理解软件内部工作原理的专业人士\n亮点：功能强大的逆向工程工具集，支持多种平台和语言",
+      "stars": 518571,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "blood",
+        "claude-code",
+        "cli",
+        "cpp",
+        "dsh-plugin",
+        "html",
+        "java",
+        "javascript",
+        "linux",
+        "mcp",
+        "nodejs",
+        "python",
+        "rea",
+        "react",
+        "rust",
+        "touhou",
+        "typescript"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-04-14",
+      "first_date": "2026-10-27",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2027-01-01",
+        "2026-12-26",
+        "2026-12-22",
+        "2026-12-18",
+        "2026-12-14",
+        "2026-12-09",
+        "2026-12-05",
+        "2026-11-30",
+        "2026-11-26",
+        "2026-11-22",
+        "2026-11-17",
+        "2026-11-13",
+        "2026-11-09",
+        "2026-11-04",
+        "2026-10-31",
+        "2026-10-27"
+      ],
+      "times": 16
+    },
+    {
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "将 DeepSeek、Claude 等 AI Agent 装入手机，实现本地运行及远程电脑控制\n适合需要在移动端便捷使用 AI 编码 Agent 的开发者，或需远程操控电脑的用户\n基于 Flutter 开发，近期涨星最快，支持多种主流 AI Agent",
+      "stars": 87668,
+      "language": "Dart",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-10-25",
+      "first_date": "2026-10-30",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2027-01-01",
+        "2026-12-28",
+        "2026-12-24",
+        "2026-12-20",
+        "2026-12-16",
+        "2026-12-12",
+        "2026-12-08",
+        "2026-12-04",
+        "2026-11-30",
+        "2026-11-26",
+        "2026-11-22",
+        "2026-11-18",
+        "2026-11-14",
+        "2026-11-10",
+        "2026-11-05",
+        "2026-11-01",
+        "2026-10-30"
+      ],
+      "times": 17
+    },
+    {
+      "full_name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "summary": "这是一个基于语音和屏幕的 macOS 桌面代理，旨在通过对话实现计算机操作控制\n适合需要在 macOS 上通过语音或屏幕操作进行自动化或交互的用户\n作为 OpenAI Skydive 的开源替代品，支持任意大模型，通过语音和屏幕实现精准操作",
+      "stars": 48382,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "categories": [
+        "Linux",
+        "Windows",
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux",
+        "Windows",
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-15",
+      "first_date": "2026-12-16",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2027-01-01",
+        "2026-12-28",
+        "2026-12-24",
+        "2026-12-20",
+        "2026-12-16"
+      ],
+      "times": 5
+    },
+    {
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "summary": "解决什么：为 Windows 用户打造一个现代风格的任务管理器，提供更流畅的界面和功能\n适合谁：Windows 用户，特别是喜欢简洁高效界面和系统监控功能的用户\n亮点：使用 Rust 和 GPUI Kit 开发的现代化 Windows 任务管理器",
+      "stars": 46773,
+      "language": "Rust",
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-10-12",
+      "first_date": "2026-12-06",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2027-01-01",
+        "2026-12-27",
+        "2026-12-22",
+        "2026-12-18",
+        "2026-12-14",
+        "2026-12-10",
+        "2026-12-06"
+      ],
+      "times": 7
+    },
+    {
+      "full_name": "wolfpld/tracy",
+      "url": "https://github.com/wolfpld/tracy",
+      "description": "Frame profiler",
+      "summary": "学什么：学习高性能 C++ 内存管理、多线程数据采集、客户端/服务端网络通信架构以及二进制数据序列化\n适合谁：适合希望深入理解 C++ 高级特性、多线程编程以及高性能系统设计的开发者\n怎么读：建议先从内存管理（环形缓冲区）和客户端数据采集模块入手，再逐步深入服务端通信与可视化逻辑",
+      "stars": 17360,
+      "language": "C++",
+      "topics": [
+        "gamedev",
+        "gamedev-library",
+        "gamedevelopment",
+        "library",
+        "performance",
+        "performance-analysis",
+        "profiler",
+        "profiling",
+        "profiling-library"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2020-03-17",
+      "first_date": "2026-11-22",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2027-01-01",
+        "2026-12-14",
+        "2026-11-22"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "summary": "解决什么：解决 AI 生成代码缺乏形式化验证和可靠性问题，确保生产就绪\n适合谁：使用 Cursor、Claude 或 Devin 等 AI 编程工具的开发者\n亮点：结合形式化验证与 AI 编程，确保代码逻辑正确且生产就绪",
+      "stars": 13112,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skill",
+        "agent-tools",
+        "agentic-engineering",
+        "ai-agent-skills",
+        "ai-code-review",
+        "ai-skills",
+        "claude-code-plugins",
+        "codex-skill",
+        "cursor-ai",
+        "devin",
+        "dsh-plugin",
+        "formal-methods",
+        "formal-verification",
+        "model-checking",
+        "mutation-testing",
+        "property-based-testing",
+        "qwen-code",
+        "skill-library",
+        "software-testing",
+        "verification"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-23",
+      "first_date": "2026-11-29",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2027-01-01",
+        "2026-12-28",
+        "2026-12-24",
+        "2026-12-20",
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-04",
+        "2026-11-29"
+      ],
+      "times": 8
+    },
+    {
+      "full_name": "Kludex/starlette",
+      "url": "https://github.com/Kludex/starlette",
+      "description": "The little ASGI framework that shines. 🌟",
+      "summary": "掌握 ASGI 协议规范、异步请求处理流程及中间件设计模式\n适合希望深入理解 ASGI 协议、Web 框架底层架构及异步编程模式的 Python 开发者\n建议从 routing.py 和 middleware.py 入手，理解核心机制后再通读 app.py",
+      "stars": 12873,
+      "language": "Python",
+      "topics": [
+        "asgi",
+        "async",
+        "http",
+        "python",
+        "websockets"
+      ],
+      "categories": [
+        "Python"
+      ],
+      "platforms": [
+        "Python"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2018-06-25",
+      "first_date": "2026-10-23",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2027-01-01",
+        "2026-12-31",
+        "2026-12-30",
+        "2026-12-25",
+        "2026-12-22",
+        "2026-12-21",
+        "2026-12-20",
+        "2026-12-18",
+        "2026-12-17",
+        "2026-12-14",
+        "2026-12-13",
+        "2026-12-12",
+        "2026-12-09",
+        "2026-12-08",
+        "2026-12-06",
+        "2026-12-05",
+        "2026-12-04",
+        "2026-12-02",
+        "2026-12-01",
+        "2026-11-30",
+        "2026-11-27",
+        "2026-11-25",
+        "2026-11-23",
+        "2026-11-22",
+        "2026-11-21",
+        "2026-11-18",
+        "2026-11-15",
+        "2026-11-14",
+        "2026-11-13",
+        "2026-11-12",
+        "2026-11-11",
+        "2026-11-08",
+        "2026-11-07",
+        "2026-11-06",
+        "2026-11-05",
+        "2026-11-03",
+        "2026-10-30",
+        "2026-10-26",
+        "2026-10-25",
+        "2026-10-24",
+        "2026-10-23"
+      ],
+      "times": 41
+    },
+    {
+      "full_name": "iodefog/VipVideo",
+      "url": "https://github.com/iodefog/VipVideo",
+      "description": "这是一个Mac/Windows聚合App，聚合常见电视/视频/音乐/小说。比如CCTV中央电视台直播免费观看, 爱奇艺、腾讯视频、芒果视频、优酷视频付费电影，VIP会员剧等免费观看，红果、河马短剧，bilibili、美剧、韩剧、日剧、网易云音乐、腾讯音乐、酷狗音乐、喜马拉雅、起点、七猫、有声小说等",
+      "summary": "聚合电视直播、视频网站VIP内容及音乐小说资源，解决用户多平台观看和付费会员观看的问题\n适合想要免费观看各大视频网站VIP内容、听音乐及看小说的Windows用户\n聚合了CCTV直播、主流视频网站VIP、音乐及小说资源，功能全面且免费",
+      "stars": 6628,
+      "language": "Objective-C",
+      "topics": [],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2018-03-20",
+      "first_date": "2027-01-01",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2027-01-01"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "expo/exact",
+      "url": "https://github.com/expo/exact",
+      "description": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.",
+      "summary": "解决什么：提供一种基于 Rust 的高性能方式来构建跨平台应用\n适合谁：适合需要开发跨平台原生应用的开发者\n亮点：使用 Rust 实现的高性能跨平台应用开发框架",
+      "stars": 6607,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "appkit",
+        "coding-agents",
+        "cross-platform",
+        "css",
+        "ios",
+        "linux",
+        "macos",
+        "native-apps",
+        "rust",
+        "swift",
+        "uikit",
+        "web"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-11-02",
+      "first_date": "2026-11-12",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2027-01-01",
+        "2026-11-16",
+        "2026-11-12"
+      ],
+      "times": 3
+    },
+    {
+      "full_name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "summary": "解决什么：用 Blood 语言编写一个无头浏览器，集成多种浏览器自动化框架\n适合谁：需要快速构建自动化测试或网络爬虫的开发者\n亮点：单文件集成多种自动化技术，简化无头浏览器开发",
+      "stars": 5983,
+      "language": "JavaScript",
+      "topics": [
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "headless-browser",
+        "mcp",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "web-scraping"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-25",
+      "first_date": "2026-12-28",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2027-01-01",
+        "2026-12-28"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "techchipnet/CamPhish",
+      "url": "https://github.com/techchipnet/CamPhish",
+      "description": "Grab cam shots & GPS location from target's phone front camera or PC webcam just sending a link.",
+      "summary": "解决什么：通过发送链接从目标手机前置摄像头或电脑摄像头抓取照片并获取 GPS 定位\n适合谁：安卓安全研究人员、渗透测试人员、需要追踪设备位置的场景\n亮点：无需安装即可远程控制设备摄像头和 GPS 功能",
+      "stars": 5404,
+      "language": "HTML",
+      "topics": [
+        "android-hacking",
+        "camera-hacking",
+        "gps",
+        "gps-location",
+        "gps-tracking",
+        "hack",
+        "hacking",
+        "kali-linux",
+        "penetration-testing",
+        "techchip",
+        "termux"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2020-04-11",
+      "first_date": "2027-01-01",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2027-01-01"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "summary": "解决什么：解决像素艺术生成、动态光照及天气特效的难题\n适合谁：适合游戏开发者及 AI Agent，用于在 Godot 引擎中快速生成像素艺术\n亮点：集成了 AI Agent 技能与 Python 工具，支持 Godot 引擎的实时 3D 光照与天气模拟",
+      "stars": 4203,
+      "language": "Python",
+      "topics": [
+        "2d-graphics",
+        "agent-skills",
+        "ai-agents",
+        "aseprite",
+        "claude-code",
+        "codex",
+        "dynamic-lighting",
+        "game-art",
+        "game-development",
+        "gamedev",
+        "godot",
+        "godot4",
+        "normal-mapping",
+        "pillow",
+        "pixel-art",
+        "python",
+        "sprite-animation",
+        "sprite-sheet",
+        "sprites",
+        "weather-effects"
+      ],
+      "categories": [
+        "AI",
+        "AI神器"
+      ],
+      "platforms": [
+        "AI",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-30",
+      "first_date": "2027-01-01",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2027-01-01"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "colombo-77/Trapman",
+      "url": "https://github.com/colombo-77/Trapman",
+      "description": "Endless honeypot maze for AI attack agents",
+      "summary": "解决什么：构建一个无限 honeypot 迷宫来捕获和消耗 AI 攻击代理\n适合谁：网络安全研究人员和开发者用于研究和防御 AI 驱动的网络攻击\n亮点：一个创新的 AI 安全工具，通过无限迷宫策略有效陷阱 AI 攻击者",
+      "stars": 1503,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "cyber-deception",
+        "cybersecurity",
+        "deception",
+        "honeynet",
+        "honeypot",
+        "nodejs",
+        "tarpit",
+        "threat-intelligence"
+      ],
+      "categories": [
+        "AI"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-28",
+      "first_date": "2027-01-01",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2027-01-01"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "never88gone/THLRedGuo",
+      "url": "https://github.com/never88gone/THLRedGuo",
+      "description": "全平台端侧独立短剧播放器 | Short-drama player for iOS, CarPlay, Android, Android TV, Apple tvOS, HarmonyOS NEXT, Windows & macOS",
+      "summary": "解决什么：解决全平台端侧独立短剧播放需求\n适合谁：适合在 iOS、Android、CarPlay、电视及桌面端多场景观看短剧的用户\n亮点：基于 libmpv 的跨平台短剧播放器",
+      "stars": 474,
+      "language": "Dart",
+      "topics": [
+        "android-tv",
+        "apple-tv",
+        "arkts",
+        "carplay",
+        "flutter",
+        "harmonyos",
+        "harmonyos-next",
+        "ios",
+        "libmpv",
+        "macos",
+        "media-player",
+        "portable-app",
+        "short-drama",
+        "swiftui",
+        "tvos",
+        "windows"
+      ],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-10-14",
+      "first_date": "2027-01-01",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2027-01-01"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "Eason206/Macmony",
+      "url": "https://github.com/Eason206/Macmony",
+      "description": "在 Apple Silicon Mac 上折腾 HarmonyOS 的小实验。用 SwiftUI 做启动器，试着让手机和电脑固件跑起来。",
+      "summary": "在 Apple Silicon Mac 上运行 HarmonyOS 的实验性项目\n适合想在 Mac 上体验 HarmonyOS 的开发者或极客\n使用 SwiftUI 制作启动器，尝试让 HarmonyOS 固件在 Mac 上运行",
+      "stars": 67,
+      "language": "Python",
+      "topics": [],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-12-30",
+      "first_date": "2027-01-01",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2027-01-01"
+      ],
+      "times": 1
+    },
     {
       "full_name": "anomalyco/blood",
       "url": "https://github.com/anomalyco/blood",
@@ -121,76 +780,6 @@
         "2026-12-15"
       ],
       "times": 5
-    },
-    {
-      "full_name": "Kludex/starlette",
-      "url": "https://github.com/Kludex/starlette",
-      "description": "The little ASGI framework that shines. 🌟",
-      "summary": "学什么：理解 ASGI 框架设计，学习异步编程中路由和中间件的应用\n适合谁：有一定 Python 基础和异步编程经验的开发者，想学习轻量级框架设计\n怎么读：先阅读核心的 router 和 middleware 模块，再逐步探索请求处理流程",
-      "stars": 12868,
-      "language": "Python",
-      "topics": [
-        "asgi",
-        "async",
-        "http",
-        "python",
-        "websockets"
-      ],
-      "categories": [
-        "Python"
-      ],
-      "platforms": [
-        "Python"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2018-06-25",
-      "first_date": "2026-10-23",
-      "last_date": "2026-12-31",
-      "dates": [
-        "2026-12-31",
-        "2026-12-30",
-        "2026-12-25",
-        "2026-12-22",
-        "2026-12-21",
-        "2026-12-20",
-        "2026-12-18",
-        "2026-12-17",
-        "2026-12-14",
-        "2026-12-13",
-        "2026-12-12",
-        "2026-12-09",
-        "2026-12-08",
-        "2026-12-06",
-        "2026-12-05",
-        "2026-12-04",
-        "2026-12-02",
-        "2026-12-01",
-        "2026-11-30",
-        "2026-11-27",
-        "2026-11-25",
-        "2026-11-23",
-        "2026-11-22",
-        "2026-11-21",
-        "2026-11-18",
-        "2026-11-15",
-        "2026-11-14",
-        "2026-11-13",
-        "2026-11-12",
-        "2026-11-11",
-        "2026-11-08",
-        "2026-11-07",
-        "2026-11-06",
-        "2026-11-05",
-        "2026-11-03",
-        "2026-10-30",
-        "2026-10-26",
-        "2026-10-25",
-        "2026-10-24",
-        "2026-10-23"
-      ],
-      "times": 40
     },
     {
       "full_name": "munificent/craftinginterpreters",
@@ -1824,111 +2413,6 @@
       "times": 3
     },
     {
-      "full_name": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "summary": "将 DeepSeek 等 AI Agent 装入手机本地运行，并支持远程控制电脑\n适合需要在移动设备上运行 AI Agent 或进行远程编程的用户\n近期涨星最快的 AI Agent 工具，支持手机本地运行与电脑远程操控",
-      "stars": 82220,
-      "language": "Dart",
-      "topics": [
-        "ai-agent",
-        "android",
-        "android-app",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-tui",
-        "flutter",
-        "llm"
-      ],
-      "categories": [
-        "安卓"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-10-25",
-      "first_date": "2026-10-30",
-      "last_date": "2026-12-28",
-      "dates": [
-        "2026-12-28",
-        "2026-12-24",
-        "2026-12-20",
-        "2026-12-16",
-        "2026-12-12",
-        "2026-12-08",
-        "2026-12-04",
-        "2026-11-30",
-        "2026-11-26",
-        "2026-11-22",
-        "2026-11-18",
-        "2026-11-14",
-        "2026-11-10",
-        "2026-11-05",
-        "2026-11-01",
-        "2026-10-30"
-      ],
-      "times": 16
-    },
-    {
-      "full_name": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "summary": "解决什么：提供一个开源的 AI 代理工具，可以像 OpenAI Skydive 一样通过语音和屏幕交互与各种 AI 模型进行对话\n适合谁：需要使用 AI 模型进行语音和屏幕交互的 macOS 用户，特别是开发者和技术爱好者\n亮点：免费的 macOS AI 代理工具，支持多种 AI 模型，易于使用",
-      "stars": 45607,
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "desktop-agent",
-        "gemini",
-        "linux",
-        "llm",
-        "macos",
-        "mcp",
-        "open-source",
-        "openai",
-        "screen-agent",
-        "skydive-alternative",
-        "swift",
-        "swiftui",
-        "voice-assistant",
-        "voice-control",
-        "windows"
-      ],
-      "categories": [
-        "Linux",
-        "Windows",
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "Linux",
-        "Windows",
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-15",
-      "first_date": "2026-12-16",
-      "last_date": "2026-12-28",
-      "dates": [
-        "2026-12-28",
-        "2026-12-24",
-        "2026-12-20",
-        "2026-12-16"
-      ],
-      "times": 4
-    },
-    {
       "full_name": "gelenmedya/rustyfiles",
       "url": "https://github.com/gelenmedya/rustyfiles",
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
@@ -2053,58 +2537,6 @@
       "times": 5
     },
     {
-      "full_name": "DeadInternetStudios/100x-engineer-skill",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "summary": "解决什么：将用户提示转化为经过形式化验证的、可直接用于生产的代码\n适合谁：程序员、开发者、需要高质量代码生成的AI工具用户\n亮点：将提示转化为形式化验证代码的独特技能库",
-      "stars": 10950,
-      "language": "JavaScript",
-      "topics": [
-        "agent-skill",
-        "agent-tools",
-        "agentic-engineering",
-        "ai-agent-skills",
-        "ai-code-review",
-        "ai-skills",
-        "claude-code-plugins",
-        "codex-skill",
-        "cursor-ai",
-        "devin",
-        "dsh-plugin",
-        "formal-methods",
-        "formal-verification",
-        "model-checking",
-        "mutation-testing",
-        "property-based-testing",
-        "qwen-code",
-        "skill-library",
-        "software-testing",
-        "verification"
-      ],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-23",
-      "first_date": "2026-11-29",
-      "last_date": "2026-12-28",
-      "dates": [
-        "2026-12-28",
-        "2026-12-24",
-        "2026-12-20",
-        "2026-12-13",
-        "2026-12-09",
-        "2026-12-04",
-        "2026-11-29"
-      ],
-      "times": 7
-    },
-    {
       "full_name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
       "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
@@ -2227,42 +2659,6 @@
       "times": 4
     },
     {
-      "full_name": "context-dot-dev/blood-browser",
-      "url": "https://github.com/context-dot-dev/blood-browser",
-      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "summary": "解决什么：用 Blood 语言编写一个无头浏览器，集成多种浏览器自动化框架\n适合谁：需要快速构建自动化测试或网络爬虫的开发者\n亮点：单文件集成多种自动化技术，简化无头浏览器开发",
-      "stars": 3495,
-      "language": "JavaScript",
-      "topics": [
-        "automation",
-        "blood",
-        "browser",
-        "cdp",
-        "headless-browser",
-        "mcp",
-        "playwright",
-        "puppeteer",
-        "selenium",
-        "web-scraping"
-      ],
-      "categories": [
-        "AI神器"
-      ],
-      "platforms": [
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-25",
-      "first_date": "2026-12-28",
-      "last_date": "2026-12-28",
-      "dates": [
-        "2026-12-28"
-      ],
-      "times": 1
-    },
-    {
       "full_name": "chen2he/orange-cloud",
       "url": "https://github.com/chen2he/orange-cloud",
       "description": "Open-source native Cloudflare client for iPhone, iPad, Apple Watch, Android & HarmonyOS, with OAuth sign-in. No longer on the App Store or Google Play; see the notice in the README.",
@@ -2381,44 +2777,6 @@
         "2026-12-20"
       ],
       "times": 3
-    },
-    {
-      "full_name": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "summary": "解决传统 Windows 任务管理器界面陈旧的问题，提供现代化的进程监控与管理体验。\n适合追求高效系统监控与管理的 Windows 用户，特别是对 Rust 和现代化界面有要求的开发者。\n采用 Rust 和 GPUI Kit 打造，是近期涨星最快的 Windows 任务管理器项目。",
-      "stars": 38910,
-      "language": "Rust",
-      "topics": [
-        "gpui",
-        "process-manager",
-        "rust",
-        "system-monitor",
-        "task-manager",
-        "windows",
-        "windows-11"
-      ],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-10-12",
-      "first_date": "2026-12-06",
-      "last_date": "2026-12-27",
-      "dates": [
-        "2026-12-27",
-        "2026-12-22",
-        "2026-12-18",
-        "2026-12-14",
-        "2026-12-10",
-        "2026-12-06"
-      ],
-      "times": 6
     },
     {
       "full_name": "Vencord/Vesktop",
@@ -2854,66 +3212,6 @@
         "2026-12-27"
       ],
       "times": 1
-    },
-    {
-      "full_name": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "summary": "解决什么：逆向工程任何软件，从应用行为到原生二进制\n适合谁：开发者、安全研究员、逆向工程师等需要分析软件行为和结构的人\n亮点：功能强大的逆向工程工具集，支持多种语言和平台",
-      "stars": 510976,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "android",
-        "claude-code",
-        "cli",
-        "cpp",
-        "dsh-plugin",
-        "html",
-        "java",
-        "javascript",
-        "linux",
-        "mcp",
-        "nodejs",
-        "python",
-        "rea",
-        "react",
-        "rust",
-        "security",
-        "touhou",
-        "typescript"
-      ],
-      "categories": [
-        "Linux"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-04-14",
-      "first_date": "2026-10-27",
-      "last_date": "2026-12-26",
-      "dates": [
-        "2026-12-26",
-        "2026-12-22",
-        "2026-12-18",
-        "2026-12-14",
-        "2026-12-09",
-        "2026-12-05",
-        "2026-11-30",
-        "2026-11-26",
-        "2026-11-22",
-        "2026-11-17",
-        "2026-11-13",
-        "2026-11-09",
-        "2026-11-04",
-        "2026-10-31",
-        "2026-10-27"
-      ],
-      "times": 15
     },
     {
       "full_name": "Gathin23/cleanyourtv",
@@ -7112,42 +7410,6 @@
         "2026-12-14"
       ],
       "times": 1
-    },
-    {
-      "full_name": "wolfpld/tracy",
-      "url": "https://github.com/wolfpld/tracy",
-      "description": "Frame profiler",
-      "summary": "学什么：学习 C++ 高性能编程、零拷贝数据传输、多线程同步机制以及客户端/服务端架构设计\n适合谁：适合有一定 C++ 基础，希望深入理解性能分析工具实现原理及底层系统编程的开发者\n怎么读：建议先阅读客户端的数据采集模块，再深入服务端的数据接收与可视化渲染流程",
-      "stars": 17269,
-      "language": "C++",
-      "topics": [
-        "gamedev",
-        "gamedev-library",
-        "gamedevelopment",
-        "library",
-        "performance",
-        "performance-analysis",
-        "profiler",
-        "profiling",
-        "profiling-library"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2020-03-17",
-      "first_date": "2026-11-22",
-      "last_date": "2026-12-14",
-      "dates": [
-        "2026-12-14",
-        "2026-11-22"
-      ],
-      "times": 2
     },
     {
       "full_name": "CeuiLiSA/Pixiv-Shaft",
@@ -14910,47 +15172,6 @@
       "dates": [
         "2026-11-16",
         "2026-10-29"
-      ],
-      "times": 2
-    },
-    {
-      "full_name": "expo/exact",
-      "url": "https://github.com/expo/exact",
-      "description": "Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it, run it, see it, and test it on every one of them.",
-      "summary": "实现一次编写，在Web、macOS、iOS和Linux上原生运行，且AI可构建测试\n适合希望利用AI代理进行跨平台原生应用构建与测试的开发者\nAI代理可跨平台构建、运行、查看和测试应用，实现真正的跨平台开发",
-      "stars": 4353,
-      "language": "Rust",
-      "topics": [
-        "ai-agents",
-        "appkit",
-        "coding-agents",
-        "cross-platform",
-        "css",
-        "ios",
-        "linux",
-        "macos",
-        "native-apps",
-        "rust",
-        "swift",
-        "uikit",
-        "web"
-      ],
-      "categories": [
-        "Linux",
-        "AI"
-      ],
-      "platforms": [
-        "AI"
-      ],
-      "pick": "ai",
-      "slot": "AI",
-      "kind": "search",
-      "created_at": "2026-11-02",
-      "first_date": "2026-11-12",
-      "last_date": "2026-11-16",
-      "dates": [
-        "2026-11-16",
-        "2026-11-12"
       ],
       "times": 2
     },
