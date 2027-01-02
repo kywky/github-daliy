@@ -1,8 +1,571 @@
 {
-  "generated_at": "2027-01-01T06:22:07.078010+00:00",
-  "total": 499,
-  "occurrences": 1012,
+  "generated_at": "2027-01-02T05:49:17.436534+00:00",
+  "total": 504,
+  "occurrences": 1027,
   "projects": [
+    {
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+      "summary": "解决什么：一个自托管的自动化渗透测试平台，具有可重放的证明包、确定的 Go 验证器和隔离的沙盒\n适合谁：网络安全专家、渗透测试人员和安全爱好者，用于自动化和可重复的渗透测试任务\n亮点：集成了多种安全工具和技术，提供高度可定制和可重放的渗透测试体验",
+      "stars": 62023,
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "offensive-security",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "typescript"
+      ],
+      "categories": [
+        "Linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "growth",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2026-10-08",
+      "first_date": "2026-11-21",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2027-01-02",
+        "2026-12-29",
+        "2026-12-25",
+        "2026-12-19",
+        "2026-12-13",
+        "2026-12-09",
+        "2026-12-04",
+        "2026-11-29",
+        "2026-11-25",
+        "2026-11-21"
+      ],
+      "times": 10
+    },
+    {
+      "full_name": "nlohmann/json",
+      "url": "https://github.com/nlohmann/json",
+      "description": "JSON for Modern C++",
+      "summary": "掌握 C++11/14/17 特性、模板元编程技巧以及单文件库的精简架构设计\n适合希望提升 C++ 模板编程能力、理解现代 C++ 库设计以及需要处理 JSON 数据的开发者\n从 basic_json 类的构造与核心接口入手，重点研读序列化与反序列化的模板特化实现",
+      "stars": 51214,
+      "language": "C++",
+      "topics": [
+        "bson",
+        "cbor",
+        "header-only",
+        "json",
+        "json-diff",
+        "json-merge-patch",
+        "json-parser",
+        "json-patch",
+        "json-pointer",
+        "json-serialization",
+        "messagepack",
+        "msgpack",
+        "rfc-6901",
+        "rfc-6902",
+        "rfc-7049",
+        "rfc-7159",
+        "rfc-8259",
+        "stl-containers",
+        "ubjson"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "platforms": [
+        "C++"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2013-07-04",
+      "first_date": "2026-10-22",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2027-01-02",
+        "2026-12-15",
+        "2026-11-24",
+        "2026-11-07",
+        "2026-10-22"
+      ],
+      "times": 5
+    },
+    {
+      "full_name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "summary": "解决什么：为 AI 代理提供轻量级纯 Rust 3D 建模引擎，替代头less Blender 实现高效的 B-rep 建模和 CLI 操作\n适合谁：AI 开发者和需要快速构建 3D 模型的开发者，尤其适用于需要集成到现有系统中的场景\n亮点：1.2MB 纯 Rust 实现，支持 CLI 和 MCP 服务器，是轻量级 3D 建模的理想选择",
+      "stars": 43800,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-02",
+      "first_date": "2026-12-09",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2027-01-02",
+        "2026-12-29",
+        "2026-12-25",
+        "2026-12-21",
+        "2026-12-17",
+        "2026-12-13",
+        "2026-12-09"
+      ],
+      "times": 7
+    },
+    {
+      "full_name": "Koimsurai/Arke",
+      "url": "https://github.com/Koimsurai/Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "summary": "为 Windows 提供极速且美观的文件资源管理体验，彻底消除等待时间\n适合追求高性能与现代化界面的 Windows 11 用户及文件管理爱好者\n使用 Rust 和 GPUI 技术栈打造，兼顾极致性能与视觉美感",
+      "stars": 34712,
+      "language": "Rust",
+      "topics": [
+        "file-explorer",
+        "file-manager",
+        "gpui",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "top",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-11-08",
+      "first_date": "2026-12-09",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2027-01-02",
+        "2026-12-29",
+        "2026-12-21",
+        "2026-12-17",
+        "2026-12-13",
+        "2026-12-09"
+      ],
+      "times": 6
+    },
+    {
+      "full_name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "summary": "为 Windows 11 提供集成的栏、主页面板、开始菜单及窗口切换功能，替代原生体验\n适合追求高度自定义桌面体验、希望替代原生开始菜单和任务栏的 Windows 11 用户\n用 Rust 编写的高性能 Windows 11 桌面环境，近期涨星速度极快",
+      "stars": 15719,
+      "language": "Rust",
+      "topics": [],
+      "categories": [
+        "Windows"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "pick": "growth",
+      "slot": "Windows",
+      "kind": "search",
+      "created_at": "2026-12-24",
+      "first_date": "2026-12-26",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2027-01-02",
+        "2026-12-26"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "summary": "解决什么：自动向数据经纪人发送退订和个人数据删除请求\n适合谁：需要保护个人隐私的用户，特别是关注 GDPR、CCPA 等隐私法规的用户\n亮点：免费开源的 Python 脚本，可自动化处理隐私数据请求",
+      "stars": 15045,
+      "language": "Python",
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ],
+      "categories": [
+        "Linux",
+        "AI神器"
+      ],
+      "platforms": [
+        "Linux",
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-11-26",
+      "first_date": "2026-11-28",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2027-01-02",
+        "2026-12-28",
+        "2026-12-15",
+        "2026-12-11",
+        "2026-12-02",
+        "2026-11-28"
+      ],
+      "times": 6
+    },
+    {
+      "full_name": "lua/lua",
+      "url": "https://github.com/lua/lua",
+      "description": "A copy of the Lua development repository, as seen by the Lua team. Mirrored irregularly. All communication should be through the Lua mailing list https://www.lua.org/lua-l.html",
+      "summary": "掌握小型解释器的核心架构、虚拟机实现及 C 语言底层编程技巧\n适合 C 语言进阶者，特别是希望学习虚拟机设计、内存管理或编译器原理的读者\n建议先阅读 lstate.c 了解全局状态，再深入虚拟机循环和内存管理模块",
+      "stars": 10562,
+      "language": "C",
+      "topics": [],
+      "categories": [
+        "C"
+      ],
+      "platforms": [
+        "C"
+      ],
+      "pick": null,
+      "slot": null,
+      "kind": "learn",
+      "created_at": "2012-09-14",
+      "first_date": "2026-11-06",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2027-01-02",
+        "2026-12-16",
+        "2026-11-26",
+        "2026-11-06"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "summary": "解决在本地设备上部署无审查 AI 模型的复杂配置问题，提供一键式安装与调优方案\n适合需要本地离线运行、注重隐私且希望获取无审查 AI 服务的个人或开发者\n亮点在于通过一条命令即可自动检测硬件、选择最佳模型并在 Ollama 中完成部署",
+      "stars": 10229,
+      "language": "Python",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ],
+      "categories": [
+        "Linux",
+        "AI"
+      ],
+      "platforms": [
+        "AI"
+      ],
+      "pick": "ai",
+      "slot": "AI",
+      "kind": "search",
+      "created_at": "2026-12-10",
+      "first_date": "2026-12-11",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2027-01-02",
+        "2026-12-29",
+        "2026-12-19",
+        "2026-12-11"
+      ],
+      "times": 4
+    },
+    {
+      "full_name": "nikolaeu/numi",
+      "url": "https://github.com/nikolaeu/numi",
+      "description": "Beautiful calculator app for macOS, Linux & Windows",
+      "summary": "为 macOS、Linux 和 Windows 提供美观的计算器应用\n适合追求美观界面和插件扩展功能的用户\n支持插件扩展，界面美观，跨平台支持",
+      "stars": 6556,
+      "language": "JavaScript",
+      "topics": [
+        "app",
+        "calculator",
+        "cli",
+        "converter",
+        "extensions",
+        "javascript",
+        "linux",
+        "macos",
+        "numi",
+        "plugins"
+      ],
+      "categories": [
+        "Linux",
+        "Windows"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "pick": "top",
+      "slot": "Linux",
+      "kind": "search",
+      "created_at": "2015-11-16",
+      "first_date": "2027-01-02",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2027-01-02"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "summary": "解决什么：在极低内存下运行 Android 模拟器，无需虚拟机即可在 Windows、Linux 和浏览器中运行 Android 11 应用\n适合谁：需要轻量级 Android 模拟器开发者和测试人员，尤其适用于资源受限环境\n亮点：50MB 内存即可完整运行 Android 模拟器，轻量高效",
+      "stars": 5608,
+      "language": "Rust",
+      "topics": [
+        "adb",
+        "android",
+        "android-emulator",
+        "arm64",
+        "emulator",
+        "jit",
+        "lightweight",
+        "low-memory",
+        "rust",
+        "webassembly"
+      ],
+      "categories": [
+        "安卓",
+        "Windows"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "growth",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2026-12-28",
+      "first_date": "2026-12-29",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2027-01-02",
+        "2026-12-29"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "arxhr007/Aliens_eye",
+      "url": "https://github.com/arxhr007/Aliens_eye",
+      "description": "AI powered OSINT engine to discover and map 8,000+ social media identities across the web",
+      "summary": "解决什么：利用人工智能技术发现和映射网络上的 8000 多个社交媒体身份\n适合谁：适用于网络安全专家、渗透测试人员等需要收集在线身份信息的场景\n亮点：AI 驱动的 OSINT 引擎，能高效发现和映射大量社交媒体身份",
+      "stars": 5371,
+      "language": "Python",
+      "topics": [
+        "account-enumeration",
+        "cli",
+        "information-gathering",
+        "machine-learning",
+        "mcp-server",
+        "osint",
+        "osint-tool",
+        "python",
+        "reconnaissance",
+        "social-media",
+        "social-media-osint",
+        "termux",
+        "username-lookup",
+        "username-search"
+      ],
+      "categories": [
+        "安卓"
+      ],
+      "platforms": [
+        "安卓"
+      ],
+      "pick": "top",
+      "slot": "安卓",
+      "kind": "search",
+      "created_at": "2021-09-22",
+      "first_date": "2027-01-02",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2027-01-02"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "summary": "在 arm64 Android 手机上运行 HarmonyOS，无需虚拟机或 Root\n适合想在安卓手机上体验鸿蒙系统的用户\n近期涨星最快，无需虚拟机或 Root 即可运行",
+      "stars": 3692,
+      "language": "Kotlin",
+      "topics": [],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "growth",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-12-28",
+      "first_date": "2026-12-29",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2027-01-02",
+        "2026-12-29"
+      ],
+      "times": 2
+    },
+    {
+      "full_name": "anomalyco/bleed",
+      "url": "https://github.com/anomalyco/bleed",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "summary": "解决什么：一款浏览器内的设计工具，集成布局、照片编辑、实时着色器和代码功能，供人和智能体使用\n适合谁：设计师、开发者以及需要快速原型设计的团队，无需账户即可免费使用\n亮点：将多种设计功能整合在浏览器中，支持本地优先和智能体协作",
+      "stars": 2214,
+      "language": "",
+      "topics": [
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor",
+        "webassembly",
+        "webgpu"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-29",
+      "first_date": "2027-01-02",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2027-01-02"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "marcohildebrandmh-ops/booca-all-sports",
+      "url": "https://github.com/marcohildebrandmh-ops/booca-all-sports",
+      "description": "Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (MCP + skills). For animation, games and learning. Not medical or training advice, most muscle values are calculated. Read DISCLAIMER.md.",
+      "summary": "解决什么：提供免费的 3D 人体运动数据库，展示 414 种运动中的 1928 种动作，并可视化肌肉激活情况\n适合谁：适合游戏开发者、动画师、健身爱好者以及使用 AI MCP 技能进行动作优化的人\n亮点：支持用户利用 AI MCP 技能自定义优化动作，并基于 WebGPU 实现浏览器端的高性能 3D 渲染",
+      "stars": 574,
+      "language": "JavaScript",
+      "topics": [
+        "3d",
+        "anatomy",
+        "animation",
+        "biomechanics",
+        "claude-code",
+        "fitness",
+        "gamedev",
+        "mcp",
+        "sports",
+        "threejs",
+        "webgpu"
+      ],
+      "categories": [
+        "AI神器"
+      ],
+      "platforms": [
+        "AI神器"
+      ],
+      "pick": "ai_tool",
+      "slot": "AI神器",
+      "kind": "search",
+      "created_at": "2026-12-28",
+      "first_date": "2027-01-02",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2027-01-02"
+      ],
+      "times": 1
+    },
+    {
+      "full_name": "ZONGRUICHD-Rd/iOSmony",
+      "url": "https://github.com/ZONGRUICHD-Rd/iOSmony",
+      "description": "HarmonyOS as an ordinary app on arm64 iPhone/iOS",
+      "summary": "让用户在 iPhone 上以普通应用形式运行 HarmonyOS 系统\n适合想要在 iOS 设备上体验 HarmonyOS 的开发者或极客\n亮点在于实现了在 iOS 设备上运行完整的 HarmonyOS 系统",
+      "stars": 106,
+      "language": "C++",
+      "topics": [],
+      "categories": [
+        "鸿蒙"
+      ],
+      "platforms": [
+        "鸿蒙"
+      ],
+      "pick": "top",
+      "slot": "鸿蒙",
+      "kind": "search",
+      "created_at": "2026-12-30",
+      "first_date": "2027-01-02",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2027-01-02"
+      ],
+      "times": 1
+    },
     {
       "full_name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
@@ -1787,101 +2350,6 @@
       "times": 1
     },
     {
-      "full_name": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "summary": "解决什么：一个自托管的人工智能自动渗透测试系统，支持多种模型，提供有证据支持的测试结果\n适合谁：网络安全专家、渗透测试人员、需要自动化安全测试的团队\n亮点：模型无关的通用渗透测试平台，快速涨星受关注",
-      "stars": 56856,
-      "language": "Go",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "artex",
-        "autonomous-agents",
-        "bug-bounty",
-        "docker",
-        "golang",
-        "linux",
-        "llm",
-        "mcp",
-        "nextjs",
-        "penetration-testing",
-        "pentest",
-        "postgresql",
-        "rea",
-        "red-team",
-        "security",
-        "security-automation",
-        "sqlite",
-        "typescript"
-      ],
-      "categories": [
-        "Linux"
-      ],
-      "platforms": [
-        "Linux"
-      ],
-      "pick": "growth",
-      "slot": "Linux",
-      "kind": "search",
-      "created_at": "2026-10-08",
-      "first_date": "2026-11-21",
-      "last_date": "2026-12-29",
-      "dates": [
-        "2026-12-29",
-        "2026-12-25",
-        "2026-12-19",
-        "2026-12-13",
-        "2026-12-09",
-        "2026-12-04",
-        "2026-11-29",
-        "2026-11-25",
-        "2026-11-21"
-      ],
-      "times": 9
-    },
-    {
-      "full_name": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "summary": "为 AI 代理提供轻量级、独立的 3D 建模引擎，替代无头 Blender\n适合需要 3D 建模能力的 AI 代理开发者及 3D 软件工程师\n纯 Rust 实现，体积仅 1.2MB，支持 B-rep 建模与 MCP 服务器",
-      "stars": 41408,
-      "language": "Rust",
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
-        "mcp",
-        "rust",
-        "step"
-      ],
-      "categories": [
-        "AI",
-        "AI神器"
-      ],
-      "platforms": [
-        "AI",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-12-02",
-      "first_date": "2026-12-09",
-      "last_date": "2026-12-29",
-      "dates": [
-        "2026-12-29",
-        "2026-12-25",
-        "2026-12-21",
-        "2026-12-17",
-        "2026-12-13",
-        "2026-12-09"
-      ],
-      "times": 6
-    },
-    {
       "full_name": "nothings/stb",
       "url": "https://github.com/nothings/stb",
       "description": "stb single-file public domain libraries for C/C++",
@@ -1908,42 +2376,6 @@
         "2026-11-05"
       ],
       "times": 4
-    },
-    {
-      "full_name": "Koimsurai/Arke",
-      "url": "https://github.com/Koimsurai/Arke",
-      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-      "summary": "解决什么：为 Windows 打造极速且美观的文件管理器，解决传统工具等待时间长的问题\n适合谁：需要高性能文件管理体验的 Windows 用户，特别是 Windows 11 用户\n亮点：基于 Rust 和 GPUI 构建，近期涨星速度最快的 Windows 文件管理器",
-      "stars": 30384,
-      "language": "Rust",
-      "topics": [
-        "file-explorer",
-        "file-manager",
-        "gpui",
-        "rust",
-        "windows",
-        "windows-11"
-      ],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-11-08",
-      "first_date": "2026-12-09",
-      "last_date": "2026-12-29",
-      "dates": [
-        "2026-12-29",
-        "2026-12-21",
-        "2026-12-17",
-        "2026-12-13",
-        "2026-12-09"
-      ],
-      "times": 5
     },
     {
       "full_name": "simdjson/simdjson",
@@ -1993,48 +2425,6 @@
         "2026-11-04"
       ],
       "times": 4
-    },
-    {
-      "full_name": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "summary": "解决什么：在本地设备或手机上部署和使用无审查限制的 AI 模型\n适合谁：希望在自己的设备上运行隐私保护且无内容限制的 AI 的用户\n亮点：一键部署和配置最佳 AI 模型，实现本地化、免费且私密的 AI 体验",
-      "stars": 9458,
-      "language": "Python",
-      "topics": [
-        "abliterated",
-        "cli",
-        "gguf",
-        "llm",
-        "local-ai",
-        "local-llm",
-        "offline-ai",
-        "ollama",
-        "privacy",
-        "python",
-        "self-hosted",
-        "uncensored",
-        "uncensored-ai"
-      ],
-      "categories": [
-        "Linux",
-        "AI"
-      ],
-      "platforms": [
-        "AI"
-      ],
-      "pick": "ai",
-      "slot": "AI",
-      "kind": "search",
-      "created_at": "2026-12-10",
-      "first_date": "2026-12-11",
-      "last_date": "2026-12-29",
-      "dates": [
-        "2026-12-29",
-        "2026-12-19",
-        "2026-12-11"
-      ],
-      "times": 3
     },
     {
       "full_name": "farzaa/clicky",
@@ -2306,68 +2696,6 @@
       "times": 1
     },
     {
-      "full_name": "zhinea/tinydroid",
-      "url": "https://github.com/zhinea/tinydroid",
-      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "summary": "解决传统安卓模拟器内存占用高、依赖虚拟机的问题，将整个安卓系统压缩至 50MB 内存运行\n适合需要在低资源环境或浏览器中运行安卓应用的开发者与测试人员\n亮点是无需虚拟机即可在浏览器和桌面端运行安卓 11 应用，且内存占用仅 50MB",
-      "stars": 952,
-      "language": "C",
-      "topics": [
-        "adb",
-        "android",
-        "android-emulator",
-        "arm64",
-        "emulator",
-        "jit",
-        "lightweight",
-        "low-memory",
-        "rust",
-        "webassembly"
-      ],
-      "categories": [
-        "安卓",
-        "Windows"
-      ],
-      "platforms": [
-        "安卓"
-      ],
-      "pick": "growth",
-      "slot": "安卓",
-      "kind": "search",
-      "created_at": "2026-12-28",
-      "first_date": "2026-12-29",
-      "last_date": "2026-12-29",
-      "dates": [
-        "2026-12-29"
-      ],
-      "times": 1
-    },
-    {
-      "full_name": "NarYuki/Droidmony",
-      "url": "https://github.com/NarYuki/Droidmony",
-      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-      "summary": "解决什么：让鸿蒙系统像普通安卓应用一样在 arm64 手机上运行，无需虚拟机或 root\n适合谁：安卓开发者希望在 arm64 设备上测试或运行鸿蒙应用的场景\n亮点：在无虚拟机和 root 的情况下实现鸿蒙系统在安卓手机上的运行",
-      "stars": 610,
-      "language": "Kotlin",
-      "topics": [],
-      "categories": [
-        "鸿蒙"
-      ],
-      "platforms": [
-        "鸿蒙"
-      ],
-      "pick": "top",
-      "slot": "鸿蒙",
-      "kind": "search",
-      "created_at": "2026-12-28",
-      "first_date": "2026-12-29",
-      "last_date": "2026-12-29",
-      "dates": [
-        "2026-12-29"
-      ],
-      "times": 1
-    },
-    {
       "full_name": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
@@ -2488,53 +2816,6 @@
         "2026-11-04"
       ],
       "times": 4
-    },
-    {
-      "full_name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "summary": "解决什么：自动向数据经纪人发送退订和删除个人数据请求\n适合谁：需要保护个人隐私的用户，特别是关注 CCPA、GDPR 等隐私法规的用户\n亮点：免费开源的 Python 脚本，简化个人数据隐私保护流程",
-      "stars": 12961,
-      "language": "Python",
-      "topics": [
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr",
-        "lgpd",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "opt-out",
-        "personal-data",
-        "pipeda",
-        "privacy",
-        "privacy-tools",
-        "python"
-      ],
-      "categories": [
-        "Linux",
-        "AI神器"
-      ],
-      "platforms": [
-        "Linux",
-        "AI神器"
-      ],
-      "pick": "ai_tool",
-      "slot": "AI神器",
-      "kind": "search",
-      "created_at": "2026-11-26",
-      "first_date": "2026-11-28",
-      "last_date": "2026-12-28",
-      "dates": [
-        "2026-12-28",
-        "2026-12-15",
-        "2026-12-11",
-        "2026-12-02",
-        "2026-11-28"
-      ],
-      "times": 5
     },
     {
       "full_name": "mxhm11cr/WSM",
@@ -3635,31 +3916,6 @@
         "2026-11-02"
       ],
       "times": 4
-    },
-    {
-      "full_name": "fursonek/smooth",
-      "url": "https://github.com/fursonek/smooth",
-      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "summary": "解决什么：为 Windows 11 提供一个美观的桌面栏、主页面板、开始菜单和窗口切换器\n适合谁：喜欢 Windows 11 但希望有更现代化桌面体验的用户\n亮点：用 Rust 开发的高性能 Windows 11 桌面增强工具",
-      "stars": 3369,
-      "language": "Rust",
-      "topics": [],
-      "categories": [
-        "Windows"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "pick": "growth",
-      "slot": "Windows",
-      "kind": "search",
-      "created_at": "2026-12-24",
-      "first_date": "2026-12-26",
-      "last_date": "2026-12-26",
-      "dates": [
-        "2026-12-26"
-      ],
-      "times": 1
     },
     {
       "full_name": "AGenUI/AGenUI",
@@ -6905,33 +7161,6 @@
       "times": 4
     },
     {
-      "full_name": "lua/lua",
-      "url": "https://github.com/lua/lua",
-      "description": "A copy of the Lua development repository, as seen by the Lua team. Mirrored irregularly. All communication should be through the Lua mailing list https://www.lua.org/lua-l.html",
-      "summary": "学什么：掌握 C 语言虚拟机实现原理、内存管理机制及优雅的代码结构\n适合谁：适合有一定 C 语言基础，想深入理解解释器原理和代码设计的开发者\n怎么读：建议从 main 函数入口开始，逐步深入虚拟机核心逻辑",
-      "stars": 10521,
-      "language": "C",
-      "topics": [],
-      "categories": [
-        "C"
-      ],
-      "platforms": [
-        "C"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2012-09-14",
-      "first_date": "2026-11-06",
-      "last_date": "2026-12-16",
-      "dates": [
-        "2026-12-16",
-        "2026-11-26",
-        "2026-11-06"
-      ],
-      "times": 3
-    },
-    {
       "full_name": "vladikoff/chromeos-apk",
       "url": "https://github.com/vladikoff/chromeos-apk",
       "description": "☢️  Run Android Apps in Chrome OS OR Chrome in OS X, Linux and Windows.",
@@ -7196,54 +7425,6 @@
         "2026-10-25"
       ],
       "times": 8
-    },
-    {
-      "full_name": "nlohmann/json",
-      "url": "https://github.com/nlohmann/json",
-      "description": "JSON for Modern C++",
-      "summary": "学什么：理解现代 C++ 模板元编程和 API 设计，掌握 JSON 数据处理的核心技巧\n适合谁：有一定 C++ 基础，对模板编程感兴趣的开发者，或需要高效 JSON 处理方案的开发者\n怎么读：从 main 函数和 json.hpp 入手，逐步阅读 parse、serialize、operator[] 等核心函数实现",
-      "stars": 51124,
-      "language": "C++",
-      "topics": [
-        "bson",
-        "cbor",
-        "header-only",
-        "json",
-        "json-diff",
-        "json-merge-patch",
-        "json-parser",
-        "json-patch",
-        "json-pointer",
-        "json-serialization",
-        "messagepack",
-        "msgpack",
-        "rfc-6901",
-        "rfc-6902",
-        "rfc-7049",
-        "rfc-7159",
-        "rfc-8259",
-        "stl-containers",
-        "ubjson"
-      ],
-      "categories": [
-        "C++"
-      ],
-      "platforms": [
-        "C++"
-      ],
-      "pick": null,
-      "slot": null,
-      "kind": "learn",
-      "created_at": "2013-07-04",
-      "first_date": "2026-10-22",
-      "last_date": "2026-12-15",
-      "dates": [
-        "2026-12-15",
-        "2026-11-24",
-        "2026-11-07",
-        "2026-10-22"
-      ],
-      "times": 4
     },
     {
       "full_name": "ibraheemdev/modern-unix",
